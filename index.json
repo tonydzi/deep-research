@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-29",
- "count": 360,
+ "count": 361,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -3242,6 +3242,15 @@
    "date": "2026-11-28",
    "slug": "DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo.md"
+  },
+  {
+   "dr_id": "DR26-11-28-MAYAK-01",
+   "title": "Как харнесы браузерных ИИ-агентов обходят passkey/WebAuthn",
+   "summary": "Как браузерные ИИ-агенты (Claude, Operator, Browser Use, Playwright MCP и др.) справляются с passkey/WebAuthn-логинами, какие есть обходы, риски и рекомендации для оператора.",
+   "lang": "mixed",
+   "date": "2026-11-28",
+   "slug": "DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md"
   }
  ]
 }
