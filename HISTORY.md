@@ -1,11 +1,12 @@
 # Research history
 
-357 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
+358 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
 | [DR26-11-28-HUB-02-0204](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo.md) | 2026-11-28 | Antigravity 2.0 Orchestrator (Carbon/Neon/Argon + Hydrogen Executor), внутреннее меню Planner/Executor/Effort, | ? | ? |  |
-| [DR26-11-27-HUB-01-1427](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-27-HUB-01-1427-dom-v-mem-martins-za-2-mln-kto-zaplatit-upakovka-i-plan.md) | 2026-11-27 | Как продать дом Mem Martins (Rua Jose Sampayo e Castro 19, ~500 m2 + 3000 m2) за 2 млн евро: тонкий рынок, пок | 4 | ? |  |
+| [DR26-11-27-HUB-02](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-27-HUB-02-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-zerkala-i-zameny-kvoru.md) | 2026-11-27 | Missing research quorum only: u311223 | ? | ? |  |
+| [DR26-11-27-MAYAK-01](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-27-MAYAK-01-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-vs-vneshnie-dvizhki-kv.md) | 2026-11-27 | Missing research quorum only: u311223 | ? | ? |  |
 | [DR26-11-22-MACPRO192-01-2003](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | 2026-11-22 | Claude Code доверие галлюцинации поддакивание и панель восьми LLM voice7735 | 4 | 4/6 |  |
 | [DR26-11-21-HUB-01](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-21-HUB-01-bustit-li-algoritm-x-kontent-pro-grok-i-teg-grok-dokazatelnaya-baza-i.md) | 2026-11-21 | 1. Доказательная база: бустит ли алгоритм X контент про Grok и тег @gr (судья 23.11: прямого буста за @grok не | ? | ? |  |
 | [DR26-11-20-MACSTUDIOM4-01-0251](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-20-MACSTUDIOM4-01-0251-srok-zhizni-kesha-prompta-u-codex-claude-code-i-gemini-sintez-dr-i-nas.md) | 2026-11-20 | Срок жизни кэша промпта у Codex, Claude Code и Gemini: официальный и наблюдаемый TTL, что сбрасывает кэш, прод | 5 | 5/6 |  |
