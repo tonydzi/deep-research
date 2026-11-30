@@ -239,10 +239,6 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
-| [DR26-11-30-HUB-01-0740](research/DR26-11-30-HUB-01-0740-kak-sdelat-kontent-emotsionalnym-i-bolevym-pochemu-ii-pishet-plosko-i.md) | как сделать контент эмоциональным и болевым, почему ИИ пишет плоско, и что реально работает (DR26-11-30-HUB-01 | 2026-11-30 |
-| [DR26-11-29-HUB-01-1855](research/DR26-11-29-HUB-01-1855-nick-saraev-maker-school-184-mes-maker-zero-i-leftclick-mehanika-voron.md) | Nick Saraev (Maker School $184/мес, Maker Zero и LeftClick): механика воронки, реальная экономика, отзывы и пл | 2026-11-29 |
-| [DR26-11-29-HUB-03-1855](research/DR26-11-29-HUB-03-1855-cole-medin-dynamous-ai-mastery-archon-ottomator-strategiya-oss-youtube.md) | Cole Medin (Dynamous AI Mastery / Archon / oTTomator): стратегия OSS + YouTube -> Circle ($65-$72/мес), отзывы | 2026-11-29 |
-| [DR26-11-29-HUB-04-2008](research/DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m.md) | что люди смотрят и покупают в рилсах и шортсах: безликие форматы Миши против живого дневника (DR26-11-29-HUB-0 | 2026-11-29 |
 | [DR26-11-28-HUB-02-0204](research/DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo.md) | Google Antigravity 2.0 Orchestrator (Carbon/Neon/Argon + Hydrogen Executor), внутреннее меню, 5 примитивов орк | 2026-11-28 |
 | [DR26-11-27-HUB-02](research/DR26-11-27-HUB-02-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-zerkala-i-zameny-kvoru.md) | Хранилища второй памяти агентов: SQLite-ядро, зеркала и замены (кворум Gemini, ноябрь 2026 | 2026-11-27 |
 | [DR26-11-27-MAYAK-01](research/DR26-11-27-MAYAK-01-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-vs-vneshnie-dvizhki-kv.md) | Хранилища второй памяти агентов: SQLite-ядро vs внешние движки (кворум, Gemini) | 2026-11-27 |
@@ -444,7 +440,6 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-15-MACSTUDIOM4-01-1401](research/DR26-11-15-MACSTUDIOM4-01-1401-sintez-dr-pereliv-auditorii-mezhdu-tiktok-instagram-threads-i-x.md) | Синтез ДР: перелив аудитории между TikTok, Instagram, Threads и X |  |
 | [DR26-11-17-MACANTON-01-1941](research/DR26-11-17-MACANTON-01-1941-katalogi-skillov-i-mcp-tulzov-kto-na-chem-zarabatyvaet-i-chto-realno-d.md) | Каталоги скиллов и MCP-тулзов: кто на чём зарабатывает и что реально даёт листинг (синтез ДР) |  |
 | [DR26-11-22-MACPRO192-01-2003](research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | Claude Code без слепого доверия |  |
-| [DR26-11-29-HUB-02-1855](research/DR26-11-29-HUB-02-1855-insayt-dr26-11-29-hub-02-1855-voronka-neyta-herka-487k-free-skool-ais.md) | Инсайт DR26-11-29-HUB-02-1855: Воронка Нейта Херка (487K Free Skool -> AIS+ $129/мес) и план повторимости без  |  |
 
 ---
 
