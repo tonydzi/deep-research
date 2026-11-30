@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29",
- "count": 361,
+ "generated": "2026-11-30",
+ "count": 365,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -443,6 +443,15 @@
    "date": "",
    "slug": "DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
+  },
+  {
+   "dr_id": "DR26-11-29-HUB-02-1855",
+   "title": "Инсайт DR26-11-29-HUB-02-1855: Воронка Нейта Херка (487K Free Skool -> AIS+ $129/мес) и план повторимости без потери инженерного бренда",
+   "summary": "**Верификация рельс (`dr_leg_gate.py --strict`):** `rails_valid`: `codex` (28 URL, 33 721 б), `grok` (104 URL, 37 803 б), `gemini-web` (58 URL, 23 691 б), `claude` (9 URL списком в конце, 11 355 б; несущие факты сверены с первыми тремя ногами). Прогон 4 рельс: `GATE_4_RC=0`. `rails_rejected`: `glm` (0 URL, бездоказательный режим офлайн, исключён из кворума подтверждения), `mistral` (`collected-EMPTY`: 722 символа, локальный CLI дал `PermissionError`, облако отдало `HTTP 402`). Общий прогон 6 файлов: `GATE_6_RC=1`.",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-11-29-HUB-02-1855-insayt-dr26-11-29-hub-02-1855-voronka-neyta-herka-487k-free-skool-ais",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-29-HUB-02-1855-insayt-dr26-11-29-hub-02-1855-voronka-neyta-herka-487k-free-skool-ais.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3251,6 +3260,33 @@
    "date": "2026-11-28",
    "slug": "DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md"
+  },
+  {
+   "dr_id": "DR26-11-29-HUB-01-1855",
+   "title": "Nick Saraev (Maker School $184/мес, Maker Zero и LeftClick): механика воронки, реальная экономика, отзывы и план повторимости 2026",
+   "summary": "Связи: [[plan-10k-to-100k-eli5-2026-11-29]] · [[teach-2026-11-29-nick-saraev-playbook]] · [[mission-get-noticed-hired-by-llm-company]]",
+   "lang": "ru",
+   "date": "2026-11-29",
+   "slug": "DR26-11-29-HUB-01-1855-nick-saraev-maker-school-184-mes-maker-zero-i-leftclick-mehanika-voron",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-29-HUB-01-1855-nick-saraev-maker-school-184-mes-maker-zero-i-leftclick-mehanika-voron.md"
+  },
+  {
+   "dr_id": "DR26-11-29-HUB-03-1855",
+   "title": "Cole Medin (Dynamous AI Mastery / Archon / oTTomator): стратегия OSS + YouTube -> Circle ($65-$72/мес), отзывы и план повторимости 2026",
+   "summary": "**Статус рельс и `dr_leg_gate --strict`:** `rails_valid`: `codex` (54 источников), `grok` (105 источников), `gemini-web` (45 источников), `claude` (17 источников). `rails_rejected`: `glm` (0 URL, без веб-поиска), `mistral` (HTTP 402 + нет прав vibe, 798 символов). Сводный файл: `E:\\Obsidian\\Anton-Knowledge\\04-Projects\\creator-playbooks-20261129\\cole-medin\\SYNTHESIS.md`.",
+   "lang": "ru",
+   "date": "2026-11-29",
+   "slug": "DR26-11-29-HUB-03-1855-cole-medin-dynamous-ai-mastery-archon-ottomator-strategiya-oss-youtube",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-29-HUB-03-1855-cole-medin-dynamous-ai-mastery-archon-ottomator-strategiya-oss-youtube.md"
+  },
+  {
+   "dr_id": "DR26-11-29-HUB-04-2008",
+   "title": "что люди смотрят и покупают в рилсах и шортсах: безликие форматы Миши против живого дневника (DR26-11-29-HUB-04-2008)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-29",
+   "lang": "ru",
+   "date": "2026-11-29",
+   "slug": "DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m.md"
   }
  ]
 }

@@ -165,3 +165,13 @@ Kohli исследовал девять судей из семи семейст�
 Окно доставки оригиналов обработано архиватором по _RECONCILE-LEDGER.md, раздел 23 ноября 04:52 хаб. Архив хаба напрямую не проверен. Три копии заказа совпали с исходными SHA-256. Изменившаяся копия Grok не перезаписывалась, исходная выгрузка Downloads совпала с исходным SHA-256.
 
 Разбор retro-2026-11-23-p37031-claude-code. Machine MacPro192, Agent Codex, Operator Anton, session P37031.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/prompt.md](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/prompt.md)
+- All sources (168 links): [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/sources.md](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/sources.md)
+
+## Raw model reports
+
+4 reports delivered, synthesis used 4 of 6. [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/README.md)
