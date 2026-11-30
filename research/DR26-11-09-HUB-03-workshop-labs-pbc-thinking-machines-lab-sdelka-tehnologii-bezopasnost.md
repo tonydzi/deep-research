@@ -63,3 +63,12 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-11-10 через gh: 3 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 3 · 🤷 0.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- All sources (18 links): [DR26-11-09-HUB-03-workshop-labs-pbc-thinking-machines-lab-sdelka-tehnologii-bezopasnost/sources.md](DR26-11-09-HUB-03-workshop-labs-pbc-thinking-machines-lab-sdelka-tehnologii-bezopasnost/sources.md)
+
+## Raw model reports
+
+1 reports delivered, synthesis used not recorded. [DR26-11-09-HUB-03-workshop-labs-pbc-thinking-machines-lab-sdelka-tehnologii-bezopasnost/](DR26-11-09-HUB-03-workshop-labs-pbc-thinking-machines-lab-sdelka-tehnologii-bezopasnost/README.md)

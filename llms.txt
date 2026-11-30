@@ -1,10 +1,11 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-365 distilled deep-research reports. Machine-readable index: index.json
+366 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-11-30-HUB-01-0740 (2026-11-30, ru): как сделать контент эмоциональным и болевым, почему ИИ пишет плоско, и что реально работает (DR26-11-30-HUB-01-0740)
 - DR26-11-29-HUB-01-1855 (2026-11-29, ru): Nick Saraev (Maker School $184/мес, Maker Zero и LeftClick): механика воронки, реальная экономика, отзывы и план повторимости 2026
 - DR26-11-29-HUB-03-1855 (2026-11-29, ru): Cole Medin (Dynamous AI Mastery / Archon / oTTomator): стратегия OSS + YouTube -> Circle ($65-$72/мес), отзывы и план повторимости 2026
 - DR26-11-29-HUB-04-2008 (2026-11-29, ru): что люди смотрят и покупают в рилсах и шортсах: безликие форматы Миши против живого дневника (DR26-11-29-HUB-04-2008)

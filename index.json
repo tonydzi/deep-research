@@ -1,6 +1,6 @@
 {
  "generated": "2026-11-30",
- "count": 365,
+ "count": 366,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -3287,6 +3287,15 @@
    "date": "2026-11-29",
    "slug": "DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m.md"
+  },
+  {
+   "dr_id": "DR26-11-30-HUB-01-0740",
+   "title": "как сделать контент эмоциональным и болевым, почему ИИ пишет плоско, и что реально работает (DR26-11-30-HUB-01-0740)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30",
+   "lang": "ru",
+   "date": "2026-11-30",
+   "slug": "DR26-11-30-HUB-01-0740-kak-sdelat-kontent-emotsionalnym-i-bolevym-pochemu-ii-pishet-plosko-i",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-01-0740-kak-sdelat-kontent-emotsionalnym-i-bolevym-pochemu-ii-pishet-plosko-i.md"
   }
  ]
 }

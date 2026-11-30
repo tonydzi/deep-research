@@ -239,6 +239,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
+| [DR26-11-30-HUB-01-0740](research/DR26-11-30-HUB-01-0740-kak-sdelat-kontent-emotsionalnym-i-bolevym-pochemu-ii-pishet-plosko-i.md) | как сделать контент эмоциональным и болевым, почему ИИ пишет плоско, и что реально работает (DR26-11-30-HUB-01 | 2026-11-30 |
 | [DR26-11-29-HUB-01-1855](research/DR26-11-29-HUB-01-1855-nick-saraev-maker-school-184-mes-maker-zero-i-leftclick-mehanika-voron.md) | Nick Saraev (Maker School $184/мес, Maker Zero и LeftClick): механика воронки, реальная экономика, отзывы и пл | 2026-11-29 |
 | [DR26-11-29-HUB-03-1855](research/DR26-11-29-HUB-03-1855-cole-medin-dynamous-ai-mastery-archon-ottomator-strategiya-oss-youtube.md) | Cole Medin (Dynamous AI Mastery / Archon / oTTomator): стратегия OSS + YouTube -> Circle ($65-$72/мес), отзывы | 2026-11-29 |
 | [DR26-11-29-HUB-04-2008](research/DR26-11-29-HUB-04-2008-chto-lyudi-smotryat-i-pokupayut-v-rilsah-i-shortsah-bezlikie-formaty-m.md) | что люди смотрят и покупают в рилсах и шортсах: безликие форматы Миши против живого дневника (DR26-11-29-HUB-0 | 2026-11-29 |
