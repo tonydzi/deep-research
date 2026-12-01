@@ -168,13 +168,3 @@ Kohli исследовал девять судей из семи семейст�
 
 ## Связано
 - thought-2026-11-09-llm-vse-gallyutsinatsiya-panel-8-golosov-voice7735 — evidence_for: Исходная мысль для исследования (mistral; ✓grok+gemini)
-
-
-## Check it yourself: prompt, sources, raw reports
-
-- Prompt: [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/prompt.md](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/prompt.md)
-- All sources (168 links): [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/sources.md](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/sources.md)
-
-## Raw model reports
-
-4 reports delivered, synthesis used 4 of 6. [DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/](DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya/README.md)
