@@ -58,6 +58,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - Оригинальность контента и водяные знаки
 - Comment-to-DM и кодовые слова
 - Дизайн 4-недельного эксперимента и UTM-атрибуция
+- insight-DR-DR26-11-15-MACSTUDIOM4-01-1401-pereliv-trafika-socsetei — same_cluster: перелив аудитории между платформами (mistral; ✓grok+glm+gemini)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

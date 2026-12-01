@@ -67,6 +67,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - one-shot indexing vs file watcher
 - privacy/secret leakage в облачных эмбеддингах
 - budget gate и zero-new-spend
+- insight-DR-DR26-11-01-HUB-03-grepai-v1-2-0-удалённые-эмбеддинги-пилот-рядом-с-c — extends: Продолжение пилота grepai с деталями архитектуры (mistral; ✓grok+gemini)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

@@ -58,6 +58,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - fault-injection tests
 - pgvector / pgvectorscale / ParadeDB
 - LanceDB
+- insight-DR-DR26-11-27-MAYAK-01-хранилища-второй-памяти-агентов-sqlite-ядро-vs-вне — same_cluster: одна тема хранилищ памяти (mistral; ✓grok+glm+gemini)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

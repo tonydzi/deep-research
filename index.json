@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-30",
- "count": 361,
+ "generated": "2026-12-01",
+ "count": 363,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -3251,6 +3251,24 @@
    "date": "2026-11-28",
    "slug": "DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md"
+  },
+  {
+   "dr_id": "DR26-11-30-HUB-02-0833",
+   "title": "девять инженеров, превративших публичный контент в работу, продукт или деньги: проверенные кейсы с пруфами (DR26-11-30-HUB-02-0833)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30",
+   "lang": "ru",
+   "date": "2026-11-30",
+   "slug": "DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il.md"
+  },
+  {
+   "dr_id": "DR26-11-30-HUB-03-0924",
+   "title": "Михаил Тимочко: где его 1,3 млн, весь контент, курс Формула запуска и деньги за скриншотом 31,5 млн (DR26-11-30-HUB-03-0924)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30",
+   "lang": "ru",
+   "date": "2026-11-30",
+   "slug": "DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md"
   }
  ]
 }

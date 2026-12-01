@@ -66,6 +66,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - Канареечная раскатка и откат
 - Переносимая идентичность проекта между хостами
 - Deep Research кворум 4/6
+- insight-DR-DR26-11-01-HUB-07-codeindexer-nettechnologys-использование-во-флоте- — extends: Детализация использования CodeIndexer во флоте (mistral; ✓grok+gemini)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

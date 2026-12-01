@@ -166,6 +166,9 @@ Kohli исследовал девять судей из семи семейст�
 
 Разбор retro-2026-11-23-p37031-claude-code. Machine MacPro192, Agent Codex, Operator Anton, session P37031.
 
+## Связано
+- thought-2026-11-09-llm-vse-gallyutsinatsiya-panel-8-golosov-voice7735 — evidence_for: Исходная мысль для исследования (mistral; ✓grok+gemini)
+
 
 ## Check it yourself: prompt, sources, raw reports
 

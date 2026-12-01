@@ -58,6 +58,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - Claude Code плагины и marketplace
 - Awesome-lists как источник доверия
 - Консолидация и пивоты рынка MCP (Smithery, PulseMCP)
+- insight-DR-DR26-11-17-MAYAK-04-каталоги-mcp-серверов-и-скиллов-типы-бизнес-модели — same_cluster: дублирующий анализ каталогов MCP/скиллов (mistral; ✓grok+glm+gemini)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

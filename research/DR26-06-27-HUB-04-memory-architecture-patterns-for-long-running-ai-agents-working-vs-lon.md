@@ -52,6 +52,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - always-on-memory-pilot
 - turnstate-ledger
 - verify-existing-before-proposing
+- src8 — example_of: Долговременная память для агентов (mistral; ✓grok+glm)
 
 
 ## Check it yourself: prompt, sources, raw reports

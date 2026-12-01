@@ -56,6 +56,9 @@ Machine: Mac · Agent: Claude Opus 5.5 · Operator: Anton · 2026-11-17
 
 Заказали Tony Dzi (Anton Dziatkovskii) и Майкрофт, Palo Alto AI Research Lab.
 
+## Связано
+- insight-DR-DR26-11-17-MAYAK-05-каталоги-скиллов-и-mcp-серверов-типы-монетизация-т — evidence_for: синтез данных по каталогам (mistral; ✓grok+glm+gemini)
+
 
 ## Check it yourself: prompt, sources, raw reports
 

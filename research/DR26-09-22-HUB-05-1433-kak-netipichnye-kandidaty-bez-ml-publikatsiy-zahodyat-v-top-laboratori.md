@@ -53,6 +53,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - cv-positioning-research-adjacent
 - top-ai-lab-hiring-2026
 - compensation-benchmarks-ai-labs
+- insight-DR-DR26-11-19-MACSTUDIOM4-02-0234-стоит-ли-публиковаться-на-ai-ml-конференциях-ради- — contrasts: альтернативный путь в топ-лабы (mistral; ✓glm+gemini)
 
 
 ## Check it yourself: prompt, sources, raw reports

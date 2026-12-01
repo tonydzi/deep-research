@@ -54,6 +54,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - test-after-build-skill
 - always-on-memory-pilot
 - insight-DR-DR26-07-17-HUB-04-conditional-rule-activation-in-llm-agents-lazy-loa — twin DR report on the same conditional rule activation / lazy-loading topic
+- insight-DR-DR26-11-21-HUB-01-0653-маршрутизация-500-скиллов-и-120кб-канона-в-antigra — method_for: оптимизация загрузки правил (mistral; ✓grok+glm+gemini)
 
 
 ## Check it yourself: prompt, sources, raw reports

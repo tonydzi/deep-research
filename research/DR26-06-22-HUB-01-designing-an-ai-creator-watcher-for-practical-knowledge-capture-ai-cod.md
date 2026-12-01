@@ -52,6 +52,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - ai-creator-watcher
 - knowledge-decay-freshness
 - alpha-score-formula
+- insight-DR-DR26-10-27-HUB-06-1703-расширение-ai-creator-watcher-события-первичные-до — extends: Расширение AI Creator Watcher (mistral; ✓grok+glm+gemini)
 
 
 ## Check it yourself: prompt, sources, raw reports

@@ -239,6 +239,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
+| [DR26-11-30-HUB-02-0833](research/DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il.md) | девять инженеров, превративших публичный контент в работу, продукт или деньги: проверенные кейсы с пруфами (DR | 2026-11-30 |
+| [DR26-11-30-HUB-03-0924](research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md) | Михаил Тимочко: где его 1,3 млн, весь контент, курс Формула запуска и деньги за скриншотом 31,5 млн (DR26-11-3 | 2026-11-30 |
 | [DR26-11-28-HUB-02-0204](research/DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo.md) | Google Antigravity 2.0 Orchestrator (Carbon/Neon/Argon + Hydrogen Executor), внутреннее меню, 5 примитивов орк | 2026-11-28 |
 | [DR26-11-27-HUB-02](research/DR26-11-27-HUB-02-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-zerkala-i-zameny-kvoru.md) | Хранилища второй памяти агентов: SQLite-ядро, зеркала и замены (кворум Gemini, ноябрь 2026 | 2026-11-27 |
 | [DR26-11-27-MAYAK-01](research/DR26-11-27-MAYAK-01-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-vs-vneshnie-dvizhki-kv.md) | Хранилища второй памяти агентов: SQLite-ядро vs внешние движки (кворум, Gemini) | 2026-11-27 |
