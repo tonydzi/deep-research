@@ -132,3 +132,7 @@ Machine: хаб (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30
   - Выпуск 1 (`3ca7af24`, 8,4 МБ, 11,4 мин, `probe_episode.py rc=0`): Лёбер, Холмс, Робинсон.
   - Выпуск 2 v2 (`d05993bf`, 8,4 МБ, 11,5 мин, `probe_episode.py rc=0`): Меналавс, Халли, Карпатый.
   - Выпуск 3 v2 (`142b605d`, 9,7 МБ, 13,2 мин, `probe_episode.py rc=0`): Штайнбергер, Браун, Чен, выводы и план.
+
+## Связано
+- leg-grok-stdout — evidence_for: Журнал описывает ход исследования и ограничения проверки просмотров. (codex; ✓grok+glm+mistral)
+- prompt-nine-engineers-cases — method_for: Запрос задаёт проверку кейсов девяти инженеров из исследования. (codex; ✓grok+mistral)
