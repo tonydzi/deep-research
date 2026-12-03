@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-03",
- "count": 365,
+ "count": 364,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -443,24 +443,6 @@
    "date": "",
    "slug": "DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
-  },
-  {
-   "dr_id": "DR26-12-02-MACSTUDIOM4-02-0100",
-   "title": "Свод ДР: как достают пользу из личного фотоархива и что строим мы",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Fable 5.2) · Operator: Anton · 2026-12-02 · S58197",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my.md"
-  },
-  {
-   "dr_id": "DR26-12-02-MACSTUDIOM4-07-1228",
-   "title": "Антибот-стены и браузеры для агента подач: синтез ДР",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-02 · сессия S72809",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3287,6 +3269,15 @@
    "date": "2026-11-30",
    "slug": "DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md"
+  },
+  {
+   "dr_id": "DR26-12-02-MACSTUDIOM4-05-0525",
+   "title": "Лучший оркестратор мульти-LLM команды (модель × харнес) и почему команда тупее одной",
+   "summary": "Какая модель и какой харнес лучше всего оркестрируют мульти-LLM команду, почему команда бывает хуже одного агента и как честно измерять и ротировать оркестраторов на двух машинах.",
+   "lang": "ru",
+   "date": "2026-12-02",
+   "slug": "DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda.md"
   }
  ]
 }
