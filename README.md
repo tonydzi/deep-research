@@ -74,6 +74,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Topic | Date |
 |---|---|---|
+| [DR26-12-03-HUB-01](research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues | 2026-12-03 |
 | [DR26-11-28-MAYAK-01](research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md) | Как харнесы браузерных ИИ-агентов обходят passkey/WebAuthn | 2026-11-28 |
 | [DR26-11-17-MAYAK-01](research/DR26-11-17-MAYAK-01-attributing-codex-chatgpt-subscription-usage-per-session-and-per-machi.md) | Attributing Codex/ChatGPT subscription usage per session and per machine | 2026-11-17 |
 | [DR26-11-01-HUB-02-1433](research/DR26-11-01-HUB-02-1433-codeindexer-codeindexer-dev-svezhest-indeksa-flot-i-reshenie-keep-try.md) | CodeIndexer (codeindexer.dev): свежесть индекса, флот и решение KEEP/TRY/PARK | 2026-11-01 |
@@ -443,8 +444,6 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-15-MACSTUDIOM4-01-1401](research/DR26-11-15-MACSTUDIOM4-01-1401-sintez-dr-pereliv-auditorii-mezhdu-tiktok-instagram-threads-i-x.md) | Синтез ДР: перелив аудитории между TikTok, Instagram, Threads и X |  |
 | [DR26-11-17-MACANTON-01-1941](research/DR26-11-17-MACANTON-01-1941-katalogi-skillov-i-mcp-tulzov-kto-na-chem-zarabatyvaet-i-chto-realno-d.md) | Каталоги скиллов и MCP-тулзов: кто на чём зарабатывает и что реально даёт листинг (синтез ДР) |  |
 | [DR26-11-22-MACPRO192-01-2003](research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | Claude Code без слепого доверия |  |
-| [DR26-12-02-MACSTUDIOM4-02-0100](research/DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my.md) | Свод ДР: как достают пользу из личного фотоархива и что строим мы |  |
-| [DR26-12-02-MACSTUDIOM4-07-1228](research/DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr.md) | Антибот-стены и браузеры для агента подач: синтез ДР |  |
 
 ---
 

@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-04",
- "count": 366,
+ "count": 365,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -443,24 +443,6 @@
    "date": "",
    "slug": "DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
-  },
-  {
-   "dr_id": "DR26-12-02-MACSTUDIOM4-02-0100",
-   "title": "Свод ДР: как достают пользу из личного фотоархива и что строим мы",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Fable 5.2) · Operator: Anton · 2026-12-02 · S58197",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my.md"
-  },
-  {
-   "dr_id": "DR26-12-02-MACSTUDIOM4-07-1228",
-   "title": "Антибот-стены и браузеры для агента подач: синтез ДР",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-02 · сессия S72809",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3296,6 +3278,15 @@
    "date": "2026-12-02",
    "slug": "DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda.md"
+  },
+  {
+   "dr_id": "DR26-12-03-HUB-01",
+   "title": "JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues",
+   "summary": "Whether and how to resubmit the agent-memory package sqlite-graph-memory to JOSS after a Nov 2026 desk-rejection, and which alternative venues or evidence-building steps fit a young tool.",
+   "lang": "en",
+   "date": "2026-12-03",
+   "slug": "DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md"
   }
  ]
 }
