@@ -1,12 +1,11 @@
 # Research history
 
-364 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
+363 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
-| [DR26-12-02-MACSTUDIOM4-02-0100](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-02-0100-svod-dr-kak-dostayut-polzu-iz-lichnogo-fotoarhiva-i-chto-stroim-my.md) | 2026-12-02 | Польза из личного фотоархива 182k: кто и как делает выжимку, иерархия дистилляции, алфа-кейсы, дизайн скилла | 4 | ? |  |
+| [DR26-12-03-HUB-01](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | 2026-12-03 | DR26-12-03-MACSTUDIOM4-02-0005 — JOSS resubmission sqlite-graph-memory | ? | ? |  |
 | [DR26-12-02-MACSTUDIOM4-05-0525](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda.md) | 2026-12-02 | кто лучший оркестратор мульти-LLM команды: модель x харнес, ротация, две машины | 4 | 4/6 |  |
-| [DR26-12-02-MACSTUDIOM4-07-1228](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-07-1228-antibot-steny-i-brauzery-dlya-agenta-podach-sintez-dr.md) | 2026-12-02 | Антибот-стены и браузеры для агента подач: почему Playwright Firefox прошёл Indeed/Reddit, а Chromium BLOCKED; | 6 | 6/6 |  |
 | [DR26-11-30-HUB-02-0833](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il.md) | 2026-11-30 | Девять инженеров, превративших публичный контент в работу, продукт или деньги (Menelaws, Loeber, Hallie, Robin | 1 | 3/6 |  |
 | [DR26-11-30-HUB-03-0924](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md) | 2026-11-30 | Михаил Тимочко: карта аудитории 1,3 млн по площадкам, весь контент, курс Формула запуска и деньги за скриншото | 1 | 2/6 |  |
 | [DR26-11-28-HUB-02-0204](https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-HUB-02-0204-google-antigravity-2-0-orchestrator-carbon-neon-argon-hydrogen-executo.md) | 2026-11-28 | Antigravity 2.0 Orchestrator (Carbon/Neon/Argon + Hydrogen Executor), внутреннее меню Planner/Executor/Effort, | ? | ? |  |
