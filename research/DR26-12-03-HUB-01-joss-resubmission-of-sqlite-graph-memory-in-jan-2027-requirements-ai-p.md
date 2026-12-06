@@ -6,6 +6,13 @@ lang: en
 source: Palo Alto AI Research Lab — deep research programme
 ---
 
+> [!warning] Корректировка (судья ДР, Mac, Claude Sonnet 5.5, сессия A84919, 05.12.2026)
+> Строка «есть только раздел Gemini» неверна: живая нога «внутренний архив лаборатории» (48 КБ) лежала с 03.12. Список пробелов ниже верен только для Gemini.
+> Политика ИИ в этой заметке неверна. Grok цитирует JOSS: «AI is not allowed for conversational interactions between authors and editors or reviewers unless it is being used for translation purposes» (живую страницу судья не открывал).
+> Вывод Grok: не подавать повторно 04.01.2027; жёсткие ворота: показанное исследовательское влияние, вопрос «исследовательский ли это софт», неполный список авторов; открыть запрос в pyOpenSci. Gemini согласен с переносом.
+> Это дубль ID разведки DR26-12-03-MACSTUDIOM4-02-0005 (в реестре она ещё running, 2 ноги из 6). Связано: MOC-Deep-Research-2026-09.
+
+
 # Insight (DR DR26-12-03-HUB-01): JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues
 
 > Whether and how to resubmit the agent-memory package sqlite-graph-memory to JOSS after a Nov 2026 desk-rejection, and which alternative venues or evidence-building steps fit a young tool.

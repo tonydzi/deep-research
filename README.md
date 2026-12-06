@@ -240,6 +240,9 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
+| [DR26-12-04-MACSTUDIOM4-01-0237](research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md) | Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка | 2026-12-04 |
+| [DR26-12-03-MAYAK-01](research/DR26-12-03-MAYAK-01-povtornaya-podacha-sqlite-graph-memory-v-joss-yanv-2027-trebovaniya-ii.md) | Повторная подача sqlite-graph-memory в JOSS (янв. 2027): требования, ИИ-политика, риски | 2026-12-03 |
+| [DR26-12-02-MACSTUDIOM4-03-0314](research/DR26-12-02-MACSTUDIOM4-03-0314-skill-orkestrator-multi-llm-pretsedenty-empirika-vybor-lidera.md) | Skill-оркестратор мульти-LLM: прецеденты, эмпирика, выбор лидера | 2026-12-02 |
 | [DR26-12-02-MACSTUDIOM4-05-0525](research/DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda.md) | Лучший оркестратор мульти-LLM команды (модель × харнес) и почему команда тупее одной | 2026-12-02 |
 | [DR26-11-30-HUB-02-0833](research/DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il.md) | девять инженеров, превративших публичный контент в работу, продукт или деньги: проверенные кейсы с пруфами (DR | 2026-11-30 |
 | [DR26-11-30-HUB-03-0924](research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md) | Михаил Тимочко: где его 1,3 млн, весь контент, курс Формула запуска и деньги за скриншотом 31,5 млн (DR26-11-3 | 2026-11-30 |
@@ -444,6 +447,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-15-MACSTUDIOM4-01-1401](research/DR26-11-15-MACSTUDIOM4-01-1401-sintez-dr-pereliv-auditorii-mezhdu-tiktok-instagram-threads-i-x.md) | Синтез ДР: перелив аудитории между TikTok, Instagram, Threads и X |  |
 | [DR26-11-17-MACANTON-01-1941](research/DR26-11-17-MACANTON-01-1941-katalogi-skillov-i-mcp-tulzov-kto-na-chem-zarabatyvaet-i-chto-realno-d.md) | Каталоги скиллов и MCP-тулзов: кто на чём зарабатывает и что реально даёт листинг (синтез ДР) |  |
 | [DR26-11-22-MACPRO192-01-2003](research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | Claude Code без слепого доверия |  |
+| [DR26-12-05-HUB-02-0828](research/DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li.md) | Синтез DR26-12-05-HUB-02-0828 — Баг-баунти для Антона 2026–2027: есть ли деньги и сколько |  |
+| [DR26-12-05-HUB-03-0846](research/DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct.md) | Синтез DR26-12-05-HUB-03-0846: Maritime и open-instinct |  |
 
 ---
 

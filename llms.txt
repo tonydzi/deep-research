@@ -1,11 +1,14 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-365 distilled deep-research reports. Machine-readable index: index.json
+370 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-04-MACSTUDIOM4-01-0237 (2026-12-04, ru): Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка
 - DR26-12-03-HUB-01 (2026-12-03, en): JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues
+- DR26-12-03-MAYAK-01 (2026-12-03, ru): Повторная подача sqlite-graph-memory в JOSS (янв. 2027): требования, ИИ-политика, риски
+- DR26-12-02-MACSTUDIOM4-03-0314 (2026-12-02, ru): Skill-оркестратор мульти-LLM: прецеденты, эмпирика, выбор лидера
 - DR26-12-02-MACSTUDIOM4-05-0525 (2026-12-02, ru): Лучший оркестратор мульти-LLM команды (модель × харнес) и почему команда тупее одной
 - DR26-11-30-HUB-02-0833 (2026-11-30, ru): девять инженеров, превративших публичный контент в работу, продукт или деньги: проверенные кейсы с пруфами (DR26-11-30-HUB-02-0833)
 - DR26-11-30-HUB-03-0924 (2026-11-30, ru): Михаил Тимочко: где его 1,3 млн, весь контент, курс Формула запуска и деньги за скриншотом 31,5 млн (DR26-11-30-HUB-03-0924)
@@ -370,3 +373,5 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-11-15-MACSTUDIOM4-01-1401 (, ru): Синтез ДР: перелив аудитории между TikTok, Instagram, Threads и X
 - DR26-11-17-MACANTON-01-1941 (, ru): Каталоги скиллов и MCP-тулзов: кто на чём зарабатывает и что реально даёт листинг (синтез ДР)
 - DR26-11-22-MACPRO192-01-2003 (, ru): Claude Code без слепого доверия
+- DR26-12-05-HUB-02-0828 (, ru): Синтез DR26-12-05-HUB-02-0828 — Баг-баунти для Антона 2026–2027: есть ли деньги и сколько
+- DR26-12-05-HUB-03-0846 (, ru): Синтез DR26-12-05-HUB-03-0846: Maritime и open-instinct

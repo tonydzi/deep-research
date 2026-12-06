@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05",
- "count": 365,
+ "generated": "2026-12-06",
+ "count": 370,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -443,6 +443,24 @@
    "date": "",
    "slug": "DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
+  },
+  {
+   "dr_id": "DR26-12-05-HUB-02-0828",
+   "title": "Синтез DR26-12-05-HUB-02-0828 — Баг-баунти для Антона 2026–2027: есть ли деньги и сколько",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Opus 4.8 · Operator: Anton · 2026-12-05",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li.md"
+  },
+  {
+   "dr_id": "DR26-12-05-HUB-03-0846",
+   "title": "Синтез DR26-12-05-HUB-03-0846: Maritime и open-instinct",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-05",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3271,6 +3289,15 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den.md"
   },
   {
+   "dr_id": "DR26-12-02-MACSTUDIOM4-03-0314",
+   "title": "Skill-оркестратор мульти-LLM: прецеденты, эмпирика, выбор лидера",
+   "summary": "Что литература и практика 2025–2026 говорят о дизайне скилла /orchestrate и протокола ORCH-BID: проверка гипотез H1–H5 про сильного оркестратора, кросс-семейных писателя и ломателя, торг за лидерство, запрет оркестратору писать код и размер группы 3–5.",
+   "lang": "ru",
+   "date": "2026-12-02",
+   "slug": "DR26-12-02-MACSTUDIOM4-03-0314-skill-orkestrator-multi-llm-pretsedenty-empirika-vybor-lidera",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-02-MACSTUDIOM4-03-0314-skill-orkestrator-multi-llm-pretsedenty-empirika-vybor-lidera.md"
+  },
+  {
    "dr_id": "DR26-12-02-MACSTUDIOM4-05-0525",
    "title": "Лучший оркестратор мульти-LLM команды (модель × харнес) и почему команда тупее одной",
    "summary": "Какая модель и какой харнес лучше всего оркестрируют мульти-LLM команду, почему команда бывает хуже одного агента и как честно измерять и ротировать оркестраторов на двух машинах.",
@@ -3282,11 +3309,29 @@
   {
    "dr_id": "DR26-12-03-HUB-01",
    "title": "JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues",
-   "summary": "Whether and how to resubmit the agent-memory package sqlite-graph-memory to JOSS after a Nov 2026 desk-rejection, and which alternative venues or evidence-building steps fit a young tool.",
+   "summary": "[!warning] Корректировка (судья ДР, MacBook-Anton, Claude Sonnet 5.5, сессия A84919, 05.12.2026) Строка «есть только раздел Gemini» неверна: живая нога `_machine-bus/_dr/queue/DR26-12-03-MACSTUDIOM4-02-0005/results/grok.md` (48 КБ) лежала с 03.12. Список пробелов ниже верен только для Gemini. Политика ИИ в этой заметке неверна. Grok цитирует JOSS: «AI is not allowed for conversational interactions between authors and editors or reviewers unless it is being used for translation purposes» (живую страницу судья не открывал). Вывод Grok: не подавать повторно 04.01.2027; жёсткие ворота: показанное исследовательское влияние, вопрос «исследовательский ли это софт», неполный список авторов; открыть запрос в pyOpenSci. Gemini согласен с переносом.",
    "lang": "en",
    "date": "2026-12-03",
    "slug": "DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md"
+  },
+  {
+   "dr_id": "DR26-12-03-MAYAK-01",
+   "title": "Повторная подача sqlite-graph-memory в JOSS (янв. 2027): требования, ИИ-политика, риски",
+   "summary": "Можно ли и стоит ли повторно подавать пакет sqlite-graph-memory в JOSS 4 января 2027 после desk-reject (#11630), и какие альтернативы есть.",
+   "lang": "ru",
+   "date": "2026-12-03",
+   "slug": "DR26-12-03-MAYAK-01-povtornaya-podacha-sqlite-graph-memory-v-joss-yanv-2027-trebovaniya-ii",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-MAYAK-01-povtornaya-podacha-sqlite-graph-memory-v-joss-yanv-2027-trebovaniya-ii.md"
+  },
+  {
+   "dr_id": "DR26-12-04-MACSTUDIOM4-01-0237",
+   "title": "Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка",
+   "summary": "Как продакшн-системы и исследователи строят состязательное мульти-LLM код-ревью, что измерено про панели судей и как калибровать панель на внедрённых багах, чтобы решить про канарейку панели ломателей v2.",
+   "lang": "ru",
+   "date": "2026-12-04",
+   "slug": "DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md"
   }
  ]
 }
