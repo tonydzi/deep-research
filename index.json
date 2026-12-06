@@ -3163,6 +3163,15 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-10-HUB-04-1439-web-summit-2026-realno-li-yadernoe-pitanie-tsod-k-2030-i-kak-proveryat.md"
   },
   {
+   "dr_id": "DR26-11-12-MAYAK-01",
+   "title": "Экономика bug bounty 2024–2026 и 90-дневный план монетизации OSS-вкладов",
+   "summary": "Чем bug bounty отличается от платных OSS-баунти и OSS-вклада, сколько реально платят площадки и какой 90-дневный план монетизации подходит команде с агентными PR.",
+   "lang": "ru",
+   "date": "2026-11-12",
+   "slug": "DR26-11-12-MAYAK-01-ekonomika-bug-bounty-2024-2026-i-90-dnevnyy-plan-monetizatsii-oss-vkla",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-12-MAYAK-01-ekonomika-bug-bounty-2024-2026-i-90-dnevnyy-plan-monetizatsii-oss-vkla.md"
+  },
+  {
    "dr_id": "DR26-11-13-MACANTON-01-0708",
    "title": "Apple Photos: «embedding revision mismatch», что это и что делать",
    "summary": "1. Не делать Repair Library, не чистить контейнеры и кэши mediaanalysisd, не отключать демоны. 2. Ограниченный read-only замер логов (затухание всплесков со временем: если не затухают, миграция опровергнута). 3. Один минимальный Feedback Assistant репорт: подпись, точное время, sysdiagnose, замеры CPU, без заявления «доказанный баг».",
@@ -3251,6 +3260,15 @@
    "date": "2026-11-27",
    "slug": "DR26-11-27-MAYAK-01-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-vs-vneshnie-dvizhki-kv",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-27-MAYAK-01-hranilischa-vtoroy-pamyati-agentov-sqlite-yadro-vs-vneshnie-dvizhki-kv.md"
+  },
+  {
+   "dr_id": "DR26-11-28-HUB-01-0158",
+   "title": "Автоматизация вертикальных шортсов TikTok/Reels: конвейер от трендов до автопубликации",
+   "summary": "Какие готовые инструменты, API и репозитории закрывают пять стадий конвейера вертикальных шортсов (тренды, сценарий, говорящая голова, сборка, публикация) для одного инженера в бюджете до $100/мес.",
+   "lang": "mixed",
+   "date": "2026-11-28",
+   "slug": "DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov.md"
   },
   {
    "dr_id": "DR26-11-28-HUB-02-0204",

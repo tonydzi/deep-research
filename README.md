@@ -75,6 +75,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | ID | Topic | Date |
 |---|---|---|
 | [DR26-12-03-HUB-01](research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues | 2026-12-03 |
+| [DR26-11-28-HUB-01-0158](research/DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov.md) | Автоматизация вертикальных шортсов TikTok/Reels: конвейер от трендов до автопубликации | 2026-11-28 |
 | [DR26-11-28-MAYAK-01](research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md) | Как харнесы браузерных ИИ-агентов обходят passkey/WebAuthn | 2026-11-28 |
 | [DR26-11-17-MAYAK-01](research/DR26-11-17-MAYAK-01-attributing-codex-chatgpt-subscription-usage-per-session-and-per-machi.md) | Attributing Codex/ChatGPT subscription usage per session and per machine | 2026-11-17 |
 | [DR26-11-01-HUB-02-1433](research/DR26-11-01-HUB-02-1433-codeindexer-codeindexer-dev-svezhest-indeksa-flot-i-reshenie-keep-try.md) | CodeIndexer (codeindexer.dev): свежесть индекса, флот и решение KEEP/TRY/PARK | 2026-11-01 |
@@ -256,6 +257,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-17-MAYAK-04](research/DR26-11-17-MAYAK-04-katalogi-mcp-serverov-i-skillov-tipy-biznes-modeli-trafik-vhody-noyabr.md) | Каталоги MCP-серверов и скиллов: типы, бизнес-модели, трафик, входы (ноябрь 2026) | 2026-11-17 |
 | [DR26-11-17-MAYAK-05](research/DR26-11-17-MAYAK-05-katalogi-skillov-i-mcp-serverov-tipy-monetizatsiya-trafik-vhody-noyabr.md) | Каталоги скиллов и MCP-серверов: типы, монетизация, трафик, входы (ноябрь 2026) | 2026-11-17 |
 | [DR26-11-13-MACANTON-01-0708](research/DR26-11-13-MACANTON-01-0708-apple-photos-embedding-revision-mismatch-chto-eto-i-chto-delat.md) | Apple Photos: «embedding revision mismatch», что это и что делать | 2026-11-15 |
+| [DR26-11-12-MAYAK-01](research/DR26-11-12-MAYAK-01-ekonomika-bug-bounty-2024-2026-i-90-dnevnyy-plan-monetizatsii-oss-vkla.md) | Экономика bug bounty 2024–2026 и 90-дневный план монетизации OSS-вкладов | 2026-11-12 |
 | [DR26-11-10-HUB-04-1439](research/DR26-11-10-HUB-04-1439-web-summit-2026-realno-li-yadernoe-pitanie-tsod-k-2030-i-kak-proveryat.md) | Web Summit 2026: реально ли ядерное питание ЦОД к 2030 и как проверять обещания панели | 2026-11-10 |
 | [DR26-11-09-HUB-03](research/DR26-11-09-HUB-03-workshop-labs-pbc-thinking-machines-lab-sdelka-tehnologii-bezopasnost.md) | Workshop Labs PBC × Thinking Machines Lab: сделка, технологии, безопасность, benchmark | 2026-11-09 |
 | [DR26-11-05-HUB-01-0805](research/DR26-11-05-HUB-01-0805-nochnoy-son-ii-agenta-sleep-time-compute-refleksiya-dnya-zagotovki-otv.md) | Ночной сон ИИ-агента: sleep-time compute, рефлексия дня, заготовки ответов | 2026-11-05 |
