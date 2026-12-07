@@ -1,10 +1,6 @@
 {
  "generated": "2026-12-07",
-<<<<<<< Updated upstream
- "count": 371,
-=======
  "count": 370,
->>>>>>> Stashed changes
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -449,18 +445,6 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
   },
   {
-<<<<<<< Updated upstream
-   "dr_id": "DR26-12-07-HUB-01-0216",
-   "title": "Мария Горских: кто она и как с ней говорить 11.12",
-   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-07",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-07-HUB-01-0216-mariya-gorskih-kto-ona-i-kak-s-ney-govorit-11-12",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-07-HUB-01-0216-mariya-gorskih-kto-ona-i-kak-s-ney-govorit-11-12.md"
-  },
-  {
-=======
->>>>>>> Stashed changes
    "dr_id": "DR26-05-01-HUB-01",
    "title": "Рынок и поставщики вокруг OpenClaw: сетапы, интеграторы, риски и альтернативы",
    "summary": "Отчёт картирует модели развёртывания OpenClaw (self-host/интегратор/managed/обёртки), оценивает стоимость и сроки внедрения, проверяет due diligence по ключевым вендорам (Entropic, ClawUp и др.) и разбирает риски экосистемы skills/экспонированных инстансов.",
