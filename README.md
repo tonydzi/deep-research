@@ -449,8 +449,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-15-MACSTUDIOM4-01-1401](research/DR26-11-15-MACSTUDIOM4-01-1401-sintez-dr-pereliv-auditorii-mezhdu-tiktok-instagram-threads-i-x.md) | Синтез ДР: перелив аудитории между TikTok, Instagram, Threads и X |  |
 | [DR26-11-17-MACANTON-01-1941](research/DR26-11-17-MACANTON-01-1941-katalogi-skillov-i-mcp-tulzov-kto-na-chem-zarabatyvaet-i-chto-realno-d.md) | Каталоги скиллов и MCP-тулзов: кто на чём зарабатывает и что реально даёт листинг (синтез ДР) |  |
 | [DR26-11-22-MACPRO192-01-2003](research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | Claude Code без слепого доверия |  |
-| [DR26-12-05-HUB-02-0828](research/DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li.md) | Синтез DR26-12-05-HUB-02-0828 — Баг-баунти для Антона 2026–2027: есть ли деньги и сколько |  |
-| [DR26-12-05-HUB-03-0846](research/DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct.md) | Синтез DR26-12-05-HUB-03-0846: Maritime и open-instinct |  |
+| [DR26-12-07-HUB-01-0216](research/DR26-12-07-HUB-01-0216-mariya-gorskih-kto-ona-i-kak-s-ney-govorit-11-12.md) | Мария Горских: кто она и как с ней говорить 11.12 |  |
 
 ---
 

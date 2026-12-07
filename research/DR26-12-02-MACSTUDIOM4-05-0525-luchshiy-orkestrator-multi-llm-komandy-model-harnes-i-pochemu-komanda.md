@@ -62,6 +62,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - bandit и Thompson sampling
 - парное сравнение Bradley-Terry
 - мощность теста и размер выборки
+- insight-DR-DR26-12-02-MACSTUDIOM4-03-0314-skill-оркестратор-мульти-llm-прецеденты-эмпирика-в — same_cluster: Оба исследования разбирают устройство и руководство мульти-LLM командой. (codex; ✓grok+mistral)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->

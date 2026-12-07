@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06",
- "count": 370,
+ "generated": "2026-12-07",
+ "count": 371,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -445,22 +445,13 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
   },
   {
-   "dr_id": "DR26-12-05-HUB-02-0828",
-   "title": "Синтез DR26-12-05-HUB-02-0828 — Баг-баунти для Антона 2026–2027: есть ли деньги и сколько",
-   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Opus 4.8 · Operator: Anton · 2026-12-05",
+   "dr_id": "DR26-12-07-HUB-01-0216",
+   "title": "Мария Горских: кто она и как с ней говорить 11.12",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-07",
    "lang": "ru",
    "date": "",
-   "slug": "DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-05-HUB-02-0828-sintez-dr26-12-05-hub-02-0828-bag-baunti-dlya-antona-2026-2027-est-li.md"
-  },
-  {
-   "dr_id": "DR26-12-05-HUB-03-0846",
-   "title": "Синтез DR26-12-05-HUB-03-0846: Maritime и open-instinct",
-   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-05",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-05-HUB-03-0846-sintez-dr26-12-05-hub-03-0846-maritime-i-open-instinct.md"
+   "slug": "DR26-12-07-HUB-01-0216-mariya-gorskih-kto-ona-i-kak-s-ney-govorit-11-12",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-07-HUB-01-0216-mariya-gorskih-kto-ona-i-kak-s-ney-govorit-11-12.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
