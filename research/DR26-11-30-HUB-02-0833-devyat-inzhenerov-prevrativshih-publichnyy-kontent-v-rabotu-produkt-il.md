@@ -136,3 +136,13 @@ Machine: хаб (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30
 ## Связано
 - leg-grok-stdout — evidence_for: Журнал описывает ход исследования и ограничения проверки просмотров. (codex; ✓grok+glm+mistral)
 - prompt-nine-engineers-cases — method_for: Запрос задаёт проверку кейсов девяти инженеров из исследования. (codex; ✓grok+mistral)
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/prompt.md](DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/prompt.md)
+- All sources (66 links): [DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/sources.md](DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/sources.md)
+
+## Raw model reports
+
+1 reports delivered, synthesis used 3 of 6. [DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/](DR26-11-30-HUB-02-0833-devyat-inzhenerov-prevrativshih-publichnyy-kontent-v-rabotu-produkt-il/README.md)

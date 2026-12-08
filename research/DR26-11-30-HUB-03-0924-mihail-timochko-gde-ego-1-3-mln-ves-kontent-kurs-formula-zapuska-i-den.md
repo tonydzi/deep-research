@@ -65,3 +65,13 @@ Machine: хаб (Хаб) · Agent: Antigravity · Operator: Anton · 2026-11-30
 ## 6. Неизвестное
 
 - Прямой счёт Instagram и методика старых 1,3 млн; другие аккаунты (TikTok, VK, Threads, X, Boosty) и рассылка; число активных платящих в клубе; бухгалтерская разбивка запусков; независимые отзывы и статистика возвратов; живые счётчики YouTube.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/prompt.md](DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/prompt.md)
+- All sources (70 links): [DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/sources.md](DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/sources.md)
+
+## Raw model reports
+
+1 reports delivered, synthesis used 2 of 6. [DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/](DR26-11-30-HUB-03-0924-mihail-timochko-gde-ego-1-3-mln-ves-kontent-kurs-formula-zapuska-i-den/README.md)
