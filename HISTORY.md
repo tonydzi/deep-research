@@ -1,9 +1,11 @@
 # Research history
 
-368 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
+370 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
+| [DR26-12-08-MACSTUDIOM4-04-1417](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr.md) | 2026-12-08 | Рынок личных ИИ-агентов, конкуренты Maritime, безопасность агентов в браузере и банке | 4 | 4/6 |  |
+| [DR26-12-08-MACSTUDIOM4-05-1518](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | 2026-12-08 | CoreWeave Forge: что продаёт для fine-tune и evals агентов, кейсы моделей | 5 | 5/5 |  |
 | [DR26-12-04-MACSTUDIOM4-01-0237](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md) | 2026-12-04 | Панель ломателей: как другие строят состязательное мульти-LLM ревью и как его калибровать | 5 | 4/6 |  |
 | [DR26-12-03-HUB-01](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | 2026-12-03 | DR26-12-03-MACSTUDIOM4-02-0005 — JOSS resubmission sqlite-graph-memory (Дубль ID MACSTUDIOM4-02-0005. Синтез в | ? | ? |  |
 | [DR26-12-03-MAYAK-01](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-03-MAYAK-01-povtornaya-podacha-sqlite-graph-memory-v-joss-yanv-2027-trebovaniya-ii.md) | 2026-12-03 | DR26-12-03-MACSTUDIOM4-02-0005 — JOSS resubmission sqlite-graph-memory (Дубль ID MACSTUDIOM4-02-0005: своей оч | ? | ? |  |

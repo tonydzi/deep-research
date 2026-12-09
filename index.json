@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-08",
- "count": 370,
+ "generated": "2026-12-09",
+ "count": 372,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -366,7 +366,7 @@
   {
    "dr_id": "DR26-10-25-HUB-02-1107",
    "title": "Связка Claude Code + Codex на одной машине: синтез ДР DR26-10-25-HUB-02-1107",
-   "summary": "⚠️ ПОПРАВКА 26.10 (BLOCK ревьюера Codex, письма 1989394 и 1989441, ревью `docs/dr-review-DR26-10-25-HUB-02-1107-codex.md` sha FB35CDA7…; пункты проверены Claude H49827 по файлам ног). Прежний пункт 1 «4 из 4 ног: Codex пишет» был ЛОЖЬЮ синтеза, прежний пункт 2 читал замер неверно. Исправленный вердикт ниже; прежний текст в бэкапе `_app-backups/insight-DR26-10-25-HUB-02-1107-before-codex-block-20261026.md`.",
+   "summary": "Проверка 08.12.2026: [[audit-2026-12-08-codex-review-pair-research]]. Числа двух статей и ограничение Windows сверены с первоисточниками. В толчке 2 полные Mistral/Gemini получены с хаба, совпадение исторических SHA256 проверено; ссылки и оговорки в аудите. Независимая приёмка остаётся открытой. Дальнейшие сведения о локальных версиях, hooks и обмене относятся к октябрьскому Windows-хабу, а не к текущему Mac. ⚠️ ПОПРАВКА 26.10 (BLOCK ревьюера Codex, письма 1989394 и 1989441, ревью `docs/dr-review-DR26-10-25-HUB-02-1107-codex.md` sha FB35CDA7…; пункты проверены Claude H49827 по файлам ног). Прежний пункт 1 «4 из 4 ног: Codex пишет» был ЛОЖЬЮ синтеза, прежний пункт 2 читал замер неверно. Исправленный вердикт ниже; прежний текст в бэкапе `_app-backups/insight-DR26-10-25-HUB-02-1107-before-codex-block-20261026.md`.",
    "lang": "ru",
    "date": "",
    "slug": "DR26-10-25-HUB-02-1107-svyazka-claude-code-codex-na-odnoy-mashine-sintez-dr-dr26-10-25-hub-02",
@@ -443,6 +443,24 @@
    "date": "",
    "slug": "DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md"
+  },
+  {
+   "dr_id": "DR26-12-08-MACSTUDIOM4-04-1417",
+   "title": "Рынок личных ИИ-агентов, конкуренты Maritime, браузер и банк (синтез ДР, 4 из 6 ног)",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) S92852 · Operator: Anton · 2026-12-08",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr.md"
+  },
+  {
+   "dr_id": "DR26-12-08-MACSTUDIOM4-05-1518",
+   "title": "CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518)",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-08 · рутина auto-macstudiom4-261208-dr-runner-05-1518 · сессия S16697",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
