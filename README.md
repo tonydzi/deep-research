@@ -74,6 +74,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Topic | Date |
 |---|---|---|
+| [DR26-12-08-HUB-01-1638](research/DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a.md) | Реестр builder-first ИИ-сообществ и стратегия комьюнити для Palo Alto AI Research Lab | 2026-12-08 |
 | [DR26-12-03-HUB-01](research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues | 2026-12-03 |
 | [DR26-11-28-HUB-01-0158](research/DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov.md) | Автоматизация вертикальных шортсов TikTok/Reels: конвейер от трендов до автопубликации | 2026-11-28 |
 | [DR26-11-28-MAYAK-01](research/DR26-11-28-MAYAK-01-kak-harnesy-brauzernyh-ii-agentov-obhodyat-passkey-webauthn.md) | Как харнесы браузерных ИИ-агентов обходят passkey/WebAuthn | 2026-11-28 |
@@ -241,6 +242,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
+| [DR26-12-09-HUB-01](research/DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing.md) | Графовая БД (Neo4j) вместо RAG: что правда, что маркетинг | 2026-12-09 |
+| [DR26-12-08-HUB-04-1910](research/DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r.md) | Графовая БД Neo4j против RAG: GraphRAG, text2cypher, заменяет ли граф RAG | 2026-12-08 |
 | [DR26-12-04-MACSTUDIOM4-01-0237](research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md) | Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка | 2026-12-04 |
 | [DR26-12-03-MAYAK-01](research/DR26-12-03-MAYAK-01-povtornaya-podacha-sqlite-graph-memory-v-joss-yanv-2027-trebovaniya-ii.md) | Повторная подача sqlite-graph-memory в JOSS (янв. 2027): требования, ИИ-политика, риски | 2026-12-03 |
 | [DR26-12-02-MACSTUDIOM4-03-0314](research/DR26-12-02-MACSTUDIOM4-03-0314-skill-orkestrator-multi-llm-pretsedenty-empirika-vybor-lidera.md) | Skill-оркестратор мульти-LLM: прецеденты, эмпирика, выбор лидера | 2026-12-02 |

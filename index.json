@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09",
- "count": 372,
+ "generated": "2026-12-10",
+ "count": 375,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -3350,6 +3350,33 @@
    "date": "2026-12-04",
    "slug": "DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md"
+  },
+  {
+   "dr_id": "DR26-12-08-HUB-01-1638",
+   "title": "Реестр builder-first ИИ-сообществ и стратегия комьюнити для Palo Alto AI Research Lab",
+   "summary": "Копировать ли модель AI Tinkerers и на чём зарабатывать: реестр builder-first ИИ-сообществ, их монетизация, юнит-экономика митапа и варианты входа для малой европейской лаборатории.",
+   "lang": "mixed",
+   "date": "2026-12-08",
+   "slug": "DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a.md"
+  },
+  {
+   "dr_id": "DR26-12-08-HUB-04-1910",
+   "title": "Графовая БД Neo4j против RAG: GraphRAG, text2cypher, заменяет ли граф RAG",
+   "summary": "Можно ли с графовой БД (Neo4j) отказаться от RAG: что правда, что маркетинг, и какой слой памяти выбрать (вектор, граф или гибрид).",
+   "lang": "ru",
+   "date": "2026-12-08",
+   "slug": "DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r.md"
+  },
+  {
+   "dr_id": "DR26-12-09-HUB-01",
+   "title": "Графовая БД (Neo4j) вместо RAG: что правда, что маркетинг",
+   "summary": "Может ли графовая БД вроде Neo4j заменить RAG, или это маркетинговая подмена: в каких задачах граф реально выигрывает у vector RAG, а в каких нет.",
+   "lang": "ru",
+   "date": "2026-12-09",
+   "slug": "DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing.md"
   }
  ]
 }

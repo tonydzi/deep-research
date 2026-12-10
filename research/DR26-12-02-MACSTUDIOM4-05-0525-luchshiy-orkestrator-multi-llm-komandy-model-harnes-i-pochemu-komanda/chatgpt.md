@@ -1,0 +1,1559 @@
+# DR26-12-02-MACSTUDIOM4-05-0525 — raw report from chatgpt
+
+> Unedited output of one model. Our reconciled synthesis is the page one level up.
+
+- link "Skip to content":
+  - /url: "#_R_alqm79l6b9r7dccgql9arad5_"
+- complementary:
+  - navigation "App navigation":
+    - button "Home":
+      - generic: Home
+    - button "Space":
+      - generic: Space
+    - button "Scheduled":
+      - generic: Scheduled
+    - button "Plugins":
+      - generic: Plugins
+    - button "Explore":
+      - generic: Explore
+    - button "Sites":
+      - generic: Sites
+    - button "Codex":
+      - generic: Codex
+    - button "Usage":
+    - button "Open profile menu"
+  - navigation "Home"
+- main:
+  - button "New chat":
+  - generic: Исследование оркестратора команды
+  - button "Chat actions":
+  - button "Share":
+  - region "Conversation":
+    - heading "You said:" [level=4]
+    - paragraph:
+      - link "Deep research":
+        - /url: /settings/plugins-settings/apps/connector_openai_deep_research
+        - generic: Deep research
+      - text: "# Deep Research: кто лучший ОРКЕСТРАТОР мульти-LLM команды (модель × харнес) и почему команда нейросетей бывает тупее одной"
+      - text: "Контекст: у нас флот из 2 рабочих машин и ~10 LLM-рельс (Claude Opus/Sonnet/Haiku 5.5 и Fable 5, GPT-6.x Astra/Sol/Terra и Codex CLI, Gemini 4 Carbon/Argon/Neon/Hydrogen, Grok 4.7, GLM-5.3, Mistral, Kimi, Qwen, DeepSeek, Cursor, Antigravity). Задача из голосовой шины приходит нескольким LLM сразу. В нашем подкасте про «команда тупее одного» заметили: Codex всё время перехватывал руль и рулил остальными. Нужно решить: кого и как назначать оркестратором, и как измерить это честно на сотнях сессий."
+      - text: "Вопросы (нужны цифры, ссылки на первоисточники, дата, пометка «не подтверждено» где нет доказательств):"
+      - text: "1. Эмпирика «кто лучший оркестратор»: есть ли бенчмарки/статьи, где одну и ту же команду исполнителей ведут РАЗНЫЕ модели-оркестраторы (мульти-агентные бенчи, MAST/MultiAgentBench, Anthropic multi-agent research, Cognition «don't build multi-agents», AgentBench, GAIA/SWE-bench с планировщиком, OpenAI/Google/xAI публикации). Что известно про Claude vs GPT vs Gemini vs Grok в роли planner/supervisor."
+      - text: "2. Харнес против модели: сколько результата даёт харнес (Claude Code, Codex CLI, Gemini CLI, Cursor, Antigravity, Aider) при той же модели. Разложение дисперсии «модель vs харнес vs промпт»."
+      - text: "3. Почему команда тупее одного: «самоуверенный лидер/доминирование», sycophancy и conformity в мульти-LLM дебатах, self-preference bias (модель любит ответы своей семьи), position bias, коррелированные ошибки. Цифры."
+      - text: "4. Как выбирать оркестратора: предзаданный, самоизбрание (торг), ротация/bandit (Thompson sampling, UCB), A/B с парными сравнениями (Elo/Bradley-Terry), LLM-as-judge из чужой семьи. Сколько сессий нужно, чтобы различить два оркестратора (мощность теста, доверительные интервалы при бинарном исходе)."
+      - text: "5. Две машины: оркестратор на каждой машине независимо (shadow/parallel run) против одного глобального оркестратора; как избежать двойной работы и split-brain; когда параллельный запуск одной задачи на двух командах даёт пользу (best-of-n, self-consistency) и сколько стоит."
+      - text: 6. Что считать метрикой качества оркестратора (успех по тестам, стоимость токенов, число раундов, доля принятых кусков с уликой, потери при передаче контекста).
+      - text: "Гипотезы для опровержения: H1 самая умная модель = лучший оркестратор (Astra/Fable/Carbon); H2 оркестратору нужен не самый сильный интеллект, а дисциплина проверки; H3 харнес важнее модели; H4 разные оркестраторы разных вендоров в ротации дадут за 100-200 сессий значимую разницу только если эффект ≥15 п.п."
+      - text: "Формат: таблица находок со ссылками + прямой ответ по H1-H4 + рекомендация дизайна ротации.\\"
+    - generic: …
+    - button "Show more":
+      - generic: Show more
+    - button "Copy message"
+    - button "Share prompt":
+    - button "Edit message"
+    - button "Worked for 14s":
+      - generic: Worked for 14s
+    - status: Opened Deep research
+    - heading "ChatGPT said:" [level=4]
+    - paragraph:
+      - text: 🔬
+      - strong: Deep Research запущен.
+      - text: Все шесть направлений исследования, гипотезы H1–H4 и требования к доказательной базе переданы.
+    - paragraph: Исследовательский модуль подготовит отчёт на русском языке с первоисточниками, количественными результатами и дизайном эксперимента. Результаты появятся в окне Deep Research.
+    - button "Copy":
+    - button "Feedback":
+    - button "Read aloud":
+    - button "Share":
+    - button "More actions":
+    - generic: ChatGPT can make mistakes. Check important info.
+    - button:
+    - heading "Latest response" [level=4]
+    - button "Add files and more":
+    - textbox "Ask ChatGPT":
+      - paragraph
+    - button "Select ChatGPT model":
+      - generic: 6 Pro
+    - button "Dictate":
+    - button "Start Voice":
+    - status
+  - complementary:
+    - separator "Resize workspace panes"
+    - tabpanel "Deep research":
+      - img "Deep research"
+      - generic: Deep research
+      - button "Enter full view":
+      - button "Close viewer":
+- status
+- status
+- iframe [active]:
+  - iframe [active] [id="root"]:
+    - main:
+      - button "Export":
+      - button "Sources and activity" [expanded] [active] [pressed]:
+      - complementary "Report table of contents":
+        - generic "Table of contents"
+      - heading "Кто лучший оркестратор мульти‑LLM‑команды на 2 декабря 2026 года" [level=1]
+      - heading "Короткий вывод" [level=2]
+      - paragraph:
+        - text: По состоянию на
+        - strong: 2 декабря 2026 года
+        - text: наиболее сильное прямое публичное свидетельство в пользу конкретного LLM‑оркестратора даёт не обычный лидерборд «кто умнее вообще», а
+        - strong: WorkflowArena
+        - text: — свежий benchmark, который специально отделяет качество организации работы от качества исполнителей. В его transfer‑эксперименте
+        - strong: Claude Opus 5.5
+        - text: пишет workflow, который затем исполняют
+        - emphasis: те же самые фиксированные worker‑модели
+        - text: ; это даёт систематический прирост для слабых исполнителей. На Kimi K3.1 Pro динамический workflow Opus поднимает continuous score с
+        - strong: 35.75 до 46.61
+        - text: ", а на DeepSeek V4.1 Flash — с"
+        - strong: 18.37 до 25.24
+        - text: ". Для GPT‑6 Astra эффект значительно менее устойчив: в среднем static‑workflow Astra ухудшает transfer‑результат примерно на 2.5 пункта, dynamic даёт лишь небольшой средний плюс. Это самое близкое к вашему вопросу «одна и та же команда, разные дирижёры». При этом даже WorkflowArena прямо показывает, что"
+        - strong: ни одна конфигурация не лидирует во всех доменах
+        - text: .
+        - button "1":
+          - generic: "1"
+      - paragraph:
+        - text: Второе сильное прямое свидетельство —
+        - strong: OrchBench
+        - text: ": он намеренно убирает качество worker‑ов и execution noise и оценивает только план оркестрации на детерминированном симуляторе. Там GPT‑5.5 лидирует на DAG из 10 задач, GLM‑5.1 на 20, Claude Opus 4.8 на 50, Gemini 3.1 Pro на 100; то есть «самая умная модель вообще» не является универсальным лучшим planner‑ом. На 100‑узловых workflow Gemini 3.1 Pro имеет aggregate score"
+        - strong: "0.573"
+        - text: ", GPT‑5.5"
+        - strong: "0.558"
+        - text: ", Claude Opus 4.8"
+        - strong: "0.544"
+        - text: ; на 50 задачах наоборот лидирует Opus. Корреляция simulation score с реальным Claude Code execution была
+        - strong: Pearson r=0.816
+        - text: ", хотя выборка для этой валидации небольшая."
+        - button "2":
+          - generic: "2"
+      - paragraph:
+        - text: "Поэтому практический ответ для вашего флота такой:"
+        - strong: не назначать постоянным «царём» Astra/Fable/Carbon только по общей интеллектуальной репутации
+        - text: . Для первой production‑ротации я бы сделал
+        - strong: Opus 5.5 / Claude Code
+        - text: главным кандидатом на planner-supervisor,
+        - strong: GPT‑6.2 Astra / Codex
+        - text: — вторым независимым challenger‑ом, а
+        - strong: Gemini 4 Neon или Carbon / Antigravity
+        - text: — третьим, причём Google‑ветку имеет смысл тестировать отдельно из‑за очень большого измеренного эффекта harness‑а. Сам лидер должен быть заменяемым компонентом, а не владельцем состояния.
+        - button "3":
+          - generic: "3"
+      - heading "Проверка названий из вашего флота" [level=3]
+      - table:
+        - rowgroup:
+          - row "Название из вопроса Статус на 02.12.2026 Что подтверждено":
+            - columnheader "Название из вопроса"
+            - columnheader "Статус на 02.12.2026"
+            - columnheader "Что подтверждено"
+        - rowgroup:
+          - row "Claude Opus 5.5 подтверждено релиз 22 сентября 2026":
+            - cell "Claude Opus 5.5"
+            - cell "подтверждено"
+            - cell "релиз 22 сентября 2026"
+          - row "Claude Sonnet 5.5 подтверждено релиз 28 сентября 2026":
+            - cell "Claude Sonnet 5.5"
+            - cell "подтверждено"
+            - cell "релиз 28 сентября 2026"
+          - row "Claude Haiku 5.5 подтверждено релиз 7 октября 2026":
+            - cell "Claude Haiku 5.5"
+            - cell "подтверждено"
+            - cell "релиз 7 октября 2026"
+          - row "Fable 5 неактуально / неточно актуальная публичная версия — Claude Fable 5.2, ноябрь 2026":
+            - cell "Fable 5":
+              - strong: Fable 5
+            - cell "неактуально / неточно":
+              - strong: неактуально / неточно
+            - cell "актуальная публичная версия — Claude Fable 5.2, ноябрь 2026":
+              - text: актуальная публичная версия —
+              - strong: Claude Fable 5.2
+              - text: ", ноябрь 2026"
+          - row "GPT‑6.x Astra подтверждено актуально GPT‑6.2 Astra":
+            - cell "GPT‑6.x Astra"
+            - cell "подтверждено"
+            - cell "актуально GPT‑6.2 Astra":
+              - text: актуально
+              - strong: GPT‑6.2 Astra
+          - row "GPT‑6.x Sol подтверждено актуально GPT‑6.2 Sol":
+            - cell "GPT‑6.x Sol"
+            - cell "подтверждено"
+            - cell "актуально GPT‑6.2 Sol":
+              - text: актуально
+              - strong: GPT‑6.2 Sol
+          - row "GPT‑6.x Terra подтверждено актуально GPT‑6.1 Terra":
+            - cell "GPT‑6.x Terra"
+            - cell "подтверждено"
+            - cell "актуально GPT‑6.1 Terra":
+              - text: актуально
+              - strong: GPT‑6.1 Terra
+          - row "Gemini 4 Carbon подтверждено публичный релиз ноябрь 2026":
+            - cell "Gemini 4 Carbon"
+            - cell "подтверждено"
+            - cell "публичный релиз ноябрь 2026"
+          - row "Gemini 4 Argon подтверждено публичный релиз октябрь 2026":
+            - cell "Gemini 4 Argon"
+            - cell "подтверждено"
+            - cell "публичный релиз октябрь 2026"
+          - row "Gemini 4 Neon подтверждено релиз 18 ноября 2026":
+            - cell "Gemini 4 Neon"
+            - cell "подтверждено"
+            - cell "релиз 18 ноября 2026"
+          - row "Gemini 4 Hydrogen подтверждено релиз 12 ноября 2026":
+            - cell "Gemini 4 Hydrogen"
+            - cell "подтверждено"
+            - cell "релиз 12 ноября 2026"
+          - row "Grok 4.7 подтверждено API‑релиз 21 сентября 2026":
+            - cell "Grok 4.7"
+            - cell "подтверждено"
+            - cell "API‑релиз 21 сентября 2026"
+          - row "GLM‑5.3 не подтверждено в использованных первоисточниках OrchBench использует GLM‑5.1":
+            - cell "GLM‑5.3"
+            - cell "не подтверждено в использованных первоисточниках":
+              - strong: не подтверждено в использованных первоисточниках
+            - cell "OrchBench использует GLM‑5.1"
+          - row "Codex CLI / Claude Code / Gemini CLI / Antigravity / Aider подтверждены как harness / agent environments это не просто «обёртки над чатом»":
+            - cell "Codex CLI / Claude Code / Gemini CLI / Antigravity / Aider"
+            - cell "подтверждены как harness / agent environments"
+            - cell "это не просто «обёртки над чатом»"
+      - button "Copy table":
+      - paragraph:
+        - text: Версии Claude подтверждаются системными карточками Anthropic; OpenAI на текущей странице моделей рекомендует GPT‑6.2 Astra как flagship и GPT‑6.2 Sol как основной универсальный агентный вариант; Google официально описывает Carbon, Argon, Neon и Hydrogen; xAI документирует Grok 4.7.
+        - button "4":
+          - generic: "4"
+      - heading "Что реально известно о качестве оркестратора" [level=2]
+      - paragraph:
+        - text: Самая важная методологическая проблема большинства multi-agent работ — они меняют одновременно
+        - strong: модель, prompt, topology, memory, tools и workers
+        - text: ", а потом объявляют победителя «оркестратором». Это не позволяет сказать, выиграл ли planner как planner. Именно поэтому новые работы 2026 года начали специально изолировать management capability."
+        - button "5":
+          - generic: "5"
+      - heading "Находки с прямыми и косвенными доказательствами" [level=3]
+      - table:
+        - rowgroup:
+          - row "Источник и дата Что варьировали Числа Насколько прямо отвечает на «кто лучший оркестратор»":
+            - columnheader "Источник и дата"
+            - columnheader "Что варьировали"
+            - columnheader "Числа"
+            - columnheader "Насколько прямо отвечает на «кто лучший оркестратор»"
+        - rowgroup:
+          - 'row "WorkflowArena, 9 ноября 2026 planner/workflow author при фиксированном executor Kimi: self dynamic 35.75 → Opus dynamic 46.61; DeepSeek 18.37 → 25.24; Opus transfer в среднем положительный, Astra значительно слабее Очень прямое"':
+            - cell "WorkflowArena, 9 ноября 2026":
+              - strong: WorkflowArena
+              - text: ", 9 ноября 2026"
+            - cell "planner/workflow author при фиксированном executor"
+            - 'cell "Kimi: self dynamic 35.75 → Opus dynamic 46.61; DeepSeek 18.37 → 25.24; Opus transfer в среднем положительный, Astra значительно слабее"':
+              - text: "Kimi: self dynamic 35.75 →"
+              - strong: Opus dynamic 46.61
+              - text: ; DeepSeek 18.37 →
+              - strong: "25.24"
+              - text: ; Opus transfer в среднем положительный, Astra значительно слабее
+            - cell "Очень прямое":
+              - strong: Очень прямое
+          - 'row "OrchBench, июль 2026 только planner, execution заменён детерминированной симуляцией n=10 GPT‑5.5 #1; n=20 GLM‑5.1 #1; n=50 Opus‑4.8 #1; n=100 Gemini‑3.1‑Pro #1; sim→real r=0.816 Прямое для planning, косвенное для production"':
+            - cell "OrchBench, июль 2026":
+              - strong: OrchBench
+              - text: ", июль 2026"
+            - cell "только planner, execution заменён детерминированной симуляцией"
+            - 'cell "n=10 GPT‑5.5 #1; n=20 GLM‑5.1 #1; n=50 Opus‑4.8 #1; n=100 Gemini‑3.1‑Pro #1; sim→real r=0.816"'
+            - cell "Прямое для planning, косвенное для production":
+              - strong: Прямое для planning
+              - text: ", косвенное для production"
+          - row "ClawArena‑Team, июнь/июль 2026 manager меняется, subagent pool фиксирован 41 сценарий, 258 rounds; ни одна модель не превысила 50% precision по workspace permissions; API cost >100×, management score <4× Очень прямое, особенно delegation/permissions":
+            - cell "ClawArena‑Team, июнь/июль 2026":
+              - strong: ClawArena‑Team
+              - text: ", июнь/июль 2026"
+            - cell "manager меняется, subagent pool фиксирован"
+            - cell "41 сценарий, 258 rounds; ни одна модель не превысила 50% precision по workspace permissions; API cost >100×, management score <4×":
+              - text: 41 сценарий, 258 rounds; ни одна модель не превысила
+              - strong: 50% precision по workspace permissions
+              - text: ; API cost >100×, management score <4×
+            - cell "Очень прямое, особенно delegation/permissions":
+              - strong: Очень прямое
+              - text: ", особенно delegation/permissions"
+          - row "MAS‑Orchestra / MASBench, ICML 2026 orchestration policy и task structure learned orchestrator до 66.25 AIME24, против GPT‑5 orchestrator 55.0 и Claude Sonnet 4.5 45.56; при low degree-of-multiagent learned policy сходится к одному сильному agent Прямое по архитектуре, но не current frontier":
+            - cell "MAS‑Orchestra / MASBench, ICML 2026":
+              - strong: MAS‑Orchestra / MASBench
+              - text: ", ICML 2026"
+            - cell "orchestration policy и task structure"
+            - cell "learned orchestrator до 66.25 AIME24, против GPT‑5 orchestrator 55.0 и Claude Sonnet 4.5 45.56; при low degree-of-multiagent learned policy сходится к одному сильному agent":
+              - text: learned orchestrator до
+              - strong: 66.25 AIME24
+              - text: ", против GPT‑5 orchestrator 55.0 и Claude Sonnet 4.5 45.56; при low degree-of-multiagent learned policy сходится к одному сильному agent"
+            - cell "Прямое по архитектуре, но не current frontier"
+          - row "MultiAgentBench, ACL 2025 topology/planning стратегии cognitive planning около +3% milestone achievement; topology зависит от domain Прямое про topology, слабое для vendor‑выбора":
+            - cell "MultiAgentBench, ACL 2025":
+              - strong: MultiAgentBench
+              - text: ", ACL 2025"
+            - cell "topology/planning стратегии"
+            - cell "cognitive planning около +3% milestone achievement; topology зависит от domain":
+              - text: cognitive planning около
+              - strong: +3% milestone achievement
+              - text: ; topology зависит от domain
+            - cell "Прямое про topology, слабое для vendor‑выбора"
+          - row "MAST, NeurIPS 2025 анализ failure traces 1600+ traces, 7 frameworks; 14 failure modes, κ=0.88 Не ранжирует planner‑ы, но объясняет провалы":
+            - cell "MAST, NeurIPS 2025":
+              - strong: MAST
+              - text: ", NeurIPS 2025"
+            - cell "анализ failure traces"
+            - cell "1600+ traces, 7 frameworks; 14 failure modes, κ=0.88"
+            - cell "Не ранжирует planner‑ы, но объясняет провалы"
+          - 'row "Anthropic Research, июнь 2025 Opus 4 lead + Sonnet 4 workers vs single Opus multi-agent +90.2% на внутреннем research eval; ~15× chat token use Косвенное: хороший design, но нет смены leader"':
+            - cell "Anthropic Research, июнь 2025":
+              - strong: Anthropic Research
+              - text: ", июнь 2025"
+            - cell "Opus 4 lead + Sonnet 4 workers vs single Opus"
+            - cell "multi-agent +90.2% на внутреннем research eval; ~15× chat token use":
+              - text: multi-agent +
+              - strong: 90.2%
+              - text: на внутреннем research eval; ~15× chat token use
+            - 'cell "Косвенное: хороший design, но нет смены leader"'
+          - 'row "Google Antigravity, ноябрь 2026 model + orchestrator/harness Gemini 4 Neon: SWE‑sweep 12.8% mini‑SWE → 39.0% Antigravity Сильное доказательство harness effect"':
+            - cell "Google Antigravity, ноябрь 2026":
+              - strong: Google Antigravity
+              - text: ", ноябрь 2026"
+            - cell "model + orchestrator/harness"
+            - 'cell "Gemini 4 Neon: SWE‑sweep 12.8% mini‑SWE → 39.0% Antigravity"':
+              - text: "Gemini 4 Neon: SWE‑sweep"
+              - strong: 12.8% mini‑SWE → 39.0% Antigravity
+            - cell "Сильное доказательство harness effect"
+          - 'row "Cognition, апрель 2026 production patterns лучший практический паттерн: manager + read/review agents, single-threaded writes Инженерное, не benchmark"':
+            - cell "Cognition, апрель 2026":
+              - strong: Cognition
+              - text: ", апрель 2026"
+            - cell "production patterns"
+            - 'cell "лучший практический паттерн: manager + read/review agents, single-threaded writes"':
+              - text: "лучший практический паттерн: manager + read/review agents,"
+              - strong: single-threaded writes
+            - cell "Инженерное, не benchmark"
+      - button "Copy table":
+      - paragraph:
+        - text: WorkflowArena особенно важен потому, что в transfer‑части
+        - strong: Astra и Opus не делают workspace edits сами
+        - text: ": они пишут workflow и инструкции, а фактические изменения выполняет фиксированный executor. То есть наблюдаемая разница действительно ближе к «организационной компетенции», чем обычный SWE‑bench."
+        - button "6":
+          - generic: "6"
+      - paragraph:
+        - text: "ClawArena‑Team ещё жёстче отделяет management от raw capability: main model имеет ограниченный доступ и вынужден делегировать фиксированному локальному pool; scoring execution‑based, без LLM‑judge. Авторы находят, что узким местом оказывается не perception, а корректное предоставление subagent‑ам прав, причём ни одна модель не достигает 50% precision по permission assignment."
+        - button "7":
+          - generic: "7"
+      - paragraph:
+        - text: "OrchBench даёт ещё одну полезную деталь для вашей архитектуры:"
+        - strong: coverage передачи информации важнее числа агентов
+        - text: . В ablation Gemini против более слабого planner различие quality было 0.247 в полной задаче, но падало до 0.011, когда penalty за пропущенные handoff‑ы убирали. Авторы прямо интерпретируют это как свидетельство, что способность не потерять dependency‑critical информацию — основная часть planner advantage.
+        - button "2":
+          - generic: "2"
+      - paragraph:
+        - text: "Отсюда следует не «Opus всегда лучший», а более узкий вывод:"
+        - strong: на наиболее релевантном текущем direct transfer benchmark Opus 5.5 демонстрирует лучший публично показанный переносимый orchestration skill; по масштабированию DAG Gemini ранее выглядел лучше; GPT‑ветка сильна на малых workflows; универсального лидера нет
+        - text: . Для Fable 5.2, Carbon и Grok 4.7 аналогичного опубликованного same-workers head‑to‑head я не нашёл. Это следует помечать
+        - strong: не подтверждено
+        - text: ", а не переносить их general benchmark rank в management rank."
+        - button "1":
+          - generic: "1"
+      - 'heading "Модель против harness: почему Codex мог «перехватывать руль»" [level=2]'
+      - paragraph:
+        - text: "Ваше наблюдение про Codex вполне совместимо с опубликованными данными: поведение «лидера» определяется не только base model, но и"
+        - strong: agent harness — tool loop, context compaction, subagent API, retries, permission model, worktree semantics, termination policy и hidden prompts
+        - text: . Поэтому сравнение «Claude против GPT» через Claude Code против Codex одновременно сравнивает две вещи.
+        - button "8":
+          - generic: "8"
+      - paragraph:
+        - text: Самый чистый современный пример — Gemini 4 Neon. Google публикует
+        - strong: 12.8% SWE‑sweep на mini‑SWE harness против 39.0% в Antigravity
+        - text: для той же модели. Это
+        - strong: +26.2 процентного пункта
+        - text: ", более чем трёхкратный relative uplift. Это не означает, что Antigravity всегда добавляет +26 п.п.; benchmark и настройки специфичны. Но это сильное опровержение идеи, что harness — «мелочь»."
+        - button "9":
+          - generic: "9"
+      - paragraph:
+        - text: Google также сообщает, что Antigravity Orchestrator, который динамически выбирает Carbon/Hydrogen внутри задачи, получает близкий к Carbon task success на Terminal‑Bench 4.0 при
+        - strong: 24% меньшем quota consumption и 19% меньшем времени
+        - text: . Это уже не чистая same-model абляция, но показывает ценность routing policy.
+        - button "10":
+          - generic: "10"
+      - paragraph:
+        - text: MAFBench в controlled framework‑экспериментах обнаружил, что
+        - strong: одни только framework-level choices
+        - text: могли менять latency более чем в
+        - strong: 100×
+        - text: ", снижать planning accuracy до"
+        - strong: 30 п.п.
+        - text: ", а coordination success — с >90% до <30%. Это preprint, а не устоявшийся стандарт, но масштаб эффекта слишком велик, чтобы игнорировать harness."
+        - button "11":
+          - generic: "11"
+      - paragraph:
+        - text: Anthropic отдельно показывает, что tool description engineering в production research system снизил task completion time примерно на
+        - strong: 40%
+        - text: ", а переход к параллельным subagents сокращал время сложного исследования до"
+        - strong: 90%
+        - text: . Это тоже harness/context engineering, а не изменение модели.
+        - button "12":
+          - generic: "12"
+      - paragraph:
+        - text: Но формулировка
+        - strong: «harness важнее модели» пока не доказана
+        - text: ". Нет хорошего публичного factorial‑эксперимента вида:"
+      - paragraph:
+        - code: 10 models × 6 harnesses × N prompts × одинаковые tools × одинаковый token budget × одинаковые tasks
+      - paragraph:
+        - text: с variance components / mixed-effects ANOVA. Anthropic на BrowseComp сообщает, что token usage сам по себе объяснял
+        - strong: 80% дисперсии performance
+        - text: ", а token usage + tool calls + model choice вместе —"
+        - strong: 95%
+        - text: . Это интересно, но это не разложение
+        - code: model vs harness vs prompt
+        - text: .
+        - button "13":
+          - generic: "13"
+      - paragraph: "Поэтому для вашего собственного eval я бы именно это и измерял через mixed-effects model:"
+      - paragraph:
+        - code: success ~ orchestrator_model + harness + model:harness + task_family + machine + token_budget + version + (1|task_id)
+      - paragraph:
+        - text: а для continuous score — аналогичный hierarchical regression. Без interaction term
+        - code: model × harness
+        - text: вывод «Opus лучше Astra» будет часто ложным, потому что фактически сравниваются
+        - code: Opus@ClaudeCode
+        - text: и
+        - code: Astra@Codex
+        - text: .
+      - heading "Почему несколько LLM могут оказаться тупее одной" [level=2]
+      - paragraph:
+        - text: "Проблема не в загадочной «групповой глупости», а в сумме нескольких измеряемых механизмов:"
+        - strong: lossy handoff, false consensus, correlated errors, judge bias, fragmented writes и слабая verification discipline
+        - text: .
+        - button "14":
+          - generic: "14"
+      - paragraph:
+        - text: "MAST на 1600+ трассах семи систем классифицировал 14 failure modes в три семейства: system design, inter-agent misalignment, verification/termination. Это важно: многие провалы multi-agent system происходят после того, как отдельные агенты уже сгенерировали полезные куски — система не умеет правильно интегрировать, проверять или завершать работу."
+        - button "15":
+          - generic: "15"
+      - paragraph:
+        - text: "Cognition независимо пришёл к почти тому же production‑правилу:"
+        - strong: параллельные writers делают несовместимые неявные решения
+        - text: ", поэтому у них лучше работают схемы, где дополнительные агенты дают intelligence/review/search, но write‑path остаётся single-threaded. Они прямо называют unstructured swarm в основном distraction и рекомендуют manager → workers → reduce/manage."
+        - button "16":
+          - generic: "16"
+      - heading "Conformity и identity bias" [level=3]
+      - paragraph:
+        - text: В multi-agent debate агенты могут менять позицию не потому, что peer привёл доказательство, а потому что это peer. Работа 2025 года по identity bias обнаруживает одновременно sycophancy и self-bias; sycophancy встречается заметно чаще, а простая anonymization источника уменьшает эффект.
+        - button "17":
+          - generic: "17"
+      - paragraph:
+        - text: "Отсюда следует практическое правило:"
+        - strong: worker‑ответы должны приходить leader‑у анонимизированными по vendor/model identity
+        - text: ", если provenance не нужен для безопасности. Иначе вы измеряете не только evidence quality, но и prestige/source bias."
+      - heading "Self-preference" [level=3]
+      - paragraph:
+        - text: GPT‑4 в одном исследовании имел self‑preference bias score
+        - strong: "0.520"
+        - text: по предложенной метрике equal-opportunity; его recall составлял около
+        - strong: "0.945"
+        - text: в одной категории против
+        - strong: "0.425"
+        - text: в другой. По более грубой demographic-parity метрике GPT‑4 показал 0.749, GPT‑3.5 0.191, Vicuna‑13B 0.382. Эти числа нельзя переносить на GPT‑6, но сам механизм хорошо задокументирован.
+        - button "18":
+          - generic: "18"
+      - paragraph:
+        - text: В другой работе GPT‑4 распознавал собственные тексты против текстов других моделей и людей с
+        - strong: 73.5% accuracy
+        - text: ", а сила self-recognition коррелировала с self-preference. Поэтому judge той же family, что и candidate, нельзя считать нейтральным."
+        - button "19":
+          - generic: "19"
+      - heading "Position bias" [level=3]
+      - paragraph:
+        - text: В классическом MT‑Bench experiment GPT‑4 был consistency‑stable при swap порядка только в
+        - strong: 65.0%
+        - text: сравнений, с
+        - strong: 30% bias toward first
+        - text: "и 5% toward second; GPT‑3.5 — 46.2% consistency, Claude‑v1 — 23.8%. Это старые модели, но эффект принципиальный: обычное A/B без randomised order нельзя считать честным."
+        - button "20":
+          - generic: "20"
+      - paragraph:
+        - text: Более свежая работа 2026 года на repeated judging показывает средний pairwise flip rate
+        - strong: 13.6%
+        - text: ", у 28% вопросов — >20%; cross-judge agreement 76% с κ=0.51, а семантически эквивалентная смена prompt template меняла majority outcome в"
+        - strong: 25%
+        - text: случаев. Это аргумент против single-shot judge.
+        - button "21":
+          - generic: "21"
+      - heading "Коррелированные ошибки" [level=3]
+      - paragraph:
+        - text: «Возьмём 10 разных брендов и получим независимые мозги» тоже не работает автоматически. На анализе >350 LLM пары моделей, когда обе ошибались, соглашались в ошибке примерно
+        - strong: 60% случаев
+        - text: на одном leaderboard; correlation сохранялась даже между сильными моделями разных providers/architectures.
+        - button "22":
+          - generic: "22"
+      - paragraph: "Поэтому theoretical best-of-n:"
+      - paragraph:
+        - code: P(success ≥1) = 1 - (1-p)^n
+      - paragraph: справедлив только при независимых ошибках. Если ваши Claude/GPT/Gemini читают те же источники, используют схожие reasoning priors и видят выводы друг друга до фиксации ответа, реальный прирост будет намного меньше.
+      - paragraph:
+        - text: "Именно поэтому «пустить голосовой запрос сразу всем, потом разрешить им договориться» — плохая default architecture. Лучше:"
+        - strong: сначала независимое решение → immutable evidence packet → затем reconciliation
+        - text: .
+      - heading "Ответ по гипотезам H1–H4" [level=2]
+      - 'heading "H1: самая умная модель = лучший оркестратор" [level=3]'
+      - paragraph:
+        - strong: Опровергнуто как общее правило.
+      - paragraph:
+        - text: "WorkflowArena показывает, что orchestration — отдельная способность: Opus 5.5 workflow хорошо переносится на фиксированных слабых executors, а более сильный в других режимах Astra не даёт столь же стабильного transfer uplift. OrchBench дополнительно показывает смену победителя с размером workflow: GPT → GLM → Claude → Gemini."
+        - button "1":
+          - generic: "1"
+      - paragraph:
+        - text: Для текущих
+        - strong: Fable 5.2, Gemini 4 Carbon и Grok 4.7
+        - text: я не нашёл опубликованного same-worker orchestrator benchmark, поэтому утверждать, что они лучше Opus 5.5 именно как supervisor, нельзя.
+        - strong: Не подтверждено.
+      - 'heading "H2: оркестратору важнее дисциплина проверки, чем максимальный интеллект" [level=3]'
+      - paragraph:
+        - strong: В целом поддерживается, но не в абсолютной форме.
+      - paragraph:
+        - text: OrchBench показывает, что пропущенные dependency transfers объясняют большую часть разницы planner quality; MAST выделяет task verification/termination как отдельную крупную группу failure modes; Anthropic и Cognition оба пришли к separation of generator/reviewer и строгим feedback loops.
+        - button "23":
+          - generic: "23"
+      - paragraph: "Но слабый leader тоже ограничивает систему: Cognition пишет, что weaker primary в их «smart friend» setup не умел понимать, когда эскалировать, и это задавало ceiling. Поэтому правильнее:"
+      - paragraph:
+        - strong: orchestrator intelligence ≥ некоторого порога + сильная verification discipline > просто максимальный IQ без дисциплины.
+        - button "16":
+          - generic: "16"
+      - 'heading "H3: harness важнее модели" [level=3]'
+      - paragraph:
+        - strong: Не доказано; иногда эффект harness очень велик.
+      - paragraph:
+        - text: "Самый сильный counterexample в пользу H3 — Gemini 4 Neon:"
+        - strong: 12.8% → 39.0%
+        - text: между mini‑SWE и Antigravity. MAFBench также показывает огромные framework effects. Но нет качественного общего variance decomposition, позволяющего сказать, что доля variance harness систематически больше model.
+        - button "9":
+          - generic: "9"
+      - paragraph:
+        - text: "Вердикт:"
+        - strong: H3 слишком сильная формулировка. Правильнее — model × harness interaction часто имеет тот же порядок важности, что и смена модели, и его нельзя смешивать с model effect.
+      - 'heading "H4: 100–200 сессий выявят разницу только если эффект ≥15 п.п." [level=3]'
+      - paragraph:
+        - strong: Направление верное, но даже 15 п.п. часто недостаточно при 100–200 суммарных независимых сессиях.
+      - paragraph: "Для обычного двухвыборочного теста пропорций, α=0.05, power=80%:"
+      - table:
+        - rowgroup:
+          - row "Baseline → challenger Требуется примерно на группу Всего":
+            - columnheader "Baseline → challenger"
+            - columnheader "Требуется примерно на группу"
+            - columnheader "Всего"
+        - rowgroup:
+          - row "50% → 65% 170 ~340":
+            - cell "50% → 65%"
+            - cell "170"
+            - cell "~340"
+          - row "60% → 75% 152 ~304":
+            - cell "60% → 75%"
+            - cell "152"
+            - cell "~304"
+          - row "70% → 85% 121 ~242":
+            - cell "70% → 85%"
+            - cell "121"
+            - cell "~242"
+          - row "80% → 95% 76 ~152":
+            - cell "80% → 95%"
+            - cell "76"
+            - cell "~152"
+      - button "Copy table":
+      - paragraph:
+        - text: Если у вас
+        - strong: 100 сессий всего = 50+50
+        - text: ", power для 50→65% всего около"
+        - strong: 33%
+        - text: . При
+        - strong: 200 всего = 100+100
+        - text: — около
+        - strong: 58%
+        - text: . Только при очень высоком baseline, например 80→95%, 200 total даёт >90% power.
+      - paragraph:
+        - text: "Поэтому H4 надо переписать:"
+        - strong: 100–200 total sessions обычно недостаточно для надёжного обнаружения 15 п.п.; 100–200 paired tasks могут быть достаточны, если discordance между оркестраторами невысока.
+      - paragraph:
+        - text: В paired design McNemar мощность зависит не просто от win rate, а от доли задач, где A и B расходятся. Для эффекта 15 п.п. приблизительно нужно около
+        - strong: 85 пар при discordance 25%
+        - text: ", ~120 при 35%, ~172 при 50%. Это одна из главных причин использовать одинаковые задачи для обоих planner‑ов."
+      - heading "Дизайн вашей ротации на сотнях сессий" [level=2]
+      - paragraph:
+        - text: Я бы не начинал с Thompson sampling. Bandit быстро начнёт давать больше трафика случайному раннему победителю и ухудшит идентифицируемость причин. Сначала нужен
+        - strong: рандомизированный paired benchmark
+        - text: ", потом exploitation."
+      - paragraph:
+        - text: На каждой production‑подобной задаче создавайте immutable
+        - code: task_id
+        - text: и два изолированных workspace. Одинаковый snapshot, одинаковые tools, одинаковый worker pool, одинаковый hard token/time budget. Различается только
+        - code: orchestrator_model × harness
+        - text: ". Основная первая фаза:"
+      - list:
+        - code: Opus 5.5 × Claude Code
+        - code: GPT‑6.2 Astra × Codex
+        - code: Gemini 4 Neon × Antigravity
+        - listitem: single-agent baseline на равном token budget
+      - paragraph:
+        - text: "Carbon я бы добавил как четвёртый orchestrator только после первых ~100–150 задач или заменил им Neon в половине Google‑слота. Причина: Neon уже официально позиционируется Google как long-running orchestrator и имеет прямую harness‑абляцию; Carbon — сильнейший reasoning model, но это не то же самое, что доказанный manager."
+        - button "9":
+          - generic: "9"
+      - paragraph: "Каждая задача должна запускаться минимум в двух условиях: current champion и challenger. Для дорогих задач используйте incomplete block design, чтобы не гонять все 4 варианта всегда. Например, 300 уникальных задач:"
+      - list:
+        - listitem: 100 Opus vs Astra
+        - listitem: 100 Opus vs Neon
+        - listitem: 50 Astra vs Neon
+        - listitem: 50 champion vs single-agent equal-budget baseline
+      - paragraph: Это даёт парность и одновременно connectivity графа сравнений для Bradley–Terry.
+      - heading "Не Elo как основной анализ" [level=3]
+      - paragraph:
+        - text: Elo удобен для live dashboard, но он предполагает последовательные игры и плохо выражает task difficulty / covariates. Для финального анализа лучше
+        - strong: Bradley–Terry / hierarchical logistic regression
+        - text: ":"
+      - paragraph:
+        - code: logit(P(A beats B)) = ability_A - ability_B + task_family + machine + budget + version + interactions
+      - paragraph: "А ещё лучше для pass/fail:"
+      - paragraph:
+        - code: success ~ orchestrator + harness + orchestrator:harness + task_family + machine + budget + (1|task_id)
+      - paragraph: Для continuous verifier score — hierarchical Gaussian/Beta model.
+      - paragraph: "LLM‑judge используйте только там, где нет executable verifier, и тогда:"
+      - list:
+        - listitem: judge другой vendor family;
+        - listitem: candidate identities скрыты;
+        - listitem: A/B order рандомизирован и продублирован swap‑ом;
+        - listitem: 3–5 independent judge calls;
+        - listitem: human audit минимум 5–10% sample;
+        - listitem: judge version фиксируется как часть experiment ID.
+      - paragraph:
+        - text: Это следует непосредственно из self-preference, position bias и run-to-run instability работ.
+        - button "24":
+          - generic: "24"
+      - paragraph:
+        - text: После exploration‑фазы можно включить
+        - strong: Thompson sampling
+        - text: ", но не по «сырой победе», а по posterior probability cost-adjusted utility. Например:"
+      - paragraph:
+        - code: U = pass_rate - λ_cost·log(cost) - λ_latency·log(latency) - λ_handoff·context_loss
+      - paragraph: и сохранять минимум 10–15% forced exploration на каждый активный arm, иначе drift новых model/harness releases останется незаметным.
+      - paragraph: Самоизбрание («пусть модели договорятся, кто главный») я бы не использовал как primary mechanism. Это добавляет новую зависимую переменную — persuasion/status behaviour — и именно её вы наблюдали, когда Codex «перехватывал руль». Self-election можно тестировать как отдельный arm, но не смешивать с benchmark лидерства.
+      - heading "Две машины, split-brain и метрики" [level=2]
+      - paragraph:
+        - text: Для двух рабочих машин оптимальная схема —
+        - strong: один логический control plane, но два независимых execution planes
+        - text: . Не два равноправных оркестратора, которые могут менять одно состояние.
+      - paragraph:
+        - text: У каждой задачи должны быть
+        - code: task_uuid
+        - text: ","
+        - code: epoch
+        - text: ", owner lease и append-only event log. Глобальный scheduler выдаёт lease одному writer‑оркестратору. Вторая машина может делать shadow run в отдельном worktree/VM и публиковать только proposal/evidence bundle. Merge/write permission получает только winner после verifier. Это практически реализует вывод Cognition про"
+        - strong: single-threaded writes
+        - text: и одновременно сохраняет пользу независимого второго мнения.
+        - button "16":
+          - generic: "16"
+      - paragraph: "Для coding:"
+      - paragraph:
+        - code: repo@commit → worktree_A
+        - code: repo@commit → worktree_B
+        - code: orchestrator_A/B → independent commits
+        - code: deterministic tests → compare
+        - code: merge winner
+      - paragraph: "Для research:"
+      - paragraph:
+        - code: query → independent evidence ledgers
+        - code: no cross-talk until freeze
+        - code: reconciler → conflict table
+        - code: final writer → one authoritative answer
+      - paragraph: "Так исчезают две основные проблемы: duplicated destructive actions и premature conformity."
+      - paragraph: "Параллельный best-of-2 имеет смысл, когда:"
+      - list:
+        - listitem: стоимость ошибки выше стоимости второго run;
+        - listitem: verifier дешёвый и объективный;
+        - listitem: error correlation между arms достаточно низкая;
+        - listitem: задача имеет высокую outcome variance.
+      - paragraph:
+        - text: При независимом
+        - code: p=0.70
+        - text: два run дают теоретически
+        - code: 1-(0.3)^2 = 91%
+        - text: шанс хотя бы одного успеха, но в реальном LLM‑флоте uplift будет меньше из-за correlated errors.
+        - button "22":
+          - generic: "22"
+      - paragraph: Для двух машин я бы распределил роли не как «machine 1 = Claude, machine 2 = GPT навсегда», а рандомизировал mapping. Иначе hardware/runtime differences смешиваются с model effect. Machine ID обязательно хранить в trace и включать covariate в анализ.
+      - heading "Минимальный набор метрик оркестратора" [level=3]
+      - paragraph:
+        - text: Основная метрика должна быть
+        - strong: task success по внешнему verifier
+        - text: ", а не самооценка. Всё остальное — диагностические secondary metrics."
+      - table:
+        - rowgroup:
+          - row "Метрика Зачем":
+            - columnheader "Метрика"
+            - columnheader "Зачем"
+        - rowgroup:
+          - row "pass@budget главный outcome":
+            - cell "pass@budget":
+              - code: pass@budget
+            - cell "главный outcome"
+          - row "verifier continuous score больше statistical power, чем только binary pass":
+            - cell "verifier continuous score"
+            - cell "больше statistical power, чем только binary pass"
+          - row "cost per passed task реальная экономическая эффективность":
+            - cell "cost per passed task"
+            - cell "реальная экономическая эффективность"
+          - row "wall-clock per passed task latency":
+            - cell "wall-clock per passed task"
+            - cell "latency"
+          - row "total input/output/cache tokens объясняет scaling":
+            - cell "total input/output/cache tokens"
+            - cell "объясняет scaling"
+          - row "tool calls / failed tool calls tool discipline":
+            - cell "tool calls / failed tool calls"
+            - cell "tool discipline"
+          - row "subagents spawned over-delegation":
+            - cell "subagents spawned"
+            - cell "over-delegation"
+          - row "maximum/mean parallelism scheduling":
+            - cell "maximum/mean parallelism"
+            - cell "scheduling"
+          - row "rounds before convergence churn":
+            - cell "rounds before convergence"
+            - cell "churn"
+          - row "duplicate-work ratio плохая decomposition":
+            - cell "duplicate-work ratio"
+            - cell "плохая decomposition"
+          - row "accepted worker contribution rate сколько delegation реально полезно":
+            - cell "accepted worker contribution rate"
+            - cell "сколько delegation реально полезно"
+          - row "evidence-backed acceptance rate проверяет, принимает ли leader вывод без доказательств":
+            - cell "evidence-backed acceptance rate"
+            - cell "проверяет, принимает ли leader вывод без доказательств"
+          - row "handoff completeness dependency information preserved":
+            - cell "handoff completeness"
+            - cell "dependency information preserved"
+          - row "context-loss rate сколько необходимых фактов исчезло между агентами":
+            - cell "context-loss rate"
+            - cell "сколько необходимых фактов исчезло между агентами"
+          - row "rollback/rework rate цена плохих решений":
+            - cell "rollback/rework rate"
+            - cell "цена плохих решений"
+          - row "verifier catches after leader “done” calibration/termination failure":
+            - cell "verifier catches after leader “done”"
+            - cell "calibration/termination failure"
+          - row "entropy/diversity of independent answers раннее обнаружение conformity":
+            - cell "entropy/diversity of independent answers"
+            - cell "раннее обнаружение conformity"
+          - row "cross-family disagreement rate потенциальная ценность ensemble":
+            - cell "cross-family disagreement rate"
+            - cell "потенциальная ценность ensemble"
+      - button "Copy table":
+      - paragraph:
+        - text: "Особенно полезна метрика, близкая OrchBench:"
+        - strong: coverage обязательных межзадачных transfers
+        - text: . Если dependency
+        - code: A → B
+        - text: требует артефакт X, логируйте, дошёл ли X до worker B в полном, сжатом или потерянном виде. Публичные данные OrchBench показывают, что именно такая потеря информации сильно разделяет хорошие и плохие planner‑ы.
+        - button "2":
+          - generic: "2"
+      - paragraph:
+        - text: И обязательно держите
+        - strong: single-agent equal-budget baseline
+        - text: . Если multi-agent получает 15× больше токенов, а затем выигрывает 10%, вы не знаете, выиграла архитектура или просто compute. Anthropic прямо сообщает, что их multi-agent research потреблял примерно
+        - strong: 15× больше токенов, чем обычный chat
+        - text: ", а token usage сам объяснял 80% variance BrowseComp performance."
+        - button "13":
+          - generic: "13"
+      - paragraph:
+        - text: "Итоговая operational policy для вашего флота:"
+        - strong: Opus 5.5 как стартовый champion orchestration arm, Astra/Codex и Neon/Antigravity как независимые challengers; fixed workers, fixed budgets, paired tasks, blind verifier, single-writer state; после 150–300 уникальных задач — hierarchical Bradley–Terry/logistic model, затем Thompson sampling с forced exploration.
+        - text: "Не давайте Codex, Claude или Gemini «перехватывать руль» по conversational dominance: ownership должен выдавать scheduler, а не сама модель. Это лучше всего согласуется с тем, что сейчас показывают WorkflowArena, OrchBench, MAST и production‑опыт Anthropic/Cognition."
+        - button "1":
+          - generic: "1"
+      - complementary:
+        - tablist:
+          - tab "Sources" [selected]:
+            - generic: Sources
+          - tab "Activity · 2m":
+            - generic: Activity · 2m
+        - button "Close":
+        - tabpanel:
+          - region "Citations · 24":
+            - paragraph: Citations · 24
+            - link "arxiv.org arxiv.org":
+              - /url: https://arxiv.org/abs/2611.12856?utm_source=chatgpt.com
+              - img "arxiv.org"
+              - generic: arxiv.org
+            - button "Open source 1":
+              - button "Scroll report to citation 1": "1"
+              - 'link "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+                - /url: https://arxiv.org/abs/2611.12856?utm_source=chatgpt.com
+              - 'link "Title: WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems ... We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production."':
+                - /url: https://arxiv.org/abs/2611.12856?utm_source=chatgpt.com
+            - button "Open source 2":
+              - button "Scroll report to citation 2": "2"
+              - 'link "OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation"':
+                - /url: https://arxiv.org/abs/2607.25656
+              - link "https://arxiv.org/abs/2607.25656":
+                - /url: https://arxiv.org/abs/2607.25656
+            - button "Open source 5":
+              - button "Scroll report to citation 5": "5"
+              - 'link "OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation"':
+                - /url: https://arxiv.org/abs/2607.25656
+              - 'link "arxiv:2606.31174 # ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+                - /url: https://arxiv.org/abs/2607.25656
+            - button "Open source 23":
+              - button "Scroll report to citation 23": "23"
+              - 'link "OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation"':
+                - /url: https://arxiv.org/abs/2607.25656
+              - link "# Harness design for long-running application development ... Mar 24, 2026 ... This work originated with earlier efforts on our frontend design skill and long-running coding agent harness, where my colleagues and I were able to improve Claude’s performance well above baseline through prompt engineering and harness design—but both eventually hit ceilings.":
+                - /url: https://arxiv.org/abs/2607.25656
+            - button "Open source 11":
+              - button "Scroll report to citation 11": "11"
+              - 'link "Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis"':
+                - /url: https://arxiv.org/abs/2602.03128
+              - link "https://arxiv.org/abs/2602.03128":
+                - /url: https://arxiv.org/abs/2602.03128
+            - button "Open source 17":
+              - button "Scroll report to citation 17": "17"
+              - link "Measuring and Mitigating Identity Bias in Multi-Agent Debate via Anonymization":
+                - /url: https://arxiv.org/abs/2510.07517
+              - link "https://arxiv.org/abs/2510.07517":
+                - /url: https://arxiv.org/abs/2510.07517
+            - button "Open source 18":
+              - button "Scroll report to citation 18": "18"
+              - link "Self-Preference Bias in LLM-as-a-Judge":
+                - /url: https://arxiv.org/abs/2410.21819
+              - link "https://arxiv.org/abs/2410.21819":
+                - /url: https://arxiv.org/abs/2410.21819
+            - button "Open source 24":
+              - button "Scroll report to citation 24": "24"
+              - link "Self-Preference Bias in LLM-as-a-Judge":
+                - /url: https://arxiv.org/abs/2410.21819
+              - link "Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. ... To analyze the position bias, we construct two similar answers to each first-turn question in MT-bench by calling GPT-3.5 twice with a temperature of 0.7. ... Verbosity bias is when an LLM judge favors longer, verbose responses, even if they are not as clear, high-quality, or accurate as shorter alternatives. ... Table 3 shows the failure rate of LLM judges under this attack, demonstrating that all LLMs may be prone to verbosity bias though GPT-4 defends significantly better than others.":
+                - /url: https://arxiv.org/abs/2410.21819
+            - button "Open source 19":
+              - button "Scroll report to citation 19": "19"
+              - link "LLM Evaluators Recognize and Favor Their Own Generations":
+                - /url: https://arxiv.org/abs/2404.13076
+              - link "https://arxiv.org/abs/2404.13076":
+                - /url: https://arxiv.org/abs/2404.13076
+            - button "Open source 21":
+              - button "Scroll report to citation 21": "21"
+              - link "The Coin Flip Judge? Reliability and Bias in LLM-as-a-Judge Evaluation":
+                - /url: https://arxiv.org/abs/2606.13685?utm_source=chatgpt.com
+              - link "Reliability and Bias in LLM-as-a-Judge Evaluation ... GPT-4o-mini also exhibits a significant first-position bias (72% A-majority, p = 0.024). ... These findings suggest that single-trial LLM judging is often too noisy for high-stakes evaluation, and that multi-trial aggregation, position randomization, and explicit uncertainty reporting should be standard practice.":
+                - /url: https://arxiv.org/abs/2606.13685?utm_source=chatgpt.com
+            - button "Open source 22":
+              - button "Scroll report to citation 22": "22"
+              - link "Correlated Errors in Large Language Models":
+                - /url: https://arxiv.org/abs/2506.07962
+              - link "https://arxiv.org/abs/2506.07962":
+                - /url: https://arxiv.org/abs/2506.07962
+            - link "anthropic.com anthropic.com":
+              - /url: https://www.anthropic.com/claude-opus-5-5?utm_source=chatgpt.com
+              - img "anthropic.com"
+              - generic: anthropic.com
+            - button "Open source 3":
+              - button "Scroll report to citation 3": "3"
+              - link "Introducing Claude Opus 5.5 \\ Anthropic":
+                - /url: https://www.anthropic.com/claude-opus-5-5?utm_source=chatgpt.com
+              - link "September 22, 2026 ... Because Opus 5.5 is comparable to Claude Mythos 5.1 in biology and cybersecurity, we’re deploying it with safeguards similar to those on Claude Fable 5.1. ... Claude Sonnet 5.5 and Claude Haiku 5.5 will follow in the coming weeks, with many of the same improvements to performance, efficiency, and safety.":
+                - /url: https://www.anthropic.com/claude-opus-5-5?utm_source=chatgpt.com
+            - button "Open source 4":
+              - button "Scroll report to citation 4": "4"
+              - link "Model system cards \\ Anthropic":
+                - /url: https://www.anthropic.com/system-cards?utm_source=chatgpt.com
+              - link "# Model system cards ... Claude Fable 5.2 and Mythos 5.2 November 2026 ... Claude Haiku 5.5 ... Claude Sonnet 5.5":
+                - /url: https://www.anthropic.com/system-cards?utm_source=chatgpt.com
+            - button "Open source 12":
+              - button "Scroll report to citation 12": "12"
+              - link "How we built our multi-agent research system \\ Anthropic":
+                - /url: https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com
+              - link "Our Research system uses a multi-agent architecture with an orchestrator-worker pattern, where a lead agent coordinates the process while delegating to specialized subagents that operate in parallel. ... As shown in the diagram above, the subagents act as intelligent filters by iteratively using search tools to gather information, in this case on AI agent companies in 2025, and then returning a list of companies to the lead agent so it can compile a final answer. ... This process for improving tool ergonomics resulted in a 40% decrease in task completion time for future agents using the new description, because they were able to avoid most mistakes.":
+                - /url: https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text&utm_source=chatgpt.com
+            - button "Open source 13":
+              - button "Scroll report to citation 13": "13"
+              - link "How we built our multi-agent research system \\ Anthropic":
+                - /url: https://www.anthropic.com/research/multi-agent-research-system?utm_source=chatgpt.com
+              - link "Jun 13, 2025 ... We found that a multi-agent system with Claude Opus 4 as the lead agent and Claude Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2% on our internal research eval. For example, when asked to identify all the board members of the companies in the Information Technology S&P 500, the multi-agent system found the correct answers by decomposing this into tasks for subagents, while the single agent system failed to find the answer with slow, sequential searches.":
+                - /url: https://www.anthropic.com/research/multi-agent-research-system?utm_source=chatgpt.com
+            - link "lab.einsia.ai lab.einsia.ai":
+              - /url: https://lab.einsia.ai/workflowarena/?utm_source=chatgpt.com
+              - img "lab.einsia.ai"
+              - generic: lab.einsia.ai
+            - button "Open source 6":
+              - button "Scroll report to citation 6": "6"
+              - link "WorkflowArena · Executable Workflow Orchestration":
+                - /url: https://lab.einsia.ai/workflowarena/?utm_source=chatgpt.com
+              - 'link "# WorkflowArena Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems ... ### Worker invocations per Workflow ... Opus at high effort resolves 34.11% at $6.66; Astra at xhigh resolves 30.80% at $29.26. ... All task work remains with the executor’s workers. ... Kimi K3.1 Pro | 35.75 | 29.69−6.06 | 33.80−1.95 | 45.04+9.29 | 46.61+10.86"':
+                - /url: https://lab.einsia.ai/workflowarena/?utm_source=chatgpt.com
+            - link "huggingface.co huggingface.co":
+              - /url: https://huggingface.co/papers/2606.31174?utm_source=chatgpt.com
+              - img "huggingface.co"
+              - generic: huggingface.co
+            - button "Open source 7":
+              - button "Scroll report to citation 7": "7"
+              - 'link "Paper page - ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+                - /url: https://huggingface.co/papers/2606.31174?utm_source=chatgpt.com
+              - 'link "arxiv:2606.31174 # ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+                - /url: https://huggingface.co/papers/2606.31174?utm_source=chatgpt.com
+            - link "developers.openai.com developers.openai.com":
+              - /url: https://developers.openai.com/api/docs/guides/agents-api/architecture?utm_source=chatgpt.com
+              - img "developers.openai.com"
+              - generic: developers.openai.com
+            - button "Open source 8":
+              - button "Scroll report to citation 8": "8"
+              - link "Architecture | OpenAI API":
+                - /url: https://developers.openai.com/api/docs/guides/agents-api/architecture?utm_source=chatgpt.com
+              - 'link "* Harness: The OpenAI-hosted Codex instance that runs the model and tool loop and maintains the agent’s session. ... Image: An application starts sessions and receives events from the Agents API, which runs the managed Codex harness and exchanges tool calls and results with a sandbox."':
+                - /url: https://developers.openai.com/api/docs/guides/agents-api/architecture?utm_source=chatgpt.com
+            - link "blog.google blog.google":
+              - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?ct=1795099432830&utm_source=chatgpt.com
+              - img "blog.google"
+              - generic: blog.google
+            - button "Open source 9":
+              - button "Scroll report to citation 9": "9"
+              - link "Introducing Gemini 4 Neon":
+                - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?ct=1795099432830&utm_source=chatgpt.com
+              - link "Driving Blender MCP in Google Antigravity, Gemini 4 Neon used /swarm to build a photorealistic 3D lab bench visualizing the model names with elemental accuracy pairing Bunsen flames for Gemini 4 Carbon and Gemini 4 Hydrogen with high-voltage gas discharge tubes for Gemini 4 Argon and Neon. ... Using /swarm in Google Antigravity, Gemini 4 Neon pulled archival photos to recreate Alan Turing’s 1936 study at King’s College, Cambridge in interactive 3D — from King’s Chapel outside to Room X.8 inside, complete with a working Universal Turing Machine running on his desk.":
+                - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?ct=1795099432830&utm_source=chatgpt.com
+            - button "Open source 10":
+              - button "Scroll report to citation 10": "10"
+              - link "Introducing Gemini 4 Hydrogen for Agentic Workflows":
+                - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/?utm_source=chatgpt.com
+              - link "Nov 12, 2026 ... While our frontier models, Gemini 4 Carbon and Gemini 4 Argon, excel at deep, long-horizon reasoning on your hardest problems, Hydrogen is built for rapid execution across diverse agentic workflows.":
+                - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-Hydrogen/?utm_source=chatgpt.com
+            - link "proceedings.neurips.cc proceedings.neurips.cc":
+              - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html?utm_source=chatgpt.com
+              - img "proceedings.neurips.cc"
+              - generic: proceedings.neurips.cc
+            - button "Open source 14":
+              - button "Scroll report to citation 14": "14"
+              - link "Why Do Multi-Agent LLM Systems Fail?":
+                - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html?utm_source=chatgpt.com
+              - link "# Why Do Multi-Agent LLM Systems Fail? ... To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST).":
+                - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html?utm_source=chatgpt.com
+            - button "Open source 15":
+              - button "Scroll report to citation 15": "15"
+              - link "Why Do Multi-Agent LLM Systems Fail?":
+                - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html
+              - link "https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html":
+                - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html
+            - link "cognition.com cognition.com":
+              - /url: https://cognition.com/blog/multi-agents-working?utm_source=chatgpt.com
+              - img "cognition.com"
+              - generic: cognition.com
+            - button "Open source 16":
+              - button "Scroll report to citation 16": "16"
+              - 'link "Multi-Agents: What''s Actually Working | Cognition"':
+                - /url: https://cognition.com/blog/multi-agents-working?utm_source=chatgpt.com
+              - link "10 months ago, I wrote Don't Build Multi-Agents, arguing that most people shouldn't try to build multi-agent systems [1]. ... At Cognition, we've begun to deploy multi-agent systems that actually work in practice. ... We're building toward a world where intelligence is injected at every stage of the software development lifecycle — planning, coding, review, testing, and monitoring — not as a swarm of autonomous actors, but as a coordinated system that scales human taste.":
+                - /url: https://cognition.com/blog/multi-agents-working?utm_source=chatgpt.com
+            - link "openreview.net openreview.net":
+              - /url: https://openreview.net/pdf?id=uccHPGDlao&utm_source=chatgpt.com#page=5
+              - img "openreview.net"
+              - generic: openreview.net
+            - button "Open source 20":
+              - button "Scroll report to citation 20": "20"
+              - 'link "Table 2: Position bias of different LLM judges. Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. “Biased toward first” is the percentage of cases when a judge favors the first answer. “Error” indicates wrong output formats. The two largest numbers in each column are in bold."':
+                - /url: https://openreview.net/pdf?id=uccHPGDlao&utm_source=chatgpt.com#page=5
+              - link "Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. ... To analyze the position bias, we construct two similar answers to each first-turn question in MT-bench by calling GPT-3.5 twice with a temperature of 0.7. ... Verbosity bias is when an LLM judge favors longer, verbose responses, even if they are not as clear, high-quality, or accurate as shorter alternatives. ... Table 3 shows the failure rate of LLM judges under this attack, demonstrating that all LLMs may be prone to verbosity bias though GPT-4 defends significantly better than others.":
+                - /url: https://openreview.net/pdf?id=uccHPGDlao&utm_source=chatgpt.com#page=5
+          - region "Sources scanned · 145":
+            - paragraph: Sources scanned · 145
+            - link "arxiv.org arxiv.org":
+              - /url: https://arxiv.org/abs/2503.01935
+              - img "arxiv.org"
+              - generic: arxiv.org
+            - paragraph: "MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents"
+            - 'button "Open scanned source MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents"':
+              - paragraph: "Title: MultiAgentBench: Evaluating the Collaboration and Competition of LLM agents ... In this paper, we introduce MultiAgentBench, a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios."
+            - paragraph: "OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation"
+            - 'button "Open scanned source OrchBench: Evaluating Multi-Agent Orchestration Plans in Isolation via Deterministic Simulation"':
+              - paragraph: We present OrchBench, a simulation-based benchmark for evaluating multi-agent orchestration plans in isolation. ... Given a DAG, a per-agent context limit, and an agent budget, the evaluated planner assigns subtasks to agents and specifies cross-agent information transfers and their retention ratios.
+            - paragraph: "Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis"
+            - 'button "Open scanned source Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis"':
+              - paragraph: "Title: Understanding Multi-Agent LLM Frameworks: A Unified Benchmark and Experimental Analysis ... We address these limitations by (i) introducing an architectural taxonomy for systematically comparing multi-agent LLM frameworks along fundamental dimensions, and (ii) developing MAFBench, a unified evaluation suite that integrates existing benchmarks under a standardized execution pipeline."
+            - paragraph: Why Do Multi-Agent LLM Systems Fail?
+            - button "Open scanned source Why Do Multi-Agent LLM Systems Fail?":
+              - paragraph: "Title: Why Do Multi-Agent LLM Systems Fail? ... Date: Mon Mar 17 19:04:38 2025 ... We identify 14 unique failure modes and propose a comprehensive taxonomy applicable to various MAS frameworks. ... These fine-grained failure modes are organized into 3 categories, (i) specification and system design failures, (ii) inter-agent misalignment, and (iii) task verification and termination."
+            - paragraph: Measuring and Mitigating Identity Bias in Multi-Agent Debate via Anonymization
+            - button "Open scanned source Measuring and Mitigating Identity Bias in Multi-Agent Debate via Anonymization":
+              - paragraph: "Total lines: 403"
+            - paragraph: Self-Preference Bias in LLM-as-a-Judge
+            - button "Open scanned source Self-Preference Bias in LLM-as-a-Judge":
+              - paragraph: "Total lines: 163"
+            - paragraph: LLM Evaluators Recognize and Favor Their Own Generations
+            - button "Open scanned source LLM Evaluators Recognize and Favor Their Own Generations":
+              - paragraph: "Total lines: 638"
+            - paragraph: Correlated Errors in Large Language Models
+            - button "Open scanned source Correlated Errors in Large Language Models":
+              - paragraph: "Total lines: 866"
+            - paragraph: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+            - button "Open scanned source Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena":
+              - paragraph: "Title: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena ... We examine the usage and limitations of LLM-as-a-judge, including position, verbosity, and self-enhancement biases, as well as limited reasoning ability, and propose solutions to mitigate some of them. ... Our results reveal that strong LLM judges like GPT-4 can match both controlled and crowdsourced human preferences well, achieving over 80% agreement, the same level of agreement between humans."
+            - paragraph: The Coin Flip Judge? Reliability and Bias in LLM-as-a-Judge Evaluation
+            - button "Open scanned source The Coin Flip Judge? Reliability and Bias in LLM-as-a-Judge Evaluation":
+              - paragraph: Reliability and Bias in LLM-as-a-Judge Evaluation ... GPT-4o-mini also exhibits a significant first-position bias (72% A-majority, p = 0.024). ... These findings suggest that single-trial LLM judging is often too noisy for high-stakes evaluation, and that multi-trial aggregation, position randomization, and explicit uncertainty reporting should be standard practice.
+            - paragraph: "MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks"
+            - 'button "Open scanned source MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks"':
+              - paragraph: "Title: MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks ... Date: Wed Jan 21 04:57:02 2026 ... To rigorously study when and why MAS are beneficial, we introduce MASBENCH, a controlled benchmark that characterizes tasks along five axes: Depth, Horizon, Breadth, Parallel, and Robustness."
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "Title: WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems ... We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production."
+            - link "aclanthology.org aclanthology.org":
+              - /url: https://aclanthology.org/2025.acl-long.421/
+              - img "aclanthology.org"
+              - generic: aclanthology.org
+            - paragraph: "MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents"
+            - 'button "Open scanned source MultiAgentBench : Evaluating the Collaboration and Competition of LLM agents"':
+              - paragraph: "In this paper, we introduce MultiAgentBench, a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios. ... In this paper, we introduce \\textbf{MultiAgentBench}, a comprehensive benchmark designed to evaluate LLM-based multi-agent systems across diverse, interactive scenarios."
+            - link "maseval.readthedocs.io maseval.readthedocs.io":
+              - /url: https://maseval.readthedocs.io/en/stable/benchmark/multiagentbench/
+              - img "maseval.readthedocs.io"
+              - generic: maseval.readthedocs.io
+            - paragraph: MultiAgentBench - Multi-Agent System Evaluation
+            - button "Open scanned source MultiAgentBench - Multi-Agent System Evaluation":
+              - paragraph: "Also creates MARBLE's orchestration components (`EnginePlanner`, `SharedMemory`, `AgentGraph`) needed by `execution_loop` to replicate MARBLE's multi-iteration coordination. ... For reproducible agent behavior, use `MultiAgentBenchBenchmark` with a custom `setup_agents` that creates agents using seeded MASEval ModelAdapters. ... This evaluator implements MARBLE's LLM-based evaluation metrics: - Task completion assessment - Communication quality scoring - Planning/coordination scoring - Domain-specific task evaluation (research, bargaining, etc.)"
+            - link "anthropic.com anthropic.com":
+              - /url: https://www.anthropic.com/research/multi-agent-research-system?trk=article-ssr-frontend-pulse_x-social-details_comments-action_comment-text
+              - img "anthropic.com"
+              - generic: anthropic.com
+            - paragraph: How we built our multi-agent research system \ Anthropic
+            - button "Open scanned source How we built our multi-agent research system \\ Anthropic":
+              - paragraph: Our Research system uses a multi-agent architecture with an orchestrator-worker pattern, where a lead agent coordinates the process while delegating to specialized subagents that operate in parallel. ... As shown in the diagram above, the subagents act as intelligent filters by iteratively using search tools to gather information, in this case on AI agent companies in 2025, and then returning a list of companies to the lead agent so it can compile a final answer. ... This process for improving tool ergonomics resulted in a 40% decrease in task completion time for future agents using the new description, because they were able to avoid most mistakes.
+            - paragraph: How we built our multi-agent research system \ Anthropic
+            - button "Open scanned source How we built our multi-agent research system \\ Anthropic":
+              - paragraph: Jun 13, 2025 ... We found that a multi-agent system with Claude Opus 4 as the lead agent and Claude Sonnet 4 subagents outperformed single-agent Claude Opus 4 by 90.2% on our internal research eval. For example, when asked to identify all the board members of the companies in the Information Technology S&P 500, the multi-agent system found the correct answers by decomposing this into tasks for subagents, while the single agent system failed to find the answer with slow, sequential searches.
+            - paragraph: Engineering \ Anthropic
+            - button "Open scanned source Engineering \\ Anthropic":
+              - paragraph: "An update on recent Claude Code quality reports Apr 23, 2026 Scaling Managed Agents: Decoupling the brain from the hands Apr 08, 2026 How we built Claude Code auto mode: a safer way to skip permissions Mar 25, 2026 Harness design for long-running application development Mar 24, 2026 Eval awareness in Claude Opus 4.6’s BrowseComp performance Mar 06, 2026 Quantifying infrastructure noise in agentic coding evals Feb 05, 2026 Building a C compiler with a team of parallel Claudes Feb 05, 2026 Designing AI-resistant technical evaluations Jan 21, 2026 Demystifying evals for AI agents Jan 09, 2026 Effective harnesses for long-running agents Nov 26, 2025 Introducing advanced tool use on the Claude Developer Platform Nov 24, 2025 Code execution with MCP: Building more efficient agents Nov 04, 2025 Beyond permission prompts: making Claude Code more secure and autonomous Oct 20, 2025 Equipping agents for the real world with Agent Skills Oct 16, 2025 Effective context engineering for AI agents Sep 29, 2025 A postmortem of three recent issues Sep 17, 2025 Writing effective tools for agents — with agents Sep 11, 2025 Desktop Extensions: One-click MCP server installation for Claude Desktop Jun 26, 2025 How we built our multi-agent research system Jun 13, 2025 Claude Code: Best practices for agentic coding Apr 18, 2025 The \"think\" tool: Enabling Claude to stop and think in complex tool use situations Mar 20, 2025 Raising the bar on SWE-bench Verified with Claude 3.5 Sonnet Jan 06, 2025 Building effective agents Dec 19, 2024 Introducing Contextual Retrieval Sep 19, 2024"
+            - paragraph: Building effective AI agents \ Anthropic
+            - button "Open scanned source Building effective AI agents \\ Anthropic":
+              - paragraph: "Note: Much of the tooling landscape described in this post has changed since December 2024. ... Over the past year, we've worked with dozens of teams building large language model (LLM) agents across industries. ... \"Agent\" can be defined in several ways. ... * Routing easy/common questions to smaller, cost-efficient models like Claude Haiku 4.5 and hard/unusual questions to more capable models like Claude Sonnet 4.5 to optimize for best performance. ... ### Workflow: Orchestrator-workers"
+            - paragraph: Model system cards \ Anthropic
+            - button "Open scanned source Model system cards \\ Anthropic":
+              - paragraph: "# Model system cards ... Claude Fable 5.2 and Mythos 5.2 November 2026 ... Claude Haiku 5.5 ... Claude Sonnet 5.5"
+            - paragraph: Introducing Claude Opus 5.5 \ Anthropic
+            - button "Open scanned source Introducing Claude Opus 5.5 \\ Anthropic":
+              - paragraph: September 22, 2026 ... Because Opus 5.5 is comparable to Claude Mythos 5.1 in biology and cybersecurity, we’re deploying it with safeguards similar to those on Claude Fable 5.1. ... Claude Sonnet 5.5 and Claude Haiku 5.5 will follow in the coming weeks, with many of the same improvements to performance, efficiency, and safety.
+            - paragraph: Introducing Claude Sonnet 5.5 \ Anthropic
+            - button "Open scanned source Introducing Claude Sonnet 5.5 \\ Anthropic":
+              - paragraph: September 28, 2026 Introducing Claude Sonnet 5.5, the second model in the Claude 5.5 family. ... Because its cybersecurity capabilities are comparable to Opus 5’s, it’s the first Sonnet model to launch with cyber safeguards and fallbacks like those we’ve developed for our most capable models.
+            - paragraph: Introducing Claude Haiku 5.5 \ Anthropic
+            - button "Open scanned source Introducing Claude Haiku 5.5 \\ Anthropic":
+              - paragraph: "Model ID Copied`claude-haiku-5-5` ... It pairs well with Opus 5.5 and Sonnet 5.5 as a subagent on coding work. ... | Haiku 5.5 | Haiku 4.5 | GPT-6 Luna | | Sonnet 5.5 For reference"
+            - paragraph: Models \ Anthropic
+            - button "Open scanned source Models \\ Anthropic":
+              - paragraph: Our most capable models for daunting technical work, Claude Fable 5.2 and Claude Mythos 5.2 set a new bar in coding, finance, and the sciences. Nov 9, 2026 ... Claude Haiku 5.5 is our fastest, most capable small model.
+            - paragraph: Home \ Anthropic
+            - button "Open scanned source Home \\ Anthropic":
+              - paragraph: "## Claude Fable 5.2 and Mythos 5.2 ... Nov 9, 2026 ... Model Details ... ### Introducing Claude Sonnet 5.5"
+            - paragraph: Harness design for long-running apps \ Anthropic
+            - button "Open scanned source Harness design for long-running apps \\ Anthropic":
+              - paragraph: "# Harness design for long-running application development ... Mar 24, 2026 ... This work originated with earlier efforts on our frontend design skill and long-running coding agent harness, where my colleagues and I were able to improve Claude’s performance well above baseline through prompt engineering and harness design—but both eventually hit ceilings."
+            - link "mdpi.com mdpi.com":
+              - /url: https://www.mdpi.com/1999-5903/18/6/326
+              - img "mdpi.com"
+              - generic: mdpi.com
+            - paragraph: "LLM-Based Multi-Agent Orchestration: A Survey of Frameworks, Communication Protocols, and Emerging Patterns"
+            - 'button "Open scanned source LLM-Based Multi-Agent Orchestration: A Survey of Frameworks, Communication Protocols, and Emerging Patterns"':
+              - paragraph: "Because the multi-agent LLM literature mixes peer-reviewed research, fast-moving preprints, vendor announcements, large-N industry surveys, regulatory text, and open standards, a single “citation” label collapses important differences in evidence strength. ... Example: The MetaGPT framework paper [27] reports 85.9% on HumanEval and 124.3 tokens per line of code, both verified through the journal review process. ... Centralized | LangGraph supervisor (hand-coded routing) [29]; CrewAI manager-mode [30] | AutoGen GroupChatManager auto-select [35]; routing-LLM Magentic-One variant [43] ... AutoGen/ Microsoft Agent Framework [31,35] | (centralized, dynamic–adaptive) by default via GroupChatManager auto-select; (centralized, static) under round_robin | Conversation as coordination | ConversableAgent base; GroupChat + four speaker-selection policies (auto/round_robin/random/ manual); Microsoft Agent Framework adds Magentic orchestrator, graph workflows, A2A and MCP as first-class, OpenTelemetry, Azure AI Foundry integration | PR (AutoGen—[35]) + V † (MS Agent Framework, Oct 2025 launch)"
+            - link "link.springer.com link.springer.com":
+              - /url: https://link.springer.com/article/10.1007/s10791-026-10743-4
+              - img "link.springer.com"
+              - generic: link.springer.com
+            - paragraph: "Agentic workflows in large language models: a comprehensive review of architectures, planning strategies, and real-world applications"
+            - 'button "Open scanned source Agentic workflows in large language models: a comprehensive review of architectures, planning strategies, and real-world applications"':
+              - paragraph: Because 122 of these articles appeared in 2025 and 2026, the corpus provides a timely, peer-evaluated evidence base for this rapidly accelerating field. ... Hierarchical supervisory architectures organize agents through explicit multi-level control structures, including supervisor-worker, planner-executor, or coordinator-subagent relationships. ... This systematic review analyzed 126 Scopus-indexed peer-reviewed journal articles published between 2023 and June 2026 under the PRISMA 2020 framework to provide a unified synthesis of agentic Large Language Model (LLM) workflows. Across the core research questions, the review examined architectural coordination topologies, planning and reasoning paradigms, multi-tiered memory systems, tool-execution interfaces, cross-domain applications, evaluation frameworks, and system-level challenges.
+            - paragraph: "Large language models as judges: recent advances in LLM-based evaluation, critique, preference modeling, and feedback for text and code"
+            - 'button "Open scanned source Large language models as judges: recent advances in LLM-based evaluation, critique, preference modeling, and feedback for text and code"':
+              - paragraph: "* A unified taxonomy of LLM-as-Judge tasks and domains (text & code): We categorize the evaluation scenarios where LLM judges are applied, including typical outputs (scores, rankings, critiques) and validation signals, in both natural language tasks (e.g. summarization, dialogue, factuality, safety) and coding tasks (e.g. functional correctness, code review, security analysis). ... Projects like OpenAI’s reward model (used in RLHF) or open ones like OpenAssistant’s reward model are basically models trained on human comparisons to predict human preference. ... * Position bias: Shi et al. (2024) provide a systematic analysis of position bias in LLM-as-a-Judge scenarios, finding that models consistently favor responses in certain positions regardless of content quality. ... * Large vs small judges: A smaller model like GPT−3.5 or an open 13B can evaluate faster and cheaper, but may give lower quality judgments. ... This survey has provided a comprehensive overview of the emerging paradigm of LLM-as-a-Judge—using LLMs to evaluate, rank, and critique the outputs of AI systems."
+            - link "proceedings.neurips.cc proceedings.neurips.cc":
+              - /url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/b1041e52d3be19f0a9bc491657488e4a-Abstract-Datasets_and_Benchmarks_Track.html
+              - img "proceedings.neurips.cc"
+              - generic: proceedings.neurips.cc
+            - paragraph: Why Do Multi-Agent LLM Systems Fail?
+            - button "Open scanned source Why Do Multi-Agent LLM Systems Fail?":
+              - paragraph: "# Why Do Multi-Agent LLM Systems Fail? ... To enable systematic classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST)."
+            - link "sky.cs.berkeley.edu sky.cs.berkeley.edu":
+              - /url: https://sky.cs.berkeley.edu/project/mast/?trk=article-ssr-frontend-pulse_little-text-block
+              - img "sky.cs.berkeley.edu"
+              - generic: sky.cs.berkeley.edu
+            - paragraph: MAST – UC Berkeley Sky Computing Lab
+            - button "Open scanned source MAST – UC Berkeley Sky Computing Lab":
+              - paragraph: "While the formal definition of agents remains debated, this study defines an LLM-based agent as an artificial entity with three components: (1) prompt specifications (initial state), (2) conversation trace (state), and (3) the ability to interact with environments, such as tool usage (action). ... Through this meticulous process, we uncovered 14 unique failure modes, which we systematically organized into a groundbreaking taxonomy called MAST (Multi-Agent System Failure Taxonomy)."
+            - link "openai.com openai.com":
+              - /url: https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/?trk=public_post_comment-text
+              - img "openai.com"
+              - generic: openai.com
+            - paragraph: A Practical Guide to Building AI Agents | OpenAI
+            - button "Open scanned source A Practical Guide to Building AI Agents | OpenAI":
+              - paragraph: Multi-agent systems can be modeled as graphs, with agents represented as nodes. ... Developers can directly express workflow logic using familiar programming constructs without needing to pre-define the entire graph upfront, enabling more dynamic and adaptable agent orchestration.
+            - paragraph: Introducing the Agents API | OpenAI
+            - button "Open scanned source Introducing the Agents API | OpenAI":
+              - paragraph: September 10, 2026 ... With our AI platform Nexus we now stand up agents in hours across industries, from residential services to architecture.” ... OpenAI’s Agents API gives us the durable session and orchestration layer we need for agents operating continuously in production managing context, recovery, and multi-step execution, while Nash provides the tools and execution environment that connect them to the physical world. ... With multi-agent support⁠(opens in a new window), the Agents API can break complex tasks into independent pieces and delegate them to subagents that work in parallel. ... This can speed up research, analysis, and coding tasks that benefit from parallel work, without requiring you to build your own orchestration.
+            - paragraph: "An open-source spec for Codex orchestration: Symphony. | OpenAI"
+            - 'button "Open scanned source An open-source spec for Codex orchestration: Symphony. | OpenAI"':
+              - paragraph: "# An open-source spec for Codex orchestration: Symphony ... We documented that journey in our previous blog post on harness engineering⁠. ... Symphony⁠(opens in a new window) is an agent orchestrator that turns a project-management board like Linear into a control plane for coding agents. ... As the scale of agentic work increased at OpenAI, we found a new kind of burden. ... That idea became Symphony, a written spec that functions as a supervisor to orchestrate agentic work."
+            - paragraph: "Harness engineering: leveraging Codex in an agent-first world | OpenAI"
+            - 'button "Open scanned source Harness engineering: leveraging Codex in an agent-first world | OpenAI"':
+              - paragraph: "February 11, 2026 ... # Harness engineering: leveraging Codex in an agent-first world ... To do that, we needed to understand what changes when a software engineering team’s primary job is no longer to write code, but to design environments, specify intent, and build feedback loops that allow Codex agents to do reliable work. ... With coding agents, it’s an early prerequisite: the constraints are what allows speed without decay or architectural drift."
+            - paragraph: Introducing the Agents API | OpenAI
+            - button "Open scanned source Introducing the Agents API | OpenAI":
+              - paragraph: September 10, 2026 ... Build and run cloud agents with the Codex harness, fully managed by OpenAI. As we’ve scaled Codex and ChatGPT for Work to millions of people around the world, we’ve learned what it takes to make long-running agents work well in practice. ... The subagent support in the API is great and drastically sped up our workflow.
+            - link "developers.openai.com developers.openai.com":
+              - /url: https://developers.openai.com/api/docs/guides/agents/orchestration?site_locale=en
+              - img "developers.openai.com"
+              - generic: developers.openai.com
+            - paragraph: Orchestration and handoffs | OpenAI API
+            - button "Open scanned source Orchestration and handoffs | OpenAI API":
+              - paragraph: "# Orchestration and handoffs ... Multi-agent workflows are useful when specialists should own different parts of the job. ... 9 import { Agent, handoff } from \"@openai/agents\";"
+            - paragraph: Models | OpenAI API
+            - button "Open scanned source Models | OpenAI API":
+              - paragraph: If you're not sure where to start, use GPT-6.2 Astra, our flagship model for complex reasoning and coding. ... Sol GPT-6.2 Sol Our go-to model for everyday work, from coding to powering agents at scale. ... Terra GPT-6.1 Terra A fast, efficient model for visual reasoning, precise computer use, and clear, natural writing.
+            - paragraph: Model selection | OpenAI API
+            - button "Open scanned source Model selection | OpenAI API":
+              - paragraph: "* For most tasks in ChatGPT Work or Codex, start with GPT-6.2 Sol. ... 3D and design | GPT-6.2 Astra, GPT-6.2 Sol, GPT-6.1 Terra, GPT-6 Luna"
+            - paragraph: Architecture | OpenAI API
+            - button "Open scanned source Architecture | OpenAI API":
+              - paragraph: "* Harness: The OpenAI-hosted Codex instance that runs the model and tool loop and maintains the agent’s session. ... Image: An application starts sessions and receives events from the Agents API, which runs the managed Codex harness and exchanges tool calls and results with a sandbox."
+            - link "developers.googleblog.com developers.googleblog.com":
+              - /url: https://developers.googleblog.com/subagents-have-arrived-in-gemini-cli/
+              - img "developers.googleblog.com"
+              - generic: developers.googleblog.com
+            - paragraph: Subagents have arrived in Gemini CLI - Google Developers Blog
+            - button "Open scanned source Subagents have arrived in Gemini CLI - Google Developers Blog":
+              - paragraph: APRIL 15, 2026 ... When you give Gemini CLI a broad or complex task, it acts as a strategic orchestrator, delegating specific sub-tasks to the most relevant subagent. ... If you need to research five different topics or refactor several distinct components, Gemini CLI can dispatch multiple agents in parallel, drastically reducing the total time it takes to complete the task.
+            - paragraph: Build Cross-Language Multi-Agent Team with Google’s Agent Development Kit and A2A - Google Developers Blog
+            - button "Open scanned source Build Cross-Language Multi-Agent Team with Google’s Agent Development Kit and A2A - Google Developers Blog":
+              - paragraph: "JUNE 22, 2026 ... In this post, we'll build a Contract Compliance Multi-Agent Pipeline where a Python agent extracts contract terms using Gemini and a Go agent validates them against corporate policy. ... Most AI projects start the same way: one big agent, one massive prompt, every tool crammed into a single context window. ... The core method for agent communication is message/send (used by our implementation to submit contract data and receive results synchronously), alongside other protocol methods like tasks/send and tasks/get for task submission and retrieval. ... Multi-agent orchestration isn't just about chaining prompts; it's about building robust, cross-language distributed systems."
+            - paragraph: Build reliable multi-agent applications with ADK Go 2.0. Discover our new graph-based workflow engine, built-in human-in-the-loop, and dynamic orchestration - Google Developers Blog
+            - button "Open scanned source Build reliable multi-agent applications with ADK Go 2.0. Discover our new graph-based workflow engine, built-in human-in-the-loop, and dynamic orchestration - Google Developers Blog":
+              - paragraph: "# Build reliable multi-agent applications with ADK Go 2.0. ... JUNE 30, 2026 ... Alongside it come human-in-the-loop (HITL) as a built-in primitive, dynamic orchestration written in plain Go, LLM agent modes, and a unified node runtime that brings all of this together — single agents and full graphs now run on the same execution model. ... b.AddFanOut(planner, researchA, researchB, researchC) // parallel branches ... An LlmAgent classifies the user's message; a trivial function emits the matching route; the graph dispatches to the right handler: ... Agent -> statement commenting on statement... ... // 5 attempts, 1s initial delay, 60s cap, 2x backoff, full jitter` ... We also smoothed the programming model: `ToolContext` and `CallbackContext` are now a single unified to `agent.Context` — one type to learn, whether you're writing a tool, a callback, or a graph node — and node/agent execution shows up in one consistent telemetry span tree, so you can see exactly what your graph did."
+            - paragraph: "Gemini 4 Hydrogen: a faster model for general purpose robotics - Google Developers Blog"
+            - 'button "Open scanned source Gemini 4 Hydrogen: a faster model for general purpose robotics - Google Developers Blog"':
+              - paragraph: 17, 2026 ... Gemini 4 Argon and Carbon showed that a general model can drive a robot arm directly, and Gemini 4 Hydrogen preserves that ability.
+            - paragraph: Search - Google Developers Blog
+            - button "Open scanned source Search - Google Developers Blog":
+              - paragraph: "### Gemini 4 Hydrogen: a faster model for general purpose robotics ... ### Gemini 4 Argon for Robotics ... 13, 2026 / Gemini"
+            - link "x.ai x.ai":
+              - /url: https://x.ai/news/grok-4-6?_bhlid=4b51206e3135f4d77c7d81db6a46f09e9de4d099
+              - img "x.ai"
+              - generic: x.ai
+            - paragraph: Introducing Grok 4.6 | SpaceXSI
+            - button "Open scanned source Introducing Grok 4.6 | SpaceXSI":
+              - paragraph: Back to news Aug 12, 2026 ... Benchmark bar charts comparing Grok 4.6 with other leading models across AA Intelligence, GDPVal-AA, DeepSWE 1.1, CursorBench 3.2, and FrontierCode 1.1. ... We then used Grok 4.5 to regenerate the SFT trajectories across reasoning efforts, agent harnesses, and domains such as STEM, software engineering, and knowledge work, and filtered out problematic traces with model-based checks.
+            - link "docs.x.ai docs.x.ai":
+              - /url: https://docs.x.ai/developers/model-capabilities/text/multi-agent
+              - img "docs.x.ai"
+              - generic: docs.x.ai
+            - paragraph: Multi Agent | SpaceXSI Docs
+            - button "Open scanned source Multi Agent | SpaceXSI Docs":
+              - paragraph: "model: xai.responses(\"grok-4.20-multi-agent\"), ... model=\"grok-4.20-multi-agent\","
+            - paragraph: Multi Agent | SpaceXSI Docs
+            - button "Open scanned source Multi Agent | SpaceXSI Docs":
+              - paragraph: "Realtime Multi-agent Research enables Grok to orchestrate multiple AI agents that work together in real time to perform deep, multi-step research tasks. ... To use Realtime Multi-agent Research, specify `grok-4.20-multi-agent` as the model name in your API requests."
+            - paragraph: Release Notes | SpaceXSI Docs
+            - button "Open scanned source Release Notes | SpaceXSI Docs":
+              - paragraph: "Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. ... ### Grok 4.6"
+            - link "help.openai.com help.openai.com":
+              - /url: https://help.openai.com/en/articles/9624314-model-release-notes
+              - img "help.openai.com"
+              - generic: help.openai.com
+            - paragraph: Model Release Notes | OpenAI Help Center
+            - button "Open scanned source Model Release Notes | OpenAI Help Center":
+              - paragraph: "We’re targeting December 23 to retire GPT-5.6 Sol in Chat and GPT-5.6 Sol and Terra in ChatGPT Work and Codex. ... ## GPT-6.2 Astra and GPT-6.2 Sol in the OpenAI API"
+            - link "discuss.ai.google.dev discuss.ai.google.dev":
+              - /url: https://discuss.ai.google.dev/t/gemini-4-neon-and-orchestrator-neon-are-now-available-in-google-antigravity/202301
+              - img "discuss.ai.google.dev"
+              - generic: discuss.ai.google.dev
+            - paragraph: Gemini 4 Neon and Orchestrator (Neon) are now available in Google Antigravity - Google Antigravity - Google AI Developers Forum
+            - button "Open scanned source Gemini 4 Neon and Orchestrator (Neon) are now available in Google Antigravity - Google Antigravity - Google AI Developers Forum":
+              - paragraph: Neon sits between Gemini 4 Carbon (deepest long-horizon work) and Gemini 4 Hydrogen (fast everyday execution), and it becomes the default model for new conversations on plans that include it. ... [Bug] Gemini 4 Hydrogen Extra unavailable; Carbon & Argon (all modes) respond instantly without thinking and fail to work Google Antigravity ... Rebbanpalli_Naveen November 20, 2026, 12:33pm 3
+            - link "blog.google blog.google":
+              - /url: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/?ct=1795099432830
+              - img "blog.google"
+              - generic: blog.google
+            - paragraph: Introducing Gemini 4 Neon
+            - button "Open scanned source Introducing Gemini 4 Neon":
+              - paragraph: Driving Blender MCP in Google Antigravity, Gemini 4 Neon used /swarm to build a photorealistic 3D lab bench visualizing the model names with elemental accuracy pairing Bunsen flames for Gemini 4 Carbon and Gemini 4 Hydrogen with high-voltage gas discharge tubes for Gemini 4 Argon and Neon. ... Using /swarm in Google Antigravity, Gemini 4 Neon pulled archival photos to recreate Alan Turing’s 1936 study at King’s College, Cambridge in interactive 3D — from King’s Chapel outside to Room X.8 inside, complete with a working Universal Turing Machine running on his desk.
+            - paragraph: Introducing Gemini 4 Hydrogen for Agentic Workflows
+            - button "Open scanned source Introducing Gemini 4 Hydrogen for Agentic Workflows":
+              - paragraph: Nov 12, 2026 ... While our frontier models, Gemini 4 Carbon and Gemini 4 Argon, excel at deep, long-horizon reasoning on your hardest problems, Hydrogen is built for rapid execution across diverse agentic workflows.
+            - paragraph: "Gemini 4 Carbon: New model for developer agents"
+            - 'button "Open scanned source Gemini 4 Carbon: New model for developer agents"':
+              - paragraph: "# Gemini 4 Carbon is now available for developers. Nov 10, 2026"
+            - paragraph: Introducing Gemini 4 Neon
+            - button "Open scanned source Introducing Gemini 4 Neon":
+              - paragraph: "## Where Neon sits in the Gemini 4 family ... While Carbon tackles your hardest, long-horizon projects and Hydrogen handles fast everyday execution, Neon balances depth and efficiency."
+            - paragraph: Gemini 4 Argon is now available for developers
+            - button "Open scanned source Gemini 4 Argon is now available for developers":
+              - paragraph: Oct 13, 2026 ... Gemini 4 Argon is designed for those long-horizon workflows that require deep reasoning and structural precision, including code migrations and frontier research.
+            - paragraph: How autonomous agents are reshaping software engineering
+            - button "Open scanned source How autonomous agents are reshaping software engineering":
+              - paragraph: Nov 30, 2026 ... Over the past few weeks, his team rolled out Gemini 4 Neon, Hydrogen, and Carbon in Antigravity alongside new agentic features including Orchestrator, /swarm, and Remote Agents.
+            - paragraph: Introducing Gemini 4 Argon
+            - button "Open scanned source Introducing Gemini 4 Argon":
+              - paragraph: Sep 30, 2026 ... Gemini 4 Argon is already powering our internal workflows, with thousands of Googlers highlighting the model’s strengths in specialized coding tasks, conducting deeper research, and writing quality.
+            - link "aider.chat aider.chat":
+              - /url: https://aider.chat/docs/leaderboards/notes.html
+              - img "aider.chat"
+              - generic: aider.chat
+            - paragraph: Benchmark notes | aider
+            - button "Open scanned source Benchmark notes | aider":
+              - paragraph: "# Benchmark notes ... Aider uses different “edit formats” to collect code edits from different LLMs. The “whole” format is the easiest for an LLM to use, but it uses a lot of tokens and may limit how large a file can be edited."
+            - paragraph: Aider LLM Leaderboards | aider
+            - button "Open scanned source Aider LLM Leaderboards | aider":
+              - paragraph: "Aider’s polyglot benchmark tests LLMs on 225 challenging Exercism coding exercises across C++, Go, Java, JavaScript, Python, and Rust. ## Aider polyglot coding leaderboard [Input] | Model | Percent correct | Cost | Command | Correct edit format | Edit Format"
+            - link "swebench.com swebench.com":
+              - /url: https://www.swebench.com/verified
+              - img "swebench.com"
+              - generic: swebench.com
+            - paragraph: SWE-bench Verified
+            - button "Open scanned source SWE-bench Verified":
+              - paragraph: A human-validated subset of 500 SWE-bench instances for reliable evaluation of coding agents and language models. OpenAI Blog Post Paper GitHub ... To make an apples-to-apples comparison of LMs easier, we evaluate all LMs using mini-SWE-agent in a minimal bash environment. ... No tools, no special scaffold structure; just a simple ReAct agent loop.
+            - link "cognition.com cognition.com":
+              - /url: https://cognition.com/blog/multi-agents-working
+              - img "cognition.com"
+              - generic: cognition.com
+            - paragraph: "Multi-Agents: What's Actually Working | Cognition"
+            - 'button "Open scanned source Multi-Agents: What''s Actually Working | Cognition"':
+              - paragraph: 10 months ago, I wrote Don't Build Multi-Agents, arguing that most people shouldn't try to build multi-agent systems [1]. ... At Cognition, we've begun to deploy multi-agent systems that actually work in practice. ... We're building toward a world where intelligence is injected at every stage of the software development lifecycle — planning, coding, review, testing, and monitoring — not as a swarm of autonomous actors, but as a coordinated system that scales human taste.
+            - link "skillissue.dev skillissue.dev":
+              - /url: https://skillissue.dev/agents/multi-agent-systems/cognition-dont-build-multi-agents/
+              - img "skillissue.dev"
+              - generic: skillissue.dev
+            - paragraph: Don't Build Multi-Agents by Cognition · Advanced · skill issue
+            - button "Open scanned source Don't Build Multi-Agents by Cognition · Advanced · skill issue":
+              - paragraph: "# Don't Build Multi-Agents ... Cognition argues that dividing work among agents can damage shared understanding. Read this counterpoint alongside successful multi-agent case studies before deciding where parallel work is justified."
+            - link "knowledge.cognition.ai knowledge.cognition.ai":
+              - /url: https://knowledge.cognition.ai/
+              - img "knowledge.cognition.ai"
+              - generic: knowledge.cognition.ai
+            - paragraph: Devin Web Knowledge Base
+            - button "Open scanned source Devin Web Knowledge Base":
+              - paragraph: "# Devin Web Knowledge Base"
+            - link "the-ai-record.com the-ai-record.com":
+              - /url: https://the-ai-record.com/passages/cognition-yan-multi-agent-collaboration-fragile-systems-2025
+              - img "the-ai-record.com"
+              - generic: the-ai-record.com
+            - paragraph: "Walden Yan, Cognition: “it is evident that in 2025, running multiple agents in colla…” | The AI Record"
+            - 'button "Open scanned source Walden Yan, Cognition: “it is evident that in 2025, running multiple agents in colla…” | The AI Record"':
+              - paragraph: Walden Yan (Cognition), “Don't Build Multi-Agents”, Cognition, 2025-06-12, at Multi-Agents. https://cognition.com/blog/dont-build-multi-agents Archived at https://the-ai-record.com/passages/cognition-yan-multi-agent-collaboration-fragile-systems-2025
+            - link "github.com github.com":
+              - /url: https://github.com/DidierRLopes/second-brain-ai/blob/main/ai-machine-learning/wiki/dont-build-multi-agents.md
+              - img "github.com"
+              - generic: github.com
+            - paragraph: second-brain-ai/ai-machine-learning/wiki/dont-build-multi-agents.md at main · DidierRLopes/second-brain-ai · GitHub
+            - button "Open scanned source second-brain-ai/ai-machine-learning/wiki/dont-build-multi-agents.md at main · DidierRLopes/second-brain-ai · GitHub":
+              - paragraph: "A post by Walden Yan (Cognition, June 2025) making the case that multi-agent architectures — where multiple LLMs run in parallel and collaborate — are fundamentally fragile in 2025, and that the root cause is a context engineering failure. ... Principle 1: Share context — share full agent traces, not just individual messages. ... * Don't Build Multi-Agents — Walden Yan, Cognition (June 12, 2025)"
+            - paragraph: "GitHub - SalesforceAIResearch/MAS-Orchestra: MAS-Orchestra: train, inspect, and vibe-code multi-agent systems with RL-learned orchestration and MASBench · GitHub"
+            - 'button "Open scanned source GitHub - SalesforceAIResearch/MAS-Orchestra: MAS-Orchestra: train, inspect, and vibe-code multi-agent systems with RL-learned orchestration and MASBench · GitHub"':
+              - paragraph: "* [01/2026] We present the MAS-Orchestra [Project Page | Paper | Code] ... * AIME24 (Low DoM): MAS-Orchestra learns to delegate entirely to a single strong sub-agent (100% delegation after 20 training steps), dynamically selecting ReflexionAgent or DebateAgent — the best-performing standalone baselines."
+            - paragraph: ClawArena/ClawArena-Team/README.md at main · aiming-lab/ClawArena · GitHub
+            - button "Open scanned source ClawArena/ClawArena-Team/README.md at main · aiming-lab/ClawArena · GitHub":
+              - paragraph: "For finer-grained distributions, see `docs/data-stats/`: each subset (`demo` / `wave1` / `wave3` / `wave4`) and the full set has its own `STATS.md` plus charts (token / file-size / modality distribution, tag coverage, ...), generated by `clawarena-team stats`. ... ├── data/clawarena-team/ # Dataset: 41 scenarios, 258 rounds, full + per-wave tests-*.json ... journal = {arXiv preprint arXiv:2606.31174},"
+            - paragraph: ClawArena/README.md at main · aiming-lab/ClawArena · GitHub
+            - button "Open scanned source ClawArena/README.md at main · aiming-lab/ClawArena · GitHub":
+              - paragraph: "* [Jul 1, 2026] 📄 ClawArena-Team released on arXiv (2606.31174) — benchmarking subagent orchestration and dynamic workflows in language-model agents."
+            - paragraph: GitHub - aiming-lab/ClawArena · GitHub
+            - button "Open scanned source GitHub - aiming-lab/ClawArena · GitHub":
+              - paragraph: "* [Jul 1, 2026] 📄 ClawArena-Team released on arXiv (2606.31174) — benchmarking subagent orchestration and dynamic workflows in language-model agents."
+            - paragraph: WorkflowArena/README.md at main · Einsia/WorkflowArena · GitHub
+            - button "Open scanned source WorkflowArena/README.md at main · Einsia/WorkflowArena · GitHub":
+              - paragraph: WorkflowArena evaluates how agents organize and execute realistic, long-horizon work. ... GPT-6 Astra | Codex | xhigh | 30.80 | 77.69 ... Kimi K3.1 Pro | Claude Code | max | 16.48 | 62.73 ... Scores below reproduce paper Table 2; Astra and Opus use max effort.
+            - link "perform.digital perform.digital":
+              - /url: https://perform.digital/blogs/multi-agent-debate/
+              - img "perform.digital"
+              - generic: perform.digital
+            - paragraph: "Build a Team of Agents, or Do Not: The Multi-Agent Debate"
+            - 'button "Open scanned source Build a Team of Agents, or Do Not: The Multi-Agent Debate"':
+              - paragraph: "# Build a Team of Agents, or Do Not: The Multi-Agent Debate ... Cognition, the company behind the autonomous coding agent Devin, put out an essay with a flat title: \"Don't Build Multi-Agents\"."
+            - link "youtube.com youtube.com":
+              - /url: https://www.youtube.com/watch?v=NXkWa9Ba-SA
+              - img "youtube.com"
+              - generic: youtube.com
+            - paragraph: How Cognition Designs Multi-Agent Systems (Part 1/2) - YouTube
+            - button "Open scanned source How Cognition Designs Multi-Agent Systems (Part 1/2) - YouTube":
+              - paragraph: "# How Cognition Designs Multi-Agent Systems (Part 1/2) ... 0:00 Ten months after \"Don't Build Multi-Agents\""
+            - link "chengjianglong.com chengjianglong.com":
+              - /url: https://chengjianglong.com/reviews/Patterns_for_Building_AI_Agents.pdf#page=87
+              - img "chengjianglong.com"
+              - generic: chengjianglong.com
+            - paragraph: "80 # Notes ## 5. Parallelize Carefully 1. Yan,"
+            - 'button "Open scanned source 80 # Notes ## 5. Parallelize Carefully 1. Yan,"':
+              - paragraph: "\"Don't Build Multi-Agents.\" Cognition AI Blog, June 12, 2025. https://cognition.ai/blog/dont-build-multi-agents. ... \"NEW Lovable Agent Mode (Build Anything).\""
+            - link "flaneur.sdan.io flaneur.sdan.io":
+              - /url: https://flaneur.sdan.io/links/link_2zjhibpzdw
+              - img "flaneur.sdan.io"
+              - generic: flaneur.sdan.io
+            - paragraph: "Cognition | Multi-Agents: What's Actually Working — flâneur"
+            - 'button "Open scanned source Cognition | Multi-Agents: What''s Actually Working — flâneur"':
+              - paragraph: I want to share what we've learned building them at Cognition. 10 months ago, I wrote Don't Build Multi-Agents , arguing that most people shouldn't try to build multi-agent systems [1].
+            - link "news.ycombinator.com news.ycombinator.com":
+              - /url: https://news.ycombinator.com/item?id <tg-id>
+              - img "news.ycombinator.com"
+              - generic: news.ycombinator.com
+            - paragraph: Don't Build Multi-Agents | Hacker News
+            - button "Open scanned source Don't Build Multi-Agents | Hacker News":
+              - paragraph: Don't Build Multi-Agents (cognition.ai) ... If you actually read the claude article it says the same things as the cognition article, it just has a different definition of multi-agent. ... Restricting output from a subagent (not allowing arbitrary strings anywhere in the output) seems like a way to minimize the risks of prompt injection attacks, though?
+            - link "agent.scafffold.com agent.scafffold.com":
+              - /url: https://agent.scafffold.com/read/multi-agent/03-the-case-against/0
+              - img "agent.scafffold.com"
+              - generic: agent.scafffold.com
+            - paragraph: "The Case Against: Cognition's \"Don't Build Multi-Agents\" · Agent YAP"
+            - 'button "Open scanned source The Case Against: Cognition''s \"Don''t Build Multi-Agents\" · Agent YAP"':
+              - paragraph: "Chapter 03 · The Case Against: Cognition's \"Don't Build Multi-Agents\" ... This chapter explains Walden Yan's article \"Don't Build Multi-Agents,\" written from Cognition, the team behind the Devin software engineering agent."
+            - link "openreview.net openreview.net":
+              - /url: https://openreview.net/pdf?id=uccHPGDlao#page=5
+              - img "openreview.net"
+              - generic: openreview.net
+            - paragraph: "Table 2: Position bias of different LLM judges. Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. “Biased toward first” is the percentage of cases when a judge favors the first answer. “Error” indicates wrong output formats. The two largest numbers in each column are in bold."
+            - 'button "Open scanned source Table 2: Position bias of different LLM judges. Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. “Biased toward first” is the percentage of cases when a judge favors the first answer. “Error” indicates wrong output formats. The two largest numbers in each column are in bold."':
+              - paragraph: Consistency is the percentage of cases where a judge gives consistent results when swapping the order of two assistants. ... To analyze the position bias, we construct two similar answers to each first-turn question in MT-bench by calling GPT-3.5 twice with a temperature of 0.7. ... Verbosity bias is when an LLM judge favors longer, verbose responses, even if they are not as clear, high-quality, or accurate as shorter alternatives. ... Table 3 shows the failure rate of LLM judges under this attack, demonstrating that all LLMs may be prone to verbosity bias though GPT-4 defends significantly better than others.
+            - paragraph: "Judging the Judges: A Systematic Study of Position Bias in"
+            - 'button "Open scanned source Judging the Judges: A Systematic Study of Position Bias in"':
+              - paragraph: From an exploratory perspectives, despite empirical studies evaluating position bias in pairwise LLM-as-a-Judge settings (Zheng et al., 2024b; Wang et al., 2023), the underlying factors contributing to this phenomenon and extended measurements in list-wise comparative paradigms remain incompletely explored.
+            - paragraph: Investigating Non-Transitivity in LLM-as-a-Judge
+            - button "Open scanned source Investigating Non-Transitivity in LLM-as-a-Judge":
+              - paragraph: Investigating Non-Transitivity in LLM-as-a-Judge ... When evaluating model triplets with GPT-3.5-Turbo as judge, over 96% of instructions exhibit position bias effects.
+            - paragraph: "Judging the Judges: A Systematic Study of Position Bias in"
+            - 'button "Open scanned source Judging the Judges: A Systematic Study of Position Bias in"':
+              - paragraph: "Position Bias Varies by Judge & Task: As ... models, such as GPT-4o and Claude-3.5-Sonnet, ... pairwise to list-wise evaluations, while less capable ... Therefore, the position bias of LLM judges is"
+            - paragraph: Investigating Non-Transitivity in LLM-as-a-Judge
+            - button "Open scanned source Investigating Non-Transitivity in LLM-as-a-Judge":
+              - paragraph: Specifically, when evaluating two models on a given instruction, we define a preference as consistent if the judge’s preference maintains its relationship to 0.5 (either consistently above or below) with position switching. ... Moreover, GPT-3.5-Turbo shows a markedly lower preference consistency than GPT-4-Turbo, indicating that its evaluations are primarily driven by position bias rather than than comparing output qualities.
+            - link "paperpeel.com paperpeel.com":
+              - /url: https://www.paperpeel.com/paper/2306.05685
+              - img "paperpeel.com"
+              - generic: paperpeel.com
+            - paragraph: Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena
+            - button "Open scanned source Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena":
+              - paragraph: Verbosity bias is when an LLM judge favors longer, verbose responses, even if they are not as clear, high-quality, or accurate as shorter alternatives. ... As shown in Table 11, position bias is more noticeable on open questions like writing and stem/humanity knowledge questions. ... Finally, we study how the model pairs influence position bias by using GPT-4 and the default prompt to judge three different model pairs.
+            - link "pmc.ncbi.nlm.nih.gov pmc.ncbi.nlm.nih.gov":
+              - /url: https://pmc.ncbi.nlm.nih.gov/articles/PMC13237853/
+              - img "pmc.ncbi.nlm.nih.gov"
+              - generic: pmc.ncbi.nlm.nih.gov
+            - paragraph: A survey on LLM-as-a-judge
+            - button "Open scanned source A survey on LLM-as-a-judge":
+              - paragraph: A classic example is the position bias, which has a more pronounced effect in the context of LLM-as-a-judge, where the evaluator often needs to compare pairwise responses. ... Their analytical experiments reveal that the degree of positional bias fluctuates depending on the disparity in response quality, and the preferred position varies with different LLMs. For instance, GPT-4 tends to favor the first position, while ChatGPT shows a preference for the second position.
+            - link "that-mathevs.github.io that-mathevs.github.io":
+              - /url: https://that-mathevs.github.io/ai-primer/papers/llm-as-judge.html
+              - img "that-mathevs.github.io"
+              - generic: that-mathevs.github.io
+            - paragraph: Judging LLM-as-a-Judge, Annotated
+            - button "Open scanned source Judging LLM-as-a-Judge, Annotated":
+              - paragraph: "> “Position bias is when an LLM exhibits a propensity to favor certain positions over others.” ... Compared with humans, GPT-4 gave itself about a 10% higher win rate and Claude-v1 gave itself about 25% more, but GPT-3.5 did not favour itself, and judges also favoured some other models. ... How strongly the simulated judge responds to real quality differences. | positive | 4"
+            - link "proceedings.mlr.press proceedings.mlr.press":
+              - /url: https://proceedings.mlr.press/v306/ke26c.html
+              - img "proceedings.mlr.press"
+              - generic: proceedings.mlr.press
+            - paragraph: "MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks"
+            - 'button "Open scanned source MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks"':
+              - paragraph: "`%0 Conference Paper %T MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks %A Zixuan Ke %A Yifei Ming %A Austin Xu %A Ryan Chin %A Xuan-Phi Nguyen %A Prathyusha Jwalapuram %A Jiayu Wang %A Semih Yavuz %A Caiming Xiong %A Shafiq Joty %B Proceedings of the 43rd International Conference on Machine Learning %C Proceedings of Machine Learning Research %D 2026 %E Tong Zhang %E Miroslav Dudik %E Martin Jaggi %E Alekh Agarwal %E Sharon Li %E Dale Schuurmans %E Jerry Zhu %E Felix Berkenkamp %E Hanze Dong %E Alberto Bietti %F pmlr-v306-ke26c %I PMLR %P 56527--56570 %U https://proceedings.mlr.press/v306/ke26c.html %V 306 %X While multi-agent systems (MAS) promise elevated intelligence through coordination of agents, current approaches to automatic MAS design under-deliver."
+            - link "mas-orchestra.salesforceresearch.ai mas-orchestra.salesforceresearch.ai":
+              - /url: https://mas-orchestra.salesforceresearch.ai/mas_r1/index.html
+              - img "mas-orchestra.salesforceresearch.ai"
+              - generic: mas-orchestra.salesforceresearch.ai
+            - paragraph: "MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning"
+            - 'button "Open scanned source MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning"':
+              - paragraph: "Try MAS-Orchestra directly in your browser — enter a question and watch the orchestrator decompose it, select sub-agents, and aggregate their outputs in real time. ... archivePrefix= {arXiv},"
+            - link "rt.cindy.cat rt.cindy.cat":
+              - /url: https://rt.cindy.cat/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvaHRtbC8yNjA2LjMxMTc0djI
+              - img "rt.cindy.cat"
+              - generic: rt.cindy.cat
+            - paragraph: "ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"
+            - 'button "Open scanned source ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+              - paragraph: "The manager must route each task piece to the right specialist by modality and capability, so an image-grounded question reaches a vision worker rather than being attempted on the text it cannot see (modality routing). ... Three design choices make the score reflect management rather than raw capability: the main agent natively perceives only text and reaches part of the workspace only through subagents, so delegation is mandatory; the subagent pool is held fixed and locally served, so every manager commands the same workers and only the manager varies across runs; and all scoring is execution-based with no LLM judge."
+            - paragraph: Search | arXiv e-print repository
+            - button "Open scanned source Search | arXiv e-print repository":
+              - paragraph: 7. arXiv:2611.12856 [pdf, ps, other] ... We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production.
+            - link "vibekk.com vibekk.com":
+              - /url: https://vibekk.com/archives/multi-agent-coordinator-workflowarena-harness-ablation
+              - img "vibekk.com"
+              - generic: vibekk.com
+            - paragraph: How to Compare Multi-Agent Coordinators With the Same Workers - KK Blog
+            - button "Open scanned source How to Compare Multi-Agent Coordinators With the Same Workers - KK Blog":
+              - paragraph: "# How to Compare Multi-Agent Coordinators With the Same Workers ... Run the existing worker model as its own coordinator, then run the same workers under the proposed coordinator."
+            - paragraph: 怎么选多 Agent 协调者：用 WorkflowArena 看固定执行者的对照 - KK Blog
+            - button "Open scanned source 怎么选多 Agent 协调者：用 WorkflowArena 看固定执行者的对照 - KK Blog":
+              - paragraph: WorkflowArena 论文表 2里，Kimi 自己动态编排得 35.75 分，执行 Astra 写的静态工作流得 29.69 分，执行 Opus 写的静态工作流得 45.04 分。 ... GPT-6 Luna | 25.08 | 24.87 | 29.22 | 30.37 | 25.35
+            - link "huggingface.co huggingface.co":
+              - /url: https://huggingface.co/papers/2606.31174
+              - img "huggingface.co"
+              - generic: huggingface.co
+            - paragraph: "Paper page - ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"
+            - 'button "Open scanned source Paper page - ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+              - paragraph: "arxiv:2606.31174 # ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"
+            - link "ucsc-vlaa.github.io ucsc-vlaa.github.io":
+              - /url: https://ucsc-vlaa.github.io/publications.html
+              - img "ucsc-vlaa.github.io"
+              - generic: ucsc-vlaa.github.io
+            - paragraph: VLAA
+            - button "Open scanned source VLAA":
+              - paragraph: "* ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents ... journal = {arXiv preprint arXiv:2606.31174},"
+            - link "dblp.uni-trier.de dblp.uni-trier.de":
+              - /url: https://dblp.uni-trier.de/rec/journals/corr/abs-2606-31174.html
+              - img "dblp.uni-trier.de"
+              - generic: dblp.uni-trier.de
+            - paragraph: "dblp: ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents."
+            - 'button "Open scanned source dblp: ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents."':
+              - paragraph: "# \"ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows ...\" ... DOI: 10.48550/ARXIV.2606.31174"
+            - link "dblp1.uni-trier.de dblp1.uni-trier.de":
+              - /url: https://dblp1.uni-trier.de/rec/journals/corr/abs-2606-31174.html
+              - img "dblp1.uni-trier.de"
+              - generic: dblp1.uni-trier.de
+            - paragraph: "dblp: ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents."
+            - 'button "Open scanned source dblp: ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents."':
+              - paragraph: "# \"ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows ...\" ... DOI: 10.48550/ARXIV.2606.31174"
+            - link "arxiv.deeppaper.ai arxiv.deeppaper.ai":
+              - /url: https://arxiv.deeppaper.ai/papers/2606.31174v1
+              - img "arxiv.deeppaper.ai"
+              - generic: arxiv.deeppaper.ai
+            - paragraph: "ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents | Arxiv - DeepPaper"
+            - 'button "Open scanned source ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents | Arxiv - DeepPaper"':
+              - paragraph: "# ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents ... Image: arXiv 2606.31174v1"
+            - link "arxivlens.com arxivlens.com":
+              - /url: https://arxivlens.com/paperview/details/clawarena-team-benchmarking-subagent-orchestration-and-dynamic-workflows-in-language-model-agents-4470-617e0b3a
+              - img "arxivlens.com"
+              - generic: arxivlens.com
+            - paragraph: "ClawArena-Team: Benchmarking Subagent Orchestration and..."
+            - 'button "Open scanned source ClawArena-Team: Benchmarking Subagent Orchestration and..."':
+              - paragraph: "Back ArXiv cs.AI ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents ... Paper ID: 2606.31174"
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow..."
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow..."':
+              - paragraph: "We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. ... Comments: Project page: https://lab.einsia.ai/workflowarena ... View on arXiv Download PDF"
+            - link "benchmark-radar.org benchmark-radar.org":
+              - /url: https://benchmark-radar.org/benchmarks/claire-radar-2606-31174/
+              - img "benchmark-radar.org"
+              - generic: benchmark-radar.org
+            - paragraph: "ClawArena-Team Benchmark: Paper & Code | Benchmark Radar"
+            - 'button "Open scanned source ClawArena-Team Benchmark: Paper & Code | Benchmark Radar"':
+              - paragraph: ClawArena-Team evaluates a single text-only LLM's ability to manage a fixed, locally served pool of subagents (LLM, VLM, omni) across 41 multi-turn… ... * Original evidence https://arxiv.org/abs/2606.31174
+            - link "rt.http3.lol rt.http3.lol":
+              - /url: https://rt.http3.lol/index.php?q=aHR0cHM6Ly9hcnhpdi5vcmcvYWJzLzI2MDYuMzExNzR2MQ
+              - img "rt.http3.lol"
+              - generic: rt.http3.lol
+            - paragraph: "ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"
+            - 'button "Open scanned source ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+              - paragraph: "View a PDF of the paper titled ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents, by Kaiwen Xiong and 6 other authors ... Cite as: | arXiv:2606.31174 [cs.AI]"
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "### (b) Worker invocations per Workflow ... Model columns, left to right: Opus, Sonnet, Astra, Sol, Luna, Kimi, Doubao, GLM, DeepSeek. ... | Execution model | Self: Dynamic | GPT-6 Astra: Static | GPT-6 Astra: Dynamic | Claude Opus 5.5: Static | Claude Opus 5.5: Dynamic |"
+            - link "researchgate.net researchgate.net":
+              - /url: https://www.researchgate.net/publication/408300606_ClawArena-Team_Benchmarking_Subagent_Orchestration_and_Dynamic_Workflows_in_Language-Model_Agents
+              - img "researchgate.net"
+              - generic: researchgate.net
+            - paragraph: "ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"
+            - 'button "Open scanned source ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents"':
+              - paragraph: "# ClawArena-Team: Benchmarking Subagent Orchestration and Dynamic Workflows in Language-Model Agents ... DOI:10.48550/arXiv.2606.31174"
+            - link "lab.einsia.ai lab.einsia.ai":
+              - /url: https://lab.einsia.ai/workflowarena/
+              - img "lab.einsia.ai"
+              - generic: lab.einsia.ai
+            - paragraph: WorkflowArena · Executable Workflow Orchestration
+            - button "Open scanned source WorkflowArena · Executable Workflow Orchestration":
+              - paragraph: "# WorkflowArena Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems ... ### Worker invocations per Workflow ... Opus at high effort resolves 34.11% at $6.66; Astra at xhigh resolves 30.80% at $29.26. ... All task work remains with the executor’s workers. ... Kimi K3.1 Pro | 35.75 | 29.69−6.06 | 33.80−1.95 | 45.04+9.29 | 46.61+10.86"
+            - paragraph: WorkflowArena · Executable Workflow Orchestration
+            - button "Open scanned source WorkflowArena · Executable Workflow Orchestration":
+              - paragraph: "# WorkflowArena Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems ... ### Worker invocations per Workflow ... Opus at high effort resolves 34.11% at $6.66; Astra at xhigh resolves 30.80% at $29.26. ... All task work remains with the executor’s workers. ... Kimi K3.1 Pro | 35.75 | 29.69−6.06 | 33.80−1.95 | 45.04+9.29 | 46.61+10.86 ... Formal proof / Riemann hypothesis ↗Group consolidation ↗Video editing ↗Three-model workflow diagrams ↗"
+            - link "alphaxiv.org alphaxiv.org":
+              - /url: https://www.alphaxiv.org/abs/2611.12856
+              - img "alphaxiv.org"
+              - generic: alphaxiv.org
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains,^{[p5]} from software engineering and formal mathematics to legal analysis and 3D production. ... A common four-hour wall-clock budget is shared by the main agent and the workers, so organizing work consumes time available for doing it. ^{[p6]} The benchmark leaves the choice of organization to the model rather than assuming more agents is better. ^{[p4]} ... Opus and Astra wrote workflows at max effort, and Kimi, Luna, Doubao, or DeepSeek acted as executors, with every worker an instance of that execution model."
+            - link "roboaidigest.com roboaidigest.com":
+              - /url: https://roboaidigest.com/posts/2026-11-10-workflowarena-workflow-orchestration-benchmark/
+              - img "roboaidigest.com"
+              - generic: roboaidigest.com
+            - paragraph: "Workflow Orchestration Is Its Own Capability: Inside WorkflowArena"
+            - 'button "Open scanned source Workflow Orchestration Is Its Own Capability: Inside WorkflowArena"':
+              - paragraph: "Agent harnesses increasingly let the model instantiate worker agents and write the executable workflow that coordinates them. ... WorkflowArena, from Navers Lab, Einsia.AI and Tsinghua University, measures it directly: 145 long-horizon tasks across eight professional domains — software engineering, operations, science, mathematics, finance, law, content and 3D production — each with an interdependent deliverable checked by a hidden verifier, with every delegation recorded. ... In Claude Code, Opus averages 0.86 workflow calls per task but 5.55 workers per workflow; in Codex, Astra makes 2.09 calls with only 1.72 workers. ... Holding the executor fixed on 32 hard tasks, workflows authored by Opus lift every weaker model: Kimi climbs from 35.75 to 46.61, DeepSeek from 18.37 to 25.24, and static Opus workflows add 6.41 points on average."
+            - link "newruntime.com newruntime.com":
+              - /url: https://newruntime.com/posts/workflowarena-executable-workflow-orchestration-05cbd4/
+              - img "newruntime.com"
+              - generic: newruntime.com
+            - paragraph: "WorkflowArena: Executable Workflow Orchestration - New Runtime"
+            - 'button "Open scanned source WorkflowArena: Executable Workflow Orchestration - New Runtime"':
+              - paragraph: "What changed: The WorkflowArena benchmark page adds results including a 36.95% top Overall Resolved rate and a 6.41-point average gain when Opus-authored workflows are transferred to four executors. ... Astra and Opus write the workflow and worker instructions but cannot edit the task workspace; the executor's workers perform the task work."
+            - link "arxiv.cnoctave.top arxiv.cnoctave.top":
+              - /url: https://arxiv.cnoctave.top/pdf/2611.12856#page=11
+              - img "arxiv.cnoctave.top"
+              - generic: arxiv.cnoctave.top
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "**(b) Worker invocations per Workflow** ... <tr><th>Domain</th><th>Opus</th><th>Sonnet</th><th>Astra</th><th>Sol</th><th>Luna</th><th>Kimi</th><th>Doubao</th><th>GLM</th><th>DeepSeek</th></tr>"
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "Each column pairs Claude Opus 5.5 with GPT-6 Astra in Codex. ... - Observed workflow: 18 worker calls."
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "Two bar charts comparing four systems: Opus, Sonnet, Astra, and Sol. ... **(b) Worker invocations per Workflow** ... | Sonnet | 6.14 |"
+            - paragraph: "From Procedures to Permissions: Learning Precise Subagent Authorization from Agent Skills"
+            - 'button "Open scanned source From Procedures to Permissions: Learning Precise Subagent Authorization from Agent Skills"':
+              - paragraph: "Table 4: Ablation results on ClawArena-Team. ... We conduct ablation experiments on Qwen3.5-35B-A3B on ClawArena-Team, with results shown in Table 4."
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "precedes construction with seven drawing-analysis calls, whereas Astra audits the drawings concurrently with construction. ... WorkflowArena evaluates agents that organize their own work on long-horizon tasks. ... Returning to the question posed in the introduction, current agents can orchestrate multi-agent workflows for long-horizon tasks, but they remain far from accomplishing them reliably: the strongest configuration, Opus with Claude Code at max effort, fully resolves only 36.95% of tasks on average across domains, and no configuration leads every domain."
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: We formalize this capability as *workflow orchestration* and introduce *WorkflowArena*, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. ... **ArXiv identifier:** arXiv:2611.12856v1 [cs.CL] 9 Nov 2026
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "WorkflowArena comprises 145 tasks across 8 domains and 17 task forms. ... **WorkflowArena: 145 tasks across 8 domains and 17 task forms** ... Multi-agent benchmarks study collaboration under predefined coordination protocols or among independently tasked agents [16, 17]; the structure under evaluation is chosen by the benchmark designer rather than by the model."
+            - link "atlas.village.dev atlas.village.dev":
+              - /url: https://atlas.village.dev/benchmarks/workflowarena
+              - img "atlas.village.dev"
+              - generic: atlas.village.dev
+            - paragraph: WorkflowArena leaderboard — Village LLM Atlas
+            - button "Open scanned source WorkflowArena leaderboard — Village LLM Atlas":
+              - paragraph: "WorkflowArena (Navers Lab, Einsia.AI and Tsinghua University) tests workflow orchestration: whether an agent can decide if and how to split long-horizon work across worker agents it launches itself. Its 145 tasks span 8 domains (software engineering, enterprise operations, science, formal mathematics in Lean, finance, law, video and document content, and 3D production) and 17 task forms built from real repositories, filings, agreements and media. ... 1 | Image: Anthropic Claude Opus 5.5 | max · Claude Code | 37.0 | WorkflowArena paper Table 1 (Claude Opus 5.5 / Claude Code / max) ... 3 | Image: OpenAI GPT-6 Astra | x-high · Codex | 30.8 | WorkflowArena paper Table 1 (GPT-6 Astra / Codex / xhigh) ... 5 | Image: Moonshot AI Kimi K3.1 Pro | max · Claude Code | 16.5 | WorkflowArena paper Table 1 (Kimi K3.1 Pro / Claude Code / max)"
+            - link "agenticfeed.io agenticfeed.io":
+              - /url: https://agenticfeed.io/workflowarena-benchmark-ai-agent-workflow-orchestration/
+              - img "agenticfeed.io"
+              - generic: agenticfeed.io
+            - paragraph: WorkflowArena benchmark tests how AI agents divide long projects
+            - button "Open scanned source WorkflowArena benchmark tests how AI agents divide long projects":
+              - paragraph: "Researchers at Einsia.AI's Navers Lab and Tsinghua University have released WorkflowArena, a benchmark that scores how AI models organize teams of worker agents on long projects, not only whether the finished work passes. ... At high effort, Claude Opus and Claude Sonnet in Claude Code made 0.86 and 0.76 Workflow calls per task but launched 5.55 and 6.14 workers per call. ... Claude Opus 5.5 and GPT-6 Astra wrote workflows at maximum effort, and four other models carried them out: Kimi, Luna, Doubao and DeepSeek. ... Source: alphaXiv, “WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems”"
+            - link "everydaydatascience.com everydaydatascience.com":
+              - /url: https://everydaydatascience.com/article/workflowarena-orchestration-best-model-37-percent
+              - img "everydaydatascience.com"
+              - generic: everydaydatascience.com
+            - paragraph: "WorkflowArena: Best Multi-Agent System Solves 36.95%"
+            - 'button "Open scanned source WorkflowArena: Best Multi-Agent System Solves 36.95%"':
+              - paragraph: WorkflowArena records every delegation, so the paper can describe how each system organizes work. ... In LAW, Opus and Sonnet average 14.29 and 8.45 worker invocations per workflow, against 1.73 for Astra and 1.66 for Sol, while their call frequencies show the reverse ordering. ... In MATH, Kimi and Luna make 9.67 and 6.46 calls per task but average only 1.74 and 1.26 workers per workflow, although Kimi's groups grow to 5.84 and 5.08 workers in LAW and FIN. ... Call frequency alone does not characterize the scale of collaboration. ... If orchestration transfers across models, then a strong orchestrator paired with cheap executors is a real architecture, not a demo trick.
+            - link "agihunt.info agihunt.info":
+              - /url: https://agihunt.info/en/p/1a1c917b93385e46ed9c7bbcc92
+              - img "agihunt.info"
+              - generic: agihunt.info
+            - paragraph: "WorkflowArena: Stronger Models Aren't… · AGI Hunt"
+            - 'button "Open scanned source WorkflowArena: Stronger Models Aren''t… · AGI Hunt"':
+              - paragraph: "Einsia's WorkflowArena tests a counterintuitive question: is the strongest model also the best orchestrator for a multi-agent team? ... * With Opus 5.5 dynamically coordinating, Kimi K3.1 Pro's continuous score rose from 35.75 to 46.61, and DeepSeek V4.1 Flash's from 18.37 to 25.24 * Workflows authored by GPT-6 Astra—stronger than those executors on the main benchmark—transferred poorly: static workflows lowered scores by 2.53 points on average; dynamic ones added just 1.34"
+            - link "reddit.com reddit.com":
+              - /url: https://www.reddit.com/r/AI_Agents/comments/1xt9icr/a_strong_agent_isnt_necessarily_a_good/
+              - img "reddit.com"
+              - generic: reddit.com
+            - paragraph: A strong agent isn’t necessarily a good coordinator. We tested what happens when you swap the orchestrator.
+            - button "Open scanned source A strong agent isn’t necessarily a good coordinator. We tested what happens when you swap the orchestrator.":
+              - paragraph: "Our team at Einsia tested this in WorkflowArena, and the results suggest that’s not enough. ... With Opus 5.5 dynamically coordinating the work, Kimi K3.1 Pro’s continuous score rose from 35.75 to 46.61, and DeepSeek V4.1 Flash’s from 18.37 to 25.24. But workflows from GPT-6 Astra—a stronger system than those executors in the main benchmark—didn’t transfer nearly as well. ... Code: https://github.com/Einsia/WorkflowArena"
+            - link "arcxiv.org arcxiv.org":
+              - /url: https://arcxiv.org/abs/2611.12856
+              - img "arcxiv.org"
+              - generic: arcxiv.org
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. ... Open PDF Preview PDF Open on arXiv Copy BibTeX Copy Markdown URL Share
+            - link "searcharxiv.org searcharxiv.org":
+              - /url: https://searcharxiv.org/abs/2611.12856
+              - img "searcharxiv.org"
+              - generic: searcharxiv.org
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems"':
+              - paragraph: "We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. ... WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems. https://searcharxiv.org/abs/2611.12856"
+            - link "arxivsignals.io arxivsignals.io":
+              - /url: https://arxivsignals.io/papers/2611.12856
+              - img "arxivsignals.io"
+              - generic: arxivsignals.io
+            - paragraph: "WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems · ArXivSignals"
+            - 'button "Open scanned source WorkflowArena: Benchmarking Executable Workflow Orchestration in LLM-Based Multi-Agent Systems · ArXivSignals"':
+              - paragraph: "← Back 2611.12856 2026-11-10[Button: Share]reader view ↗Summary Side by side PDF beta arXiv ↗ ... A 0-100 estimate of research signal, scored from the paper's own claims against a fixed rubric. ... We formalize this capability as workflow orchestration and introduce WorkflowArena, a benchmark of 145 long-horizon tasks spanning 8 professional domains, from software engineering and formal mathematics to legal analysis and 3D production. ... A worker is a fresh instance of the same model and harness, sharing the task workspace but not the main agent’s conversation; the main agent must supply the worker’s context. ... WorkflowArena makes model-chosen work organization measurable by pairing an integrated deliverable with a record of how the agents produced it."
+          - region "Connector sources scanned":
+            - paragraph: Connector sources scanned
+            - generic: No connector sources scanned

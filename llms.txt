@@ -1,10 +1,13 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-372 distilled deep-research reports. Machine-readable index: index.json
+375 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-09-HUB-01 (2026-12-09, ru): Графовая БД (Neo4j) вместо RAG: что правда, что маркетинг
+- DR26-12-08-HUB-01-1638 (2026-12-08, mixed): Реестр builder-first ИИ-сообществ и стратегия комьюнити для Palo Alto AI Research Lab
+- DR26-12-08-HUB-04-1910 (2026-12-08, ru): Графовая БД Neo4j против RAG: GraphRAG, text2cypher, заменяет ли граф RAG
 - DR26-12-04-MACSTUDIOM4-01-0237 (2026-12-04, ru): Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка
 - DR26-12-03-HUB-01 (2026-12-03, en): JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues
 - DR26-12-03-MAYAK-01 (2026-12-03, ru): Повторная подача sqlite-graph-memory в JOSS (янв. 2027): требования, ИИ-политика, риски

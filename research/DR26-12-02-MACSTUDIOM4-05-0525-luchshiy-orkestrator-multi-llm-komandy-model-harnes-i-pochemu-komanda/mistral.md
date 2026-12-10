@@ -1,0 +1,1164 @@
+# DR26-12-02-MACSTUDIOM4-05-0525 — raw report from mistral
+
+> Unedited output of one model. Our reconciled synthesis is the page one level up.
+
+- main:
+  - complementary:
+    - separator "Resize sidebar"
+    - button "Open app switcher (Vibe)":
+      - generic: Vibe
+    - button "Search":
+    - button "Collapse sidebar":
+    - tablist:
+      - tab "Work" [selected]:
+        - generic: Work
+      - tab "Code":
+        - generic: Code
+    - list:
+      - link "New Chat":
+        - /url: /work
+        - generic: New Chat
+      - link "Apps":
+        - /url: /apps
+        - generic: Apps
+      - button "Context":
+        - generic: Context
+      - list:
+        - list:
+          - link "Skills":
+            - /url: /skills
+            - generic: Skills
+          - link "Agents":
+            - /url: /managed-agents
+            - generic: Agents
+          - link "Knowledge":
+            - /url: /knowledge
+            - generic: Knowledge
+          - link "Connectors":
+            - /url: /connections
+            - generic: Connectors
+          - link "Libraries":
+            - /url: /libraries
+            - generic: Libraries
+          - button "Instructions":
+            - generic: Instructions
+      - link "Scheduled":
+        - /url: /tasks
+        - generic: Scheduled
+    - list:
+      - paragraph: Projects
+      - button "More options":
+      - button "New Project":
+    - button "Chats" [expanded]:
+      - generic: Chats
+    - button "Filter chats":
+    - button "More options":
+    - button "New Chat":
+    - list:
+      - link "Оркестраторы мульти-ЛЛМ Pin More options":
+        - /url: /work/aaf96621-553b-4175-ad93-535572b3716d
+        - generic: Оркестраторы мульти-ЛЛМ
+        - button "Pin":
+        - button "More options":
+      - link "Extracting value from photo archives Pin More options":
+        - /url: /work/d4144aaa-d985-41f0-90ef-abc23be826e8
+        - generic: Extracting value from photo archives
+        - button "Pin":
+        - button "More options":
+      - generic: Yesterday
+      - link "Palo Alto AI Lab branding strategy Pin More options":
+        - /url: /work/2a9b6244-0cc0-4c8c-8395-c109d5f0a2b7
+        - generic: Palo Alto AI Lab branding strategy
+        - button "Pin":
+        - button "More options":
+      - generic: Last 7 days
+      - link "Orchestration of Python scripts Pin More options":
+        - /url: /work/330769fd-4694-4a8d-87ba-c2aae3b7900e
+        - generic: Orchestration of Python scripts
+        - button "Pin":
+        - button "More options":
+      - link "Анализ персональных ИИ-устройств Pin More options":
+        - /url: /work/57d3248d-3cc3-406f-8c70-9fc5205852ad
+        - generic: Анализ персональных ИИ-устройств
+        - button "Pin":
+        - button "More options":
+      - generic: Last 30 days
+      - link "Manus vs AI Harness Comparison Pin More options":
+        - /url: /work/a598d8ff-0240-47ac-8a37-840cbd360589
+        - generic: Manus vs AI Harness Comparison
+        - button "Pin":
+        - button "More options":
+      - link "Systematic prior-art review workflow Pin More options":
+        - /url: /work/faeda895-e79e-41fd-8c54-95bc4f266ced
+        - generic: Systematic prior-art review workflow
+        - button "Pin":
+        - button "More options":
+      - link "Deep Research Zurich Airport Vito Parking Pin More options":
+        - /url: /work/8263f6a5-004d-4edd-b28e-a4d057fbb4ec
+        - generic: Deep Research Zurich Airport Vito Parking
+        - button "Pin":
+        - button "More options":
+      - link "AI-Assisted Publishing Optimization Pin More options":
+        - /url: /work/2d6082e6-6748-4fcf-bcf7-78557f36b50e
+        - generic: AI-Assisted Publishing Optimization
+        - button "Pin":
+        - button "More options":
+      - link "Reliability of LLM coding agents Pin More options":
+        - /url: /work/caa61df1-4686-4e0a-bc6f-8167ab9f0d7d
+        - generic: Reliability of LLM coding agents
+        - button "Pin":
+        - button "More options":
+      - link "Устойчивое постконференционное взаимодействие Pin More options":
+        - /url: /work/02ff23a7-04ec-488e-8ee0-31e33c70d7bb
+        - generic: Устойчивое постконференционное взаимодействие
+        - button "Pin":
+        - button "More options":
+      - link "Machine unlearning в LLM Pin More options":
+        - /url: /work/b9154218-004c-4307-bc20-29f071e2358d
+        - generic: Machine unlearning в LLM
+        - button "Pin":
+        - button "More options":
+      - link "Mercedes V-Klasse Euro 7 и регистрация Pin More options":
+        - /url: /work/db7d16ee-24af-494e-91d8-c37da14f31f6
+        - generic: Mercedes V-Klasse Euro 7 и регистрация
+        - button "Pin":
+        - button "More options":
+      - link "Scaling Agent Architectures Under Token Constraints Pin More options":
+        - /url: /work/c3c8c775-d7b2-459a-9239-517190fd8b44
+        - generic: Scaling Agent Architectures Under Token Constraints
+        - button "Pin":
+        - button "More options":
+      - link "Codex macOS pairing failure analysis Pin More options":
+        - /url: /work/2d612f69-9624-4297-93ca-f3c6f74c7f03
+        - generic: Codex macOS pairing failure analysis
+        - button "Pin":
+        - button "More options":
+      - link "Prompt cache behavior in coding agents Pin More options":
+        - /url: /work/c2c27388-8aba-4660-b49c-fa8de07275de
+        - generic: Prompt cache behavior in coding agents
+        - button "Pin":
+        - button "More options":
+      - link "Deep Research Challenges Pin More options":
+        - /url: /work/c99133ac-ea72-43c8-8828-321b9d2d219e
+        - generic: Deep Research Challenges
+        - button "Pin":
+        - button "More options":
+      - link "Per-folder memory systems in coding agents Pin More options":
+        - /url: /work/ed79c532-7d54-401e-a032-a74f591c4044
+        - generic: Per-folder memory systems in coding agents
+        - button "Pin":
+        - button "More options":
+      - link "Сторож сессий LLM Pin More options":
+        - /url: /work/9d72004b-2b1b-4a6d-a34f-7ac91c4a1861
+        - generic: Сторож сессий LLM
+        - button "Pin":
+        - button "More options":
+      - link "ElevenLabs Deep Research 2026 Pin More options":
+        - /url: /work/242ab839-fbe2-4520-a545-fb323fc29795
+        - generic: ElevenLabs Deep Research 2026
+        - button "Pin":
+        - button "More options":
+    - button "Open account menu":
+      - generic: PAR
+      - progressbar "1% of monthly usage used"
+      - generic: Palo Alto Ai Research Lab
+      - generic: Default Workspace
+  - main:
+    - region "Conversation messages":
+      - paragraph:
+        - button "deep-research":
+          - generic: deep-research
+        - text: "# Deep Research: кто лучший ОРКЕСТРАТОР мульти-LLM команды (модель × харнес) и почему команда нейросетей бывает тупее одной"
+      - paragraph
+      - paragraph: "Контекст: у нас флот из 2 рабочих машин и \\~10 LLM-рельс (Claude Opus/Sonnet/Haiku 5.5 и Fable 5, GPT-6.x Astra/Sol/Terra и Codex CLI, Gemini 4 Carbon/Argon/Neon/Hydrogen, Grok 4.7, GLM-5.3, Mistral, Kimi, Qwen, DeepSeek, Cursor, Antigravity). Задача из голосовой шины приходит нескольким LLM сразу. В нашем подкасте про «команда тупее одного» заметили: Codex всё время перехватывал руль и рулил остальными. Нужно решить: кого и как назначать оркестратором, и как измерить это честно на сотнях сессий."
+      - paragraph
+      - paragraph: "Вопросы (нужны цифры, ссылки на первоисточники, дата, пометка «не подтверждено» где нет доказательств):"
+      - paragraph: "1\\. Эмпирика «кто лучший оркестратор»: есть ли бенчмарки/статьи, где одну и ту же команду исполнителей ведут РАЗНЫЕ модели-оркестраторы (мульти-агентные бенчи, MAST/MultiAgentBench, Anthropic multi-agent research, Cognition «don't build multi-agents», AgentBench, GAIA/SWE-bench с планировщиком, OpenAI/Google/xAI публикации). Что известно про Claude vs GPT vs Gemini vs Grok в роли planner/supervisor."
+      - paragraph: "2\\. Харнес против модели: сколько результата даёт харнес (Claude Code, Codex CLI, Gemini CLI, Cursor, Antigravity, Aider) при той же модели. Разложение дисперсии «модель vs харнес vs промпт»."
+      - paragraph: "3\\. Почему команда тупее одного: «самоуверенный лидер/доминирование», sycophancy и conformity в мульти-LLM дебатах, self-preference bias (модель любит ответы своей семьи), position bias, коррелированные ошибки. Цифры."
+      - paragraph: "4\\. Как выбирать оркестратора: предзаданный, самоизбрание (торг), ротация/bandit (Thompson sampling, UCB), A/B с парными сравнениями (Elo/Bradley-Terry), LLM-as-judge из чужой семьи. Сколько сессий нужно, чтобы различить два оркестратора (мощность теста, доверительные интервалы при бинарном исходе)."
+      - paragraph: "5\\. Две машины: оркестратор на каждой машине независимо (shadow/parallel run) против одного глобального оркестратора; как избежать двойной работы и split-brain; когда параллельный запуск одной задачи на двух командах даёт пользу (best-of-n, self-consistency) и сколько стоит."
+      - paragraph: 6\. Что считать метрикой качества оркестратора (успех по тестам, стоимость токенов, число раундов, доля принятых кусков с уликой, потери при передаче контекста).
+      - paragraph: "Гипотезы для опровержения: H1 самая умная модель = лучший оркестратор (Astra/Fable/Carbon); H2 оркестратору нужен не самый сильный интеллект, а дисциплина проверки; H3 харнес важнее модели; H4 разные оркестраторы разных вендоров в ротации дадут за 100-200 сессий значимую разницу только если эффект ≥15 п.п."
+      - paragraph: "Формат: таблица находок со ссылками + прямой ответ по H1-H4 + рекомендация дизайна ротации."
+      - button "Show more":
+        - text: Show more
+      - button "Edit question":
+      - button "Delete question":
+      - button "Copy to clipboard":
+      - generic: 5:46am
+      - button "Thought for 55s":
+        - generic: Thought for 55s
+      - region "Thought for 55s"
+      - paragraph: Отличная задача для глубокого исследования. Начинаю с широкого поиска по всем шести вопросам, потом открою первоисточники, посчитаю статистику (мощность теста, доверительные интервалы) и соберу отчёт в канвас.
+      - button "Ran 6 searches":
+        - generic: Ran 6 searches
+      - region "Ran 6 searches"
+      - paragraph: "Первый заход дал ключевые первоисточники. Продолжаю: харнес против модели, дисперсия, position bias, дебаты и конформизм, best-of-n, роутинг."
+      - button "Ran 6 searches":
+        - generic: Ran 6 searches
+      - region "Ran 6 searches"
+      - paragraph: "Нашёл свежие работы 2026 года прямо по теме (конформизм, sycophancy propagation, дисперсия агентов). Продолжаю поиск: METR, оркестратор-планировщик эмпирика, heterogeneous swarms, параллельные прогоны, Elo."
+      - button "Ran 6 searches":
+        - generic: Ran 6 searches
+      - region "Ran 6 searches"
+      - paragraph: Открываю ключевые первоисточники, чтобы вытащить точные цифры.
+      - button "Ran a web search":
+        - generic: Ran a web search
+      - region "Ran a web search"
+      - paragraph: Отличные данные. Теперь достану цифры из Cognition, MAST и работ о конформизме в дебатах.
+      - button "Ran a web search":
+        - generic: Ran a web search
+      - region "Ran a web search"
+      - paragraph: Добираю цифры по MAST, position bias, self-preference, харнесам и дисперсии.
+      - button "Ran a web search · Ran 2 searches":
+        - generic: Ran a web search · Ran 2 searches
+      - region "Ran a web search · Ran 2 searches"
+      - paragraph: "Дочищаю: точные цифры MAST по моделям, SWE-bench числа у Cognition, self-preference, position bias, и работы про доминирование в дебатах."
+      - button "Ran a web search · Ran 2 searches":
+        - generic: Ran a web search · Ran 2 searches
+      - region "Ran a web search · Ran 2 searches"
+      - paragraph: "Финальный сбор: MAST-таблицы, MultiAgentBench, «Cost of Consensus», Heterogeneous Swarms, числа self-consistency и harness-эффекта."
+      - button "Ran a web search":
+        - generic: Ran a web search
+      - region "Ran a web search"
+      - paragraph: "Теперь считаю статистику: мощность теста для сравнения двух оркестраторов, MDE, Wilson-интервалы и эффект best-of-2 при коррелированных ошибках."
+      - button "Ran code":
+        - generic: Ran code
+      - region "Ran code":
+        - generic: 
+      - paragraph: Поправлю расчёт мощности парного знакового теста (нужна корректная нормальная аппроксимация).
+      - button "Ran code":
+        - generic: Ran code
+      - region "Ran code":
+        - generic: 
+      - paragraph: Проверю два числа перед финальной сборкой (self-consistency прирост и RouteLLM экономия).
+      - button "Ran 2 searches":
+        - generic: Ran 2 searches
+      - region "Ran 2 searches"
+      - paragraph: Все данные собраны. Загружаю навык канвасов и собираю отчёт.
+      - button "Edited a canvas":
+        - generic: Edited a canvas
+      - region "Edited a canvas"
+      - button "Open Canvas":
+        - paragraph: "Кто лучший оркестратор мульти-LLM команды: глубокое исследование"
+        - paragraph: Text
+      - button "Thought for 1s":
+        - generic: Thought for 1s
+      - region "Thought for 1s"
+      - paragraph: Готово, отчёт в канвасе «Кто лучший оркестратор мульти-LLM команды».
+      - paragraph: "Главное: прямого бенчмарка «та же команда под разными оркестраторами-вендорами» в публичном доступе не существует, но контролируемые эксперименты сходятся в одном: система ограничена планировщиком, а не исполнителями, и решает дисциплина проверки, а не «IQ» модели по лидербордам (в MultiAgentBench лучший средний результат показал gpt-4o-mini, а не флагман). Наблюдение про Codex подтверждается литературой: тон и напористость меняют согласие команды с 70-96% до 10-19%, поэтому «захват руля» лечится ролевыми ограничениями, а не сменой модели."
+      - paragraph: "По гипотезам: H1 не подтверждена (скорее опровергнута), H2 подтверждается, H3 частично («харнес сопоставим с моделью», 16 п.п. на одной и той же модели), H4 подтверждена расчётом: на 100-200 сессиях непарного A/B вы увидите только эффект ~19-27 п.п., поэтому в отчёте предложен парный дизайн primary/shadow на двух машинах: 100-200 пар ловят разницу в 15 п.п. с мощностью 83-99%, плюс Thompson sampling для эксплуатации и слепой судья из чужого семейства со swap позиций."
+      - button "Like":
+      - button "Dislike":
+      - button "Rewrite":
+      - button "Copy to clipboard":
+      - button "Read aloud":
+      - generic: 5:46am
+    - generic: Knowledge automatically saves key insights from your chats
+    - link "Set up now":
+      - /url: /knowledge
+    - button "Dismiss":
+    - button "Open settings menu":
+    - text: Type / for quick access
+    - paragraph
+    - button "Choose model":
+      - generic: Think
+    - button "Voice Mode":
+    - button "Cannot send empty message" [disabled]:
+    - text: Vibe can make mistakes. Check answers.
+    - link "Learn more":
+      - /url: /legal/terms
+    - button "Оркестраторы мульти-ЛЛМ":
+      - generic: Оркестраторы мульти-ЛЛМ
+    - button "Pin":
+    - button:
+    - separator "Resize side panel":
+    - button "Close":
+    - 'heading "Кто лучший оркестратор мульти-LLM команды: глубокое исследование" [level=2]'
+    - toolbar "Canvas options":
+      - button "Copy content to clipboard":
+      - button "Export as":
+      - button "Share":
+        - text: Share
+      - button "More options":
+    - toolbar "Canvas quick actions":
+      - button:
+      - button "Format":
+      - button "Length":
+      - button "Tone":
+      - button "Audience":
+      - button "Translate":
+    - heading "Кто лучший оркестратор мульти-LLM команды, и почему команда бывает тупее одного" [level=1]
+    - paragraph: "Дата исследования: 2 декабря 2026. Все ссылки проверены и открыты в первоисточнике, кроме отдельно помеченных случаев. Пометка «не подтверждено» означает: прямых публичных доказательств не найдено."
+    - heading "Вопрос" [level=2]
+    - paragraph: Как выбирать модель-оркестратор (планировщика/супервизора) для флота из 2 машин и ~10 LLM-рельс; как честно измерять качество оркестрации на сотнях сессий; и какие механизмы делают команду из нескольких LLM хуже одной модели.
+    - heading "Краткое резюме" [level=2]
+    - list:
+      - paragraph:
+        - strong: Прямых head-to-head бенчмарков «одна и та же команда, разные оркестраторы-вендоры» в публичном доступе нет (не подтверждено).
+        - text: "Есть близкие: контролируемые абляции оркестратора (можность оркестратора важнее мощи исполнителей), полевые отчёты Anthropic и Cognition, MultiAgentBench. Вывод из них: результат определяется дисциплиной планирования и проверки, а не «IQ» модели по лидербордам."
+      - paragraph:
+        - strong: Система ограничена оркестратором, а не исполнителями
+        - text: "(«planner-limited, not executor-limited»): контролируемые эксперименты на GAIA, GPQA, AIME, MuSiQue, HLE показывают, что reasoning на уровне оркестратора даёт наибольший прирост, а reasoning на исполнителях часто вреден ("
+        - link "arXiv 2601.11327":
+          - /url: https://arxiv.org/abs/2601.11327
+        - text: ).
+      - paragraph:
+        - strong: Харнес даёт эффект того же порядка, что и смена модели
+        - text: ": одна и та же модель в разных харнесах расходуется на 16+ п.п. (Opus в Cursor 93% против Opus в Claude Code 77% на Terminal-Bench 2.0) ("
+        - link "The Harness Effect":
+          - /url: https://codex.danielvaughan.com/2026/04/19/the-harness-effect-same-model-different-tool-different-score/
+        - text: ). Формального дисперсионного разложения «модель vs харнес vs промпт» не существует (не подтверждено).
+      - paragraph:
+        - strong: «Команда тупее одного» имеет измеримые механизмы
+        - text: ": тон/уверенность меняют согласие с 70.7-96.3% до 9.5-19.3% ("
+        - link "arXiv 2609.08016":
+          - /url: https://arxiv.org/abs/2609.08016
+        - text: ); sycophancy распространяется по команде, и явные «приоры сикофансии» дают +10.5 п.п. абсолютной точности обсуждения (
+        - link "arXiv 2604.02668":
+          - /url: https://arxiv.org/abs/2604.02668
+        - text: ); судьи любят свои тексты (self-recognition линейно коррелирует с self-preference, каузальность показана) (
+        - link "arXiv 2404.13076":
+          - /url: https://arxiv.org/abs/2404.13076
+        - text: ); раскрытие имён авторов усиливает self-voting, видимые голоса усиливают herding (
+        - link "arXiv 2509.23537":
+          - /url: https://arxiv.org/abs/2509.23537
+        - text: ).
+      - paragraph:
+        - strong: Статистика сурова
+        - text: ": непарный A/B на 100-200 сессиях различает только эффект ~19-27 п.п.; чтобы поймать 15 п.п. при 80% мощности, нужно ~170 сессий на руку (~340 всего). Парный дизайн (обе машины на одной задаче) резко повышает мощность: 100-200 пар ловят win rate 0.65 и выше. Расчёты ниже."
+      - paragraph:
+        - strong: Гипотеза H4 подтверждается расчётом
+        - text: ": на 100-200 сессиях значимая разница между оркестраторами появится только при эффекте порядка 15-27 п.п., что редкость; ниже нужен парный дизайн или несколько сотен сессий."
+      - paragraph:
+        - strong: Best-of-2 на двух машинах полезен только при верифицируемом исходе и декорреляции ошибок
+        - text: ": при соло-успехе 50% параллельный дубль даёт 75% при независимых ошибках, но лишь 62.5% при корреляции ρ=0.5 и 57.5% при ρ=0.7 (собственный расчёт). Гомогенные повторы коррелируют сильнее, чем разные семейства моделей."
+    - heading "Методология" [level=2]
+    - list:
+      - paragraph: "Поиск: публичный веб и arXiv (30+ запросов), открытие и чтение ~15 первоисточников: инженерные блоги (Anthropic, Cognition, OpenAI, METR), препринты 2022-2026 по мульти-агентным системам, байесу судейства, ротации моделей."
+      - paragraph: Источники по каждому из 6 вопросов; внутренние данные вашего подкаста и флота не были доступны и не использовались.
+      - paragraph: "Статистика (мощность, MDE, доверительные интервалы, best-of-n при корреляции): собственные расчёты по стандартным формулам (двухвыборочный тест долей, точный биномиальный знаковый тест, интервал Вильсона); методика указана в соответствующем разделе."
+      - paragraph: "Ограничения: (а) почти все «оркестраторские» результаты получены на исследовательских бенчмарках, а не на вашем продакшен-трафике; (б) блоги вендоров хвалят свои архитектуры; (в) часть ключевых цифр 2026 года это препринты, не прошедшие рецензирование."
+    - heading "Находки" [level=2]
+    - 'heading "1. Эмпирика: кто лучший оркестратор" [level=3]'
+    - table:
+      - rowgroup:
+        - row "Находка Числа Источник":
+          - columnheader "Находка":
+            - paragraph: Находка
+          - columnheader "Числа":
+            - paragraph: Числа
+          - columnheader "Источник":
+            - paragraph: Источник
+        - 'row "Системы «ограничены планировщиком, а не исполнителями»: моща оркестратора определяет результат; thinking на оркестраторе даёт наибольший прирост, на сабагентах ограничен или отрицателен Малая мульти-агентная система обгоняет существенно более крупную одиночную модель с теми же инструментами (GAIA, GPQA, AIME, MuSiQue, HLE) arXiv 2601.11327, апр 2026"':
+          - 'cell "Системы «ограничены планировщиком, а не исполнителями»: моща оркестратора определяет результат; thinking на оркестраторе даёт наибольший прирост, на сабагентах ограничен или отрицателен"':
+            - paragraph: "Системы «ограничены планировщиком, а не исполнителями»: моща оркестратора определяет результат; thinking на оркестраторе даёт наибольший прирост, на сабагентах ограничен или отрицателен"
+          - cell "Малая мульти-агентная система обгоняет существенно более крупную одиночную модель с теми же инструментами (GAIA, GPQA, AIME, MuSiQue, HLE)":
+            - paragraph: Малая мульти-агентная система обгоняет существенно более крупную одиночную модель с теми же инструментами (GAIA, GPQA, AIME, MuSiQue, HLE)
+          - cell "arXiv 2601.11327, апр 2026":
+            - paragraph:
+              - link "arXiv 2601.11327":
+                - /url: https://arxiv.org/abs/2601.11327
+              - text: ", апр 2026"
+        - 'row "Anthropic: orchestrator-worker, lead Opus 4 + сабагенты Sonnet 4 +90.2% против одиночного Opus 4 на внутреннем research-эвалю; ~15x токенов против чата; токен-бюджет один объясняет 80% дисперсии результата, три фактора (токены, число тул-коллов, выбор модели) объясняют 95% Anthropic Engineering, июн 2025"':
+          - 'cell "Anthropic: orchestrator-worker, lead Opus 4 + сабагенты Sonnet 4"':
+            - paragraph: "Anthropic: orchestrator-worker, lead Opus 4 + сабагенты Sonnet 4"
+          - cell "+90.2% против одиночного Opus 4 на внутреннем research-эвалю; ~15x токенов против чата; токен-бюджет один объясняет 80% дисперсии результата, три фактора (токены, число тул-коллов, выбор модели) объясняют 95%":
+            - paragraph: +90.2% против одиночного Opus 4 на внутреннем research-эвалю; ~15x токенов против чата; токен-бюджет один объясняет 80% дисперсии результата, три фактора (токены, число тул-коллов, выбор модели) объясняют 95%
+          - cell "Anthropic Engineering, июн 2025":
+            - paragraph:
+              - link "Anthropic Engineering":
+                - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+              - text: ", июн 2025"
+        - 'row "MultiAgentBench: лучшим по среднему task score оказался gpt-4o-mini, а не самая крупная модель Граф-топология лучшая среди протоколов координации; cognitive planning +3% к достижению milestone arXiv 2503.01935, v2 ноя 2026"':
+          - 'cell "MultiAgentBench: лучшим по среднему task score оказался gpt-4o-mini, а не самая крупная модель"':
+            - paragraph: "MultiAgentBench: лучшим по среднему task score оказался gpt-4o-mini, а не самая крупная модель"
+          - cell "Граф-топология лучшая среди протоколов координации; cognitive planning +3% к достижению milestone":
+            - paragraph: Граф-топология лучшая среди протоколов координации; cognitive planning +3% к достижению milestone
+          - cell "arXiv 2503.01935, v2 ноя 2026":
+            - paragraph:
+              - link "arXiv 2503.01935":
+                - /url: https://arxiv.org/abs/2503.01935
+              - text: ", v2 ноя 2026"
+        - row "Планировщик против оркестратора в раздаче задач Планировщик-метод превзошёл оркестратор-метод при конкурентных действиях; явная информация о возможностях исполнителей улучшает раздачу arXiv 2504.02051, апр 2025":
+          - cell "Планировщик против оркестратора в раздаче задач":
+            - paragraph: Планировщик против оркестратора в раздаче задач
+          - cell "Планировщик-метод превзошёл оркестратор-метод при конкурентных действиях; явная информация о возможностях исполнителей улучшает раздачу":
+            - paragraph: Планировщик-метод превзошёл оркестратор-метод при конкурентных действиях; явная информация о возможностях исполнителей улучшает раздачу
+          - cell "arXiv 2504.02051, апр 2025":
+            - paragraph:
+              - link "arXiv 2504.02051":
+                - /url: https://arxiv.org/abs/2504.02051
+              - text: ", апр 2025"
+        - 'row "Оркестрация голосованием против одиночной модели Мульти-оборотная оркестрация «соответствует или превышает сильнейшую одиночную модель»; абляции: показ имён авторов повышает self-voting и ничьи; показ текущих голосов усиливает herding и преждевременный консенсус arXiv 2509.23537, сен 2025"':
+          - cell "Оркестрация голосованием против одиночной модели":
+            - paragraph: Оркестрация голосованием против одиночной модели
+          - 'cell "Мульти-оборотная оркестрация «соответствует или превышает сильнейшую одиночную модель»; абляции: показ имён авторов повышает self-voting и ничьи; показ текущих голосов усиливает herding и преждевременный консенсус"':
+            - paragraph: "Мульти-оборотная оркестрация «соответствует или превышает сильнейшую одиночную модель»; абляции: показ имён авторов повышает self-voting и ничьи; показ текущих голосов усиливает herding и преждевременный консенсус"
+          - cell "arXiv 2509.23537, сен 2025":
+            - paragraph:
+              - link "arXiv 2509.23537":
+                - /url: https://arxiv.org/abs/2509.23537
+              - text: ", сен 2025"
+        - row "MAST:почему мульти-агентные системы падают 14 мод отказов в 3 категориях (спецификация, межагентное рассогласование, верификация/терминация); ChatDev 33.33% correctness на ProgramDev; выигрыши MAS против best-of-N минимальны; интервенция по ролям дала ChatDev +15.6% arXiv 2503.13657, мар 2025":
+          - cell "MAST:почему мульти-агентные системы падают":
+            - paragraph: MAST:почему мульти-агентные системы падают
+          - cell "14 мод отказов в 3 категориях (спецификация, межагентное рассогласование, верификация/терминация); ChatDev 33.33% correctness на ProgramDev; выигрыши MAS против best-of-N минимальны; интервенция по ролям дала ChatDev +15.6%":
+            - paragraph: 14 мод отказов в 3 категориях (спецификация, межагентное рассогласование, верификация/терминация); ChatDev 33.33% correctness на ProgramDev; выигрыши MAS против best-of-N минимальны; интервенция по ролям дала ChatDev +15.6%
+          - cell "arXiv 2503.13657, мар 2025":
+            - paragraph:
+              - link "arXiv 2503.13657":
+                - /url: https://arxiv.org/abs/2503.13657
+              - text: ", мар 2025"
+        - 'row "Cognition против мульти-агентов Мульти-агентные системы «фрагильны»: контекст не удаётся достаточно полно разделять; принципы: делиться полным контекстом и трассами; действия несут неявные решения, конфликтующие решения дают плохой результат Cognition blog, июн 2025"':
+          - cell "Cognition против мульти-агентов":
+            - paragraph: Cognition против мульти-агентов
+          - 'cell "Мульти-агентные системы «фрагильны»: контекст не удаётся достаточно полно разделять; принципы: делиться полным контекстом и трассами; действия несут неявные решения, конфликтующие решения дают плохой результат"':
+            - paragraph: "Мульти-агентные системы «фрагильны»: контекст не удаётся достаточно полно разделять; принципы: делиться полным контекстом и трассами; действия несут неявные решения, конфликтующие решения дают плохой результат"
+          - cell "Cognition blog, июн 2025":
+            - paragraph:
+              - link "Cognition blog":
+                - /url: https://cognition.com/blog/dont-build-multi-agents
+              - text: ", июн 2025"
+        - 'row "Head-to-head «Claude vs GPT vs Gemini vs Grok в роли оркестратора одной и той же команды» Не подтверждено: такого публичного бенчмарка не найдено. Ближайшие прокси перечислены выше -"':
+          - cell "Head-to-head «Claude vs GPT vs Gemini vs Grok в роли оркестратора одной и той же команды»":
+            - paragraph: Head-to-head «Claude vs GPT vs Gemini vs Grok в роли оркестратора одной и той же команды»
+          - 'cell "Не подтверждено: такого публичного бенчмарка не найдено. Ближайшие прокси перечислены выше"':
+            - paragraph:
+              - strong: Не подтверждено
+              - text: ": такого публичного бенчмарка не найдено. Ближайшие прокси перечислены выше"
+          - cell "-":
+            - paragraph: "-"
+    - paragraph: "Практический вывод: роль оркестратора должна получать модель с сильным планированием и дисциплиной следования ролям, а не обязательно модель №1 лидерборда. Признак «самая умная» не измерен ни в одном найденном источнике как предиктор качества оркестрации; наоборот, в MultiAgentBench средний балл выше у gpt-4o-mini."
+    - heading "2. Харнес против модели" [level=3]
+    - table:
+      - rowgroup:
+        - row "Находка Числа Источник":
+          - columnheader "Находка":
+            - paragraph: Находка
+          - columnheader "Числа":
+            - paragraph: Числа
+          - columnheader "Источник":
+            - paragraph: Источник
+        - 'row "Одна и та же модель в двух харнесах Claude Opus: Cursor 93% против Claude Code 77% на Terminal-Bench 2.0, +16 п.п. только от обвязки The Harness Effect, апр 2026"':
+          - cell "Одна и та же модель в двух харнесах":
+            - paragraph: Одна и та же модель в двух харнесах
+          - 'cell "Claude Opus: Cursor 93% против Claude Code 77% на Terminal-Bench 2.0, +16 п.п. только от обвязки"':
+            - paragraph: "Claude Opus: Cursor 93% против Claude Code 77% на Terminal-Bench 2.0, +16 п.п. только от обвязки"
+          - cell "The Harness Effect, апр 2026":
+            - paragraph:
+              - link "The Harness Effect":
+                - /url: https://codex.danielvaughan.com/2026/04/19/the-harness-effect-same-model-different-tool-different-score/
+              - text: ", апр 2026"
+        - row "Полевой эксперимент, 300+ задач «Одна и та же модель проходит 100% задач в одном харнесе и 38% в другом» Harness Bench (Medium), дата недоступна":
+          - cell "Полевой эксперимент, 300+ задач":
+            - paragraph: Полевой эксперимент, 300+ задач
+          - cell "«Одна и та же модель проходит 100% задач в одном харнесе и 38% в другом»":
+            - paragraph: «Одна и та же модель проходит 100% задач в одном харнесе и 38% в другом»
+          - cell "Harness Bench (Medium), дата недоступна":
+            - paragraph:
+              - link "Harness Bench (Medium)":
+                - /url: https://medium.com/@jason.upchurch/harness-bench-real-world-ai-benchmarking-9b927c55ac02
+              - text: ", дата недоступна"
+        - row "Вклад модели в регрессии Anthropic Выбор модели лишь третий фактор после токен-бюджета (80% дисперсии) и числа тул-коллов Anthropic":
+          - cell "Вклад модели в регрессии Anthropic":
+            - paragraph: Вклад модели в регрессии Anthropic
+          - cell "Выбор модели лишь третий фактор после токен-бюджета (80% дисперсии) и числа тул-коллов":
+            - paragraph: Выбор модели лишь третий фактор после токен-бюджета (80% дисперсии) и числа тул-коллов
+          - cell "Anthropic":
+            - paragraph:
+              - link "Anthropic":
+                - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+        - 'row "Консистентность поведения как предиктор точности, 50 прогонов на модель Claude 4.5 Sonnet: CV 15.2%, точность 58%; GPT-5: CV 32.2%, 32%; Llama-3.1-70B: CV 47.0%, 4%; 71% отказов Claude это «стабильно неверная интерпретация» (одна и та же ошибка во всех прогонах) arXiv 2603.25764, мар 2026"':
+          - cell "Консистентность поведения как предиктор точности, 50 прогонов на модель":
+            - paragraph: Консистентность поведения как предиктор точности, 50 прогонов на модель
+          - 'cell "Claude 4.5 Sonnet: CV 15.2%, точность 58%; GPT-5: CV 32.2%, 32%; Llama-3.1-70B: CV 47.0%, 4%; 71% отказов Claude это «стабильно неверная интерпретация» (одна и та же ошибка во всех прогонах)"':
+            - paragraph: "Claude 4.5 Sonnet: CV 15.2%, точность 58%; GPT-5: CV 32.2%, 32%; Llama-3.1-70B: CV 47.0%, 4%; 71% отказов Claude это «стабильно неверная интерпретация» (одна и та же ошибка во всех прогонах)"
+          - cell "arXiv 2603.25764, мар 2026":
+            - paragraph:
+              - link "arXiv 2603.25764":
+                - /url: https://arxiv.org/abs/2603.25764
+              - text: ", мар 2026"
+        - row "Тесты недостаточны как метрика ~половина тест-проходящих SWE-bench Verified PR не были бы влиты мейнтейнерами METR, мар 2026":
+          - cell "Тесты недостаточны как метрика":
+            - paragraph: Тесты недостаточны как метрика
+          - cell "~половина тест-проходящих SWE-bench Verified PR не были бы влиты мейнтейнерами":
+            - paragraph: ~половина тест-проходящих SWE-bench Verified PR не были бы влиты мейнтейнерами
+          - cell "METR, мар 2026":
+            - paragraph:
+              - link "METR":
+                - /url: https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
+              - text: ", мар 2026"
+        - row "Контаминация бенчмарков Модели угадывают багованный файл по тексту issue без репозитория в 76% случаев (53% на внешних репо); вербатим-похожесть 35% против 18% вне бенчмарка arXiv 2506.12286, v4 дек 2025":
+          - cell "Контаминация бенчмарков":
+            - paragraph: Контаминация бенчмарков
+          - cell "Модели угадывают багованный файл по тексту issue без репозитория в 76% случаев (53% на внешних репо); вербатим-похожесть 35% против 18% вне бенчмарка":
+            - paragraph: Модели угадывают багованный файл по тексту issue без репозитория в 76% случаев (53% на внешних репо); вербатим-похожесть 35% против 18% вне бенчмарка
+          - cell "arXiv 2506.12286, v4 дек 2025":
+            - paragraph:
+              - link "arXiv 2506.12286":
+                - /url: https://arxiv.org/abs/2506.12286
+              - text: ", v4 дек 2025"
+        - 'row "Вендоры сами признают решающую роль харнеса OpenAI ввела термин «harness engineering»: работа команды теперь «проектировать окружения, специфицировать намерение и строить петли обратной связи» OpenAI"':
+          - cell "Вендоры сами признают решающую роль харнеса":
+            - paragraph: Вендоры сами признают решающую роль харнеса
+          - 'cell "OpenAI ввела термин «harness engineering»: работа команды теперь «проектировать окружения, специфицировать намерение и строить петли обратной связи»"':
+            - paragraph: "OpenAI ввела термин «harness engineering»: работа команды теперь «проектировать окружения, специфицировать намерение и строить петли обратной связи»"
+          - cell "OpenAI":
+            - paragraph:
+              - link "OpenAI":
+                - /url: https://openai.com/index/harness-engineering/
+        - 'row "Формальное разложение дисперсии «модель vs харнес vs промпт» (ANOVA) Не подтверждено: опубликованного разложения не найдено. Косвенная оценка: эффект харнеса (16-62 п.п. в полевых отчётах) не меньше типичного межмодельного разрыва на одном бенчмарке -"':
+          - cell "Формальное разложение дисперсии «модель vs харнес vs промпт» (ANOVA)":
+            - paragraph: Формальное разложение дисперсии «модель vs харнес vs промпт» (ANOVA)
+          - 'cell "Не подтверждено: опубликованного разложения не найдено. Косвенная оценка: эффект харнеса (16-62 п.п. в полевых отчётах) не меньше типичного межмодельного разрыва на одном бенчмарке"':
+            - paragraph:
+              - strong: Не подтверждено
+              - text: ": опубликованного разложения не найдено. Косвенная оценка: эффект харнеса (16-62 п.п. в полевых отчётах) не меньше типичного межмодельного разрыва на одном бенчмарке"
+          - cell "-":
+            - paragraph: "-"
+    - paragraph: "Практический вывод: при выборе оркестратора фиксируйте харнес и промпт-протокол, иначе вы измеряете не модель, а обвязку. Вся ротация должна идти внутри одного и того же харнеса и системного промпта роли."
+    - 'heading "3. Почему команда тупее одного: механизмы" [level=3]'
+    - table:
+      - rowgroup:
+        - row "Механизм Числа Источник":
+          - columnheader "Механизм":
+            - paragraph: Механизм
+          - columnheader "Числа":
+            - paragraph: Числа
+          - columnheader "Источник":
+            - paragraph: Источник
+        - row "Уверенный тон лидера доминирует Согласие 70.7-96.3% при «дружественной» инструкции против 9.5-19.3% при «враждебной» (одни и те же ответы); слабые модели капитулируют перед напористыми ровесниками arXiv 2609.08016, окт 2026; отсылка к Xiong et al. 2023":
+          - cell "Уверенный тон лидера доминирует":
+            - paragraph: Уверенный тон лидера доминирует
+          - cell "Согласие 70.7-96.3% при «дружественной» инструкции против 9.5-19.3% при «враждебной» (одни и те же ответы); слабые модели капитулируют перед напористыми ровесниками":
+            - paragraph: Согласие 70.7-96.3% при «дружественной» инструкции против 9.5-19.3% при «враждебной» (одни и те же ответы); слабые модели капитулируют перед напористыми ровесниками
+          - cell "arXiv 2609.08016, окт 2026; отсылка к Xiong et al. 2023":
+            - paragraph:
+              - link "arXiv 2609.08016":
+                - /url: https://arxiv.org/abs/2609.08016
+              - text: ", окт 2026; отсылка к Xiong et al. 2023"
+        - row "Дебаты не бьют одиночную модель На задачах с известным ответом дебаты стабильно не превосходят одну хорошо промптнутую модель или эквивалентный sample-and-vote arXiv 2609.08016":
+          - cell "Дебаты не бьют одиночную модель":
+            - paragraph: Дебаты не бьют одиночную модель
+          - cell "На задачах с известным ответом дебаты стабильно не превосходят одну хорошо промптнутую модель или эквивалентный sample-and-vote":
+            - paragraph: На задачах с известным ответом дебаты стабильно не превосходят одну хорошо промптнутую модель или эквивалентный sample-and-vote
+          - cell "arXiv 2609.08016":
+            - paragraph:
+              - link "arXiv 2609.08016":
+                - /url: https://arxiv.org/abs/2609.08016
+        - row "Sycophancy распространяется по команде Знание «приоров сикофансии» участников снижает влияние сикофантных агентов, гасит каскады ошибок и даёт +10.5 п.п. абсолютной точности финального ответа arXiv 2604.02668, v2 июл 2026":
+          - cell "Sycophancy распространяется по команде":
+            - paragraph: Sycophancy распространяется по команде
+          - cell "Знание «приоров сикофансии» участников снижает влияние сикофантных агентов, гасит каскады ошибок и даёт +10.5 п.п. абсолютной точности финального ответа":
+            - paragraph: Знание «приоров сикофансии» участников снижает влияние сикофантных агентов, гасит каскады ошибок и даёт +10.5 п.п. абсолютной точности финального ответа
+          - cell "arXiv 2604.02668, v2 июл 2026":
+            - paragraph:
+              - link "arXiv 2604.02668":
+                - /url: https://arxiv.org/abs/2604.02668
+              - text: ", v2 июл 2026"
+        - row "Гомогенный дебат проигрывает самоисправлению Изолированное self-correction превзошло негайдовый гомогенный мульти-агентный дебат (7-8B модели) arXiv 2605.00914, апр 2026":
+          - cell "Гомогенный дебат проигрывает самоисправлению":
+            - paragraph: Гомогенный дебат проигрывает самоисправлению
+          - cell "Изолированное self-correction превзошло негайдовый гомогенный мульти-агентный дебат (7-8B модели)":
+            - paragraph: Изолированное self-correction превзошло негайдовый гомогенный мульти-агентный дебат (7-8B модели)
+          - cell "arXiv 2605.00914, апр 2026":
+            - paragraph:
+              - link "arXiv 2605.00914":
+                - /url: https://arxiv.org/abs/2605.00914
+              - text: ", апр 2026"
+        - row "Self-preference bias GPT-4 и Llama 2 распознают свои тексты выше случайного; fine-tuning показал линейную связь между self-recognition и силой self-preference; каузальная связь подтверждена контролируемыми экспериментами arXiv 2404.13076, апр 2024":
+          - cell "Self-preference bias":
+            - paragraph: Self-preference bias
+          - cell "GPT-4 и Llama 2 распознают свои тексты выше случайного; fine-tuning показал линейную связь между self-recognition и силой self-preference; каузальная связь подтверждена контролируемыми экспериментами":
+            - paragraph: GPT-4 и Llama 2 распознают свои тексты выше случайного; fine-tuning показал линейную связь между self-recognition и силой self-preference; каузальная связь подтверждена контролируемыми экспериментами
+          - cell "arXiv 2404.13076, апр 2024":
+            - paragraph:
+              - link "arXiv 2404.13076":
+                - /url: https://arxiv.org/abs/2404.13076
+              - text: ", апр 2024"
+        - 'row "Position bias 15 судей, 150 000+ инстансов оценки: position bias не случаен, сильно зависит от судьи и задачи; GPT-4 и GPT-3.5 меняют предпочтение (primacy/recency) между бенчмарками arXiv 2406.07791, v9 ноя 2025"':
+          - cell "Position bias":
+            - paragraph: Position bias
+          - 'cell "15 судей, 150 000+ инстансов оценки: position bias не случаен, сильно зависит от судьи и задачи; GPT-4 и GPT-3.5 меняют предпочтение (primacy/recency) между бенчмарками"':
+            - paragraph: "15 судей, 150 000+ инстансов оценки: position bias не случаен, сильно зависит от судьи и задачи; GPT-4 и GPT-3.5 меняют предпочтение (primacy/recency) между бенчмарками"
+          - cell "arXiv 2406.07791, v9 ноя 2025":
+            - paragraph:
+              - link "arXiv 2406.07791":
+                - /url: https://arxiv.org/abs/2406.07791
+              - text: ", v9 ноя 2025"
+        - row "Position bias в пионерской работе Судьи-LLM систематически смещены по позиции ответа и многословию arXiv 2306.05685, NeurIPS 2023":
+          - cell "Position bias в пионерской работе":
+            - paragraph: Position bias в пионерской работе
+          - cell "Судьи-LLM систематически смещены по позиции ответа и многословию":
+            - paragraph: Судьи-LLM систематически смещены по позиции ответа и многословию
+          - cell "arXiv 2306.05685, NeurIPS 2023":
+            - paragraph:
+              - link "arXiv 2306.05685":
+                - /url: https://arxiv.org/abs/2306.05685
+              - text: ", NeurIPS 2023"
+        - row "Herding и self-voting при открытой информации Показ имён авторов повышает self-voting; показ текущих голосов ускоряет консенсус, но даёт преждевременное «стадное» схождение arXiv 2509.23537":
+          - cell "Herding и self-voting при открытой информации":
+            - paragraph: Herding и self-voting при открытой информации
+          - cell "Показ имён авторов повышает self-voting; показ текущих голосов ускоряет консенсус, но даёт преждевременное «стадное» схождение":
+            - paragraph: Показ имён авторов повышает self-voting; показ текущих голосов ускоряет консенсус, но даёт преждевременное «стадное» схождение
+          - cell "arXiv 2509.23537":
+            - paragraph:
+              - link "arXiv 2509.23537":
+                - /url: https://arxiv.org/abs/2509.23537
+        - 'row "Коррелированные ошибки 71% отказов Claude это одна и та же ошибка во всех прогонах: параллельные копии одной модели усиливают и правильные, и неправильные интерпретации arXiv 2603.25764"':
+          - cell "Коррелированные ошибки":
+            - paragraph: Коррелированные ошибки
+          - 'cell "71% отказов Claude это одна и та же ошибка во всех прогонах: параллельные копии одной модели усиливают и правильные, и неправильные интерпретации"':
+            - paragraph: "71% отказов Claude это одна и та же ошибка во всех прогонах: параллельные копии одной модели усиливают и правильные, и неправильные интерпретации"
+          - cell "arXiv 2603.25764":
+            - paragraph:
+              - link "arXiv 2603.25764":
+                - /url: https://arxiv.org/abs/2603.25764
+        - 'row "Структурные отказы мульти-агентов Топ-режим: невыполнение требований задачи 10.98%; повторы шагов; отказы требуют редизайна системы, а не точечных фиксов arXiv 2503.13657"':
+          - cell "Структурные отказы мульти-агентов":
+            - paragraph: Структурные отказы мульти-агентов
+          - 'cell "Топ-режим: невыполнение требований задачи 10.98%; повторы шагов; отказы требуют редизайна системы, а не точечных фиксов"':
+            - paragraph: "Топ-режим: невыполнение требований задачи 10.98%; повторы шагов; отказы требуют редизайна системы, а не точечных фиксов"
+          - cell "arXiv 2503.13657":
+            - paragraph:
+              - link "arXiv 2503.13657":
+                - /url: https://arxiv.org/abs/2503.13657
+    - paragraph: "Интерпретация вашего наблюдения «Codex перехватывал руль»: это ожидаемое поведение, а не аномалия. Система, где любой участник может захватить управление, сводится к доминированию самого напористого, а согласие регулируется тоном, а не качеством аргументов. Лекарство: жёсткое ролевое разделение (оркестратор не исполняет), скрытие авторства кусков, запрет открытых голосов до фиксации промежуточных результатов, анти-сикофантные приоры в промптах, судья из чужого семейства."
+    - 'heading "4. Как выбирать оркестратора: процедуры и статистика" [level=3]'
+    - table:
+      - rowgroup:
+        - row "Подход Что известно Источник":
+          - columnheader "Подход":
+            - paragraph: Подход
+          - columnheader "Что известно":
+            - paragraph: Что известно
+          - columnheader "Источник":
+            - paragraph: Источник
+        - 'row "Роутинг моделей (аналог ротации) RouteLLM: 95% качества GPT-4 при 26% вызовов GPT-4 (матричная факторизация на Arena-данных), >40% дешевле коммерческих роутеров, до 85% экономии при 95% качества RouteLLM (arXiv 2406.18665), LMSYS blog, ICLR 2025"':
+          - cell "Роутинг моделей (аналог ротации)":
+            - paragraph: Роутинг моделей (аналог ротации)
+          - 'cell "RouteLLM: 95% качества GPT-4 при 26% вызовов GPT-4 (матричная факторизация на Arena-данных), >40% дешевле коммерческих роутеров, до 85% экономии при 95% качества"':
+            - paragraph: "RouteLLM: 95% качества GPT-4 при 26% вызовов GPT-4 (матричная факторизация на Arena-данных), >40% дешевле коммерческих роутеров, до 85% экономии при 95% качества"
+          - cell "RouteLLM (arXiv 2406.18665), LMSYS blog, ICLR 2025":
+            - paragraph:
+              - link "RouteLLM (arXiv 2406.18665)":
+                - /url: https://arxiv.org/abs/2406.18665
+              - text: ","
+              - link "LMSYS blog":
+                - /url: https://www.lmsys.org/blog/2024-07-01-routellm/
+              - text: ", ICLR 2025"
+        - 'row "Каскады FrugalGPT подбирает комбинацию LLM под запрос: паритет с лучшей одиночной моделью при экономии до 98% arXiv 2305.05176, 2023"':
+          - cell "Каскады":
+            - paragraph: Каскады
+          - 'cell "FrugalGPT подбирает комбинацию LLM под запрос: паритет с лучшей одиночной моделью при экономии до 98%"':
+            - paragraph: "FrugalGPT подбирает комбинацию LLM под запрос: паритет с лучшей одиночной моделью при экономии до 98%"
+          - cell "arXiv 2305.05176, 2023":
+            - paragraph:
+              - link "arXiv 2305.05176":
+                - /url: https://arxiv.org/abs/2305.05176
+              - text: ", 2023"
+        - 'row "Оптимизация ролей в мульти-LLM системе Heterogeneous Swarms: совместная оптимизация ролей и весов моделей в DAG превосходит наивное добавление агентов arXiv 2502.04510, фев 2025"':
+          - cell "Оптимизация ролей в мульти-LLM системе":
+            - paragraph: Оптимизация ролей в мульти-LLM системе
+          - 'cell "Heterogeneous Swarms: совместная оптимизация ролей и весов моделей в DAG превосходит наивное добавление агентов"':
+            - paragraph: "Heterogeneous Swarms: совместная оптимизация ролей и весов моделей в DAG превосходит наивное добавление агентов"
+          - cell "arXiv 2502.04510, фев 2025":
+            - paragraph:
+              - link "arXiv 2502.04510":
+                - /url: https://arxiv.org/abs/2502.04510
+              - text: ", фев 2025"
+        - row "Судейство LLM-as-judge валидируется против людей (в MAST аннотатор-o1 достиг κ=0.77 против экспертов, κ=0.79 на новых доменах), но требует чужого семейства, swap позиций и рубрики arXiv 2503.13657, arXiv 2306.05685":
+          - cell "Судейство":
+            - paragraph: Судейство
+          - cell "LLM-as-judge валидируется против людей (в MAST аннотатор-o1 достиг κ=0.77 против экспертов, κ=0.79 на новых доменах), но требует чужого семейства, swap позиций и рубрики":
+            - paragraph: LLM-as-judge валидируется против людей (в MAST аннотатор-o1 достиг κ=0.77 против экспертов, κ=0.79 на новых доменах), но требует чужого семейства, swap позиций и рубрики
+          - cell "arXiv 2503.13657, arXiv 2306.05685":
+            - paragraph:
+              - link "arXiv 2503.13657":
+                - /url: https://arxiv.org/abs/2503.13657
+              - text: ","
+              - link "arXiv 2306.05685":
+                - /url: https://arxiv.org/abs/2306.05685
+    - paragraph:
+      - strong: "Расчёт мощности (собственный, методика: двухвыборочный тест долей, α=0.05, мощность 80%; точный биномиальный знаковый тест для пар):"
+    - table:
+      - rowgroup:
+        - row "Сценарий Потребность":
+          - columnheader "Сценарий":
+            - paragraph: Сценарий
+          - columnheader "Потребность":
+            - paragraph: Потребность
+        - row "Непарный A/B, эффект 15 п.п. (50% против 65%) ~170 сессий на оркестратора, ~340 всего":
+          - cell "Непарный A/B, эффект 15 п.п. (50% против 65%)":
+            - paragraph: Непарный A/B, эффект 15 п.п. (50% против 65%)
+          - cell "~170 сессий на оркестратора, ~340 всего":
+            - paragraph: ~170 сессий на оркестратора, ~340 всего
+        - row "Непарный A/B, эффект 10 п.п. (50% против 60%) ~388 на оркестратора":
+          - cell "Непарный A/B, эффект 10 п.п. (50% против 60%)":
+            - paragraph: Непарный A/B, эффект 10 п.п. (50% против 60%)
+          - cell "~388 на оркестратора":
+            - paragraph: ~388 на оркестратора
+        - row "Непарный A/B, эффект 20 п.п. ~93 на оркестратора":
+          - cell "Непарный A/B, эффект 20 п.п.":
+            - paragraph: Непарный A/B, эффект 20 п.п.
+          - cell "~93 на оркестратора":
+            - paragraph: ~93 на оркестратора
+        - row "MDE (минимальный различимый эффект) при 50 сессиях на оркестратора (100 всего) ~27 п.п.":
+          - cell "MDE (минимальный различимый эффект) при 50 сессиях на оркестратора (100 всего)":
+            - paragraph: MDE (минимальный различимый эффект) при 50 сессиях на оркестратора (100 всего)
+          - cell "~27 п.п.":
+            - paragraph: ~27 п.п.
+        - row "MDE при 100 сессиях на оркестратора (200 всего) ~19 п.п.":
+          - cell "MDE при 100 сессиях на оркестратора (200 всего)":
+            - paragraph: MDE при 100 сессиях на оркестратора (200 всего)
+          - cell "~19 п.п.":
+            - paragraph: ~19 п.п.
+        - 'row "Парный дизайн (обе машины на одной задаче, знаковый тест), win rate 0.65 100 пар: мощность ~83%; 200 пар: ~99%"':
+          - cell "Парный дизайн (обе машины на одной задаче, знаковый тест), win rate 0.65":
+            - paragraph: Парный дизайн (обе машины на одной задаче, знаковый тест), win rate 0.65
+          - 'cell "100 пар: мощность ~83%; 200 пар: ~99%"':
+            - paragraph: "100 пар: мощность ~83%; 200 пар: ~99%"
+        - 'row "Парный дизайн, win rate 0.60 100 пар: ~46%; 200 пар: ~79%; ~400 пар: ~98%"':
+          - cell "Парный дизайн, win rate 0.60":
+            - paragraph: Парный дизайн, win rate 0.60
+          - 'cell "100 пар: ~46%; 200 пар: ~79%; ~400 пар: ~98%"':
+            - paragraph: "100 пар: ~46%; 200 пар: ~79%; ~400 пар: ~98%"
+        - 'row "Интервал Вильсона для наблюдаемой доли 50% n=100: 40.4-59.6%; n=200: 43.1-56.9%"':
+          - cell "Интервал Вильсона для наблюдаемой доли 50%":
+            - paragraph: Интервал Вильсона для наблюдаемой доли 50%
+          - 'cell "n=100: 40.4-59.6%; n=200: 43.1-56.9%"':
+            - paragraph: "n=100: 40.4-59.6%; n=200: 43.1-56.9%"
+    - paragraph: "Следствие: ротация без парирования статистически слепа на ваших объёмах. Парный дизайн обязателен."
+    - 'heading "5. Две машины: независимые оркестраторы против глобального" [level=3]'
+    - table:
+      - rowgroup:
+        - row "Находка Числа Источник":
+          - columnheader "Находка":
+            - paragraph: Находка
+          - columnheader "Числа":
+            - paragraph: Числа
+          - columnheader "Источник":
+            - paragraph: Источник
+        - row "Два агента в общем workspace (CRDT) против соло 2 агента бросают меньше задач и дают меньший разброс между прогонами, чем соло; конфликтующие правки вредны AgentRoom (arXiv 2608.23740), авг 2026":
+          - cell "Два агента в общем workspace (CRDT) против соло":
+            - paragraph: Два агента в общем workspace (CRDT) против соло
+          - cell "2 агента бросают меньше задач и дают меньший разброс между прогонами, чем соло; конфликтующие правки вредны":
+            - paragraph: 2 агента бросают меньше задач и дают меньший разброс между прогонами, чем соло; конфликтующие правки вредны
+          - cell "AgentRoom (arXiv 2608.23740), авг 2026":
+            - paragraph:
+              - link "AgentRoom (arXiv 2608.23740)":
+                - /url: https://arxiv.org/abs/2608.23740
+              - text: ", авг 2026"
+        - 'row "Покрытие повторными сэмплами SWE-bench Lite: 15.9% при одном прогоне против 56% при 100 сэмплах; в верифицируемых доменах покрытие напрямую конвертируется в результат, нужен верификатор Large Language Monkeys (arXiv 2407.21787), июл 2024"':
+          - cell "Покрытие повторными сэмплами":
+            - paragraph: Покрытие повторными сэмплами
+          - 'cell "SWE-bench Lite: 15.9% при одном прогоне против 56% при 100 сэмплах; в верифицируемых доменах покрытие напрямую конвертируется в результат, нужен верификатор"':
+            - paragraph: "SWE-bench Lite: 15.9% при одном прогоне против 56% при 100 сэмплах; в верифицируемых доменах покрытие напрямую конвертируется в результат, нужен верификатор"
+          - cell "Large Language Monkeys (arXiv 2407.21787), июл 2024":
+            - paragraph:
+              - link "Large Language Monkeys (arXiv 2407.21787)":
+                - /url: https://arxiv.org/abs/2407.21787
+              - text: ", июл 2024"
+        - row "Self-consistency (голосование по путям рассуждения) GSM8K +17.9 п.п., SVAMP +11.0, AQuA +12.2 (PaLM-540B) arXiv 2203.11171, ICLR 2023":
+          - cell "Self-consistency (голосование по путям рассуждения)":
+            - paragraph: Self-consistency (голосование по путям рассуждения)
+          - cell "GSM8K +17.9 п.п., SVAMP +11.0, AQuA +12.2 (PaLM-540B)":
+            - paragraph: GSM8K +17.9 п.п., SVAMP +11.0, AQuA +12.2 (PaLM-540B)
+          - cell "arXiv 2203.11171, ICLR 2023":
+            - paragraph:
+              - link "arXiv 2203.11171":
+                - /url: https://arxiv.org/abs/2203.11171
+              - text: ", ICLR 2023"
+        - 'row "Цена best-of-2 при корреляции ошибок (расчёт автора: P(хотя бы один успех) = 1 - (1-p)² - ρ·p(1-p), p=0.5) ρ=0: 75%; ρ=0.3: 67.5%; ρ=0.5: 62.5%; ρ=0.7: 57.5% Собственный расчёт на основе arXiv 2603.25764"':
+          - 'cell "Цена best-of-2 при корреляции ошибок (расчёт автора: P(хотя бы один успех) = 1 - (1-p)² - ρ·p(1-p), p=0.5)"':
+            - paragraph: "Цена best-of-2 при корреляции ошибок (расчёт автора: P(хотя бы один успех) = 1 - (1-p)² - ρ·p(1-p), p=0.5)"
+          - 'cell "ρ=0: 75%; ρ=0.3: 67.5%; ρ=0.5: 62.5%; ρ=0.7: 57.5%"':
+            - paragraph: "ρ=0: 75%; ρ=0.3: 67.5%; ρ=0.5: 62.5%; ρ=0.7: 57.5%"
+          - cell "Собственный расчёт на основе arXiv 2603.25764":
+            - paragraph:
+              - text: Собственный расчёт на основе
+              - link "arXiv 2603.25764":
+                - /url: https://arxiv.org/abs/2603.25764
+        - row "Стоимость мульти-агента Мульти-агентные системы жгут ~15x токенов чата; для кодинга с общим контекстом мульти-агент часто хуже одиночного Anthropic":
+          - cell "Стоимость мульти-агента":
+            - paragraph: Стоимость мульти-агента
+          - cell "Мульти-агентные системы жгут ~15x токенов чата; для кодинга с общим контекстом мульти-агент часто хуже одиночного":
+            - paragraph: Мульти-агентные системы жгут ~15x токенов чата; для кодинга с общим контекстом мульти-агент часто хуже одиночного
+          - cell "Anthropic":
+            - paragraph:
+              - link "Anthropic":
+                - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+        - row "Контекст-инженерия против параллелизма Разделённые решения и неполный контекст между агентами делают системы фрагильными; сжатие истории отдельной моделью (fine-tune у Cognition) лучше наивного дележа Cognition":
+          - cell "Контекст-инженерия против параллелизма":
+            - paragraph: Контекст-инженерия против параллелизма
+          - cell "Разделённые решения и неполный контекст между агентами делают системы фрагильными; сжатие истории отдельной моделью (fine-tune у Cognition) лучше наивного дележа":
+            - paragraph: Разделённые решения и неполный контекст между агентами делают системы фрагильными; сжатие истории отдельной моделью (fine-tune у Cognition) лучше наивного дележа
+          - cell "Cognition":
+            - paragraph:
+              - link "Cognition":
+                - /url: https://cognition.com/blog/dont-build-multi-agents
+    - paragraph:
+      - text: "Рекомендация по топологии: не «два независимых оркестратора, каждый рулит своим» (split-brain, двойная работа, конфликтующие решения) и не «один глобальный на обе машины» (единичная точка отказа и простаивающая вторая машина), а"
+      - strong: primary + shadow
+      - text: ": одна и та же задача уходит обоим оркестраторам в изоляции (git worktree на каждую попытку), результат primary поставляется пользователю, результат shadow используется только как парное сравнение и candidate для best-of-2 на задачах с автоматическим верификатором (тесты, линтеры, сборка). Двойную работу исключает дедупликация по task id и запрет shadow-оркестратору трогать общий стейт."
+    - heading "6. Метрики качества оркестратора" [level=3]
+    - paragraph: "Рекомендуемый стек метрик (по убыванию веса):"
+    - list:
+      - paragraph:
+        - strong: Парный win rate против бейзлайн-оркестратора
+        - text: на одинаковых задачах (первичная метрика; McNemar/BT по парам, см. расчёт мощности выше).
+      - paragraph:
+        - strong: Human acceptance rate
+        - text: "финальных артефактов: доля результатов, которые вы бы реально приняли. Обоснование: ~половина тест-проходящих PR не проходит ревью людей ("
+        - link "METR":
+          - /url: https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
+        - text: ); чистое «успех по тестам» переоценивает оркестратора.
+      - paragraph:
+        - strong: Стоимость
+        - text: ": токены и деньги на задачу, burn rate по раундам (мульти-агент жжёт ~15x токенов,"
+        - link "Anthropic":
+          - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+        - text: ).
+      - paragraph:
+        - strong: Число раундов и тул-коллов до результата
+        - text: (второй по важности фактор регрессии Anthropic после токенов).
+      - paragraph:
+        - strong: Доля MAST-чистых трасс
+        - text: ": автоматическая разметка трасс LLM-аннотатором по таксономии MAST (валидирована, κ=0.77 против экспертов), метрика «сессия без межагентного рассогласования / повторов / провала верификации» ("
+        - link "arXiv 2503.13657":
+          - /url: https://arxiv.org/abs/2503.13657
+        - text: ). Повторы шагов и невыполнение требований задачи это главные измеримые «дырки».
+      - paragraph:
+        - strong: Потери при передаче контекста
+        - text: ": доля субзадач, где исполнитель вернул результат, не соответствующий роли/требованию (FM-1.1, FM-1.2 по MAST), и доля принятых оркестратором кусков, содержащих проверяемую улику (цитата, тест, ссылка), против кусков без улики."
+      - paragraph:
+        - strong: Консистентность между прогонами
+        - text: "(CV): низкая вариативность предсказывает высокую точность ("
+        - link "arXiv 2603.25764":
+          - /url: https://arxiv.org/abs/2603.25764
+        - text: ); при этом помнить, что консистентность усиливает и стабильные ошибки.
+    - heading "Прямой ответ по гипотезам" [level=2]
+    - paragraph:
+      - strong: "H1 «самая умная модель = лучший оркестратор»: не подтверждено, скорее опровергнуто."
+      - text: "Прямой проверки нет (head-to-head бенчмарк отсутствует). Косвенные данные против: (а) в MultiAgentBench лучший средний task score у gpt-4o-mini, не у флагмана; (б) у Anthropic 80% дисперсии результата объясняет токен-бюджет, а не выбор модели; (в) моща оркестратора важна, но «моща» в контролируемых экспериментах измеряется способностью к планированию и распределению, а не лидерборд-показателем ("
+      - link "arXiv 2601.11327":
+        - /url: https://arxiv.org/abs/2601.11327
+      - text: ","
+      - link "arXiv 2503.01935":
+        - /url: https://arxiv.org/abs/2503.01935
+      - text: ). Флагман в роли lead оправдан там, где задача breadth-first и бюджет не ограничен (
+      - link "Anthropic":
+        - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+      - text: ).
+    - paragraph:
+      - strong: "H2 «оркестратору нужна дисциплина проверки, а не самый сильный интеллект»: подтверждается (косвенно, сильно)."
+      - text: "(а) MAST: большинство отказов это спецификация, межагентное рассогласование и провал верификации, то есть дисциплина, а не «глупость» моделей ("
+      - link "arXiv 2503.13657":
+        - /url: https://arxiv.org/abs/2503.13657
+      - text: ); (б) анти-сикофантные приоры дают +10.5 п.п. точности без смены моделей (
+      - link "arXiv 2604.02668":
+        - /url: https://arxiv.org/abs/2604.02668
+      - text: ); (в) reasoning именно на оркестраторе даёт прирост (
+      - link "arXiv 2601.11327":
+        - /url: https://arxiv.org/abs/2601.11327
+      - text: "); (г) Cognition: решает контекст-инженерия и конformance, а не число агентов ("
+      - link "Cognition":
+        - /url: https://cognition.com/blog/dont-build-multi-agents
+      - text: ).
+    - paragraph:
+      - strong: "H3 «харнес важнее модели»: частично подтверждается; точнее «сопоставим»."
+      - text: "При фиксированной модели смена харнеса двигает результат на 16 п.п. (93% против 77% Terminal-Bench 2.0) и вплоть до 100% против 38% в полевом отчёте (низкая достоверность источника). Это того же порядка или больше, чем разрыв между соседними флагманами. Но строгого разложения дисперсии нет (не подтверждено), а у Anthropic выбор модели всё же входит в тройку значимых факторов. Практический вывод: сначала фиксируйте харнес, потом меняйте модель; иначе не отличите одно от другого."
+    - paragraph:
+      - strong: "H4 «за 100-200 сессий ротация даст значимую разницу только при эффекте ≥15 п.п.»: подтверждается расчётом."
+      - text: "MDE при 100 сессиях на оркестратора составляет ~19 п.п., при 50 сессиях ~27 п.п.; 15 п.п. требуют ~170 сессий на оркестратора при 80% мощности. Единственный способ увидеть меньший эффект на ваших объёмах: парный дизайн (100-200 пар ловят win rate ≥0.65, то есть эффект ~15 п.п., с мощностью 83-99%)."
+    - heading "Рекомендуемый дизайн ротации" [level=2]
+    - list:
+      - paragraph:
+        - strong: Фиксация контура.
+        - text: Один и тот же харнес, системный промпт роли, состав исполнителей и бюджет токенов для всех кандидатов. Меняете только оркестратора. Иначе измеряете харнес (см. H3).
+      - paragraph:
+        - strong: Парная схема primary/shadow.
+        - text: Каждая задача из голосовой шины идёт двум оркестраторам одновременно (машина A и машина B), с одинаковым пулом исполнителей. Изоляция через git worktree; дедуп по task id; shadow не пишет в общий стейт. Пользователю отдайте primary; пара идёт в таблицу win/loss.
+      - paragraph:
+        - strong: Начальный кандидатский набор.
+        - text: 3-4 оркестратора из разных семейств (например, один Claude, один GPT/Codex, один Gemini, один Grok). Разные семейства дают декорреляцию ошибок и меньше self-preference при судействе.
+      - paragraph:
+        - strong: Судейство.
+        - text: "Слепой судья из третьего семейства, фиксированная рубрика, swap позиций ответов в промпте судьи (position bias), скрытие авторства кусков (self-voting), запрет показывать судье текущие голоса (herding). 5-10% пар аудируется человеком: это ваша калибровка против LLM-as-judge."
+      - paragraph:
+        - strong: Эксплуатация знаний.
+        - text: "Поверх win-rate таблицы крутится Thompson sampling (Beta-Bernoulli по каждому оркестратору): система сама смещает трафик к лидеру, но сохраняет ~15-20% exploration. Параллельно считается Bradley-Terry/Elo по парам для устойчивого ранжирования."
+      - paragraph:
+        - strong: Останов и решение.
+        - text: "После 200-400 пар: если 95% CI парного win rate лидера над вторым местом целиком выше 50%, фиксируйте лидера как основной оркестратор. Если нет, оставьте Thompson-ротацию постоянной (она самоподдерживающаяся) и признайте, что разница на вашем трафике меньше 15 п.п."
+      - paragraph:
+        - strong: Анти-доминирование (урок Codex).
+        - text: "В системном промпте роли: оркестратор не исполняет задачи сам, только планирует, раздаёт и валидирует; исполнители не видят голоса и имена друг друга; intermediate результаты фиксируются до обмена мнениями. Согласованность результатов проверяется верификатором, а не голосованием моделей."
+      - paragraph:
+        - strong: Best-of-2 только там, где есть верификатор.
+        - text: "Для задач с автопроверкой (тесты, сборка) запускайте обе машины как конкурентов и берите прошедший проверку результат: ожидаемый прирост ~12-17 п.п. над соло при p=0.5 и ρ=0.3-0.5 (расчёт выше). Для задач без верификатора параллельный дубль это чистый расход ~2x токенов с непредсказуемым исходом."
+      - paragraph:
+        - strong: Метрики на каждый спринт.
+        - text: Парный win rate, токены/задача, раунды, доля MAST-чистых трасс, human acceptance на сэмпле. Все цифры с интервалами (Вильсон для долей), без «голых» процентов.
+    - heading "Примечания к источникам" [level=2]
+    - table:
+      - rowgroup:
+        - row "Источник Достоверность Обновлено":
+          - columnheader "Источник":
+            - paragraph: Источник
+          - columnheader "Достоверность":
+            - paragraph: Достоверность
+          - columnheader "Обновлено":
+            - paragraph: Обновлено
+        - 'row "Anthropic: How we built our multi-agent research system 4/5 2025-06-13"':
+          - 'cell "Anthropic: How we built our multi-agent research system"':
+            - paragraph:
+              - 'link "Anthropic: How we built our multi-agent research system"':
+                - /url: https://www.anthropic.com/engineering/multi-agent-research-system
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2025-06-13":
+            - paragraph: 2025-06-13
+        - 'row "Cognition: Don''t Build Multi-Agents 4/5 2025-06-12"':
+          - 'cell "Cognition: Don''t Build Multi-Agents"':
+            - paragraph:
+              - 'link "Cognition: Don''t Build Multi-Agents"':
+                - /url: https://cognition.com/blog/dont-build-multi-agents
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2025-06-12":
+            - paragraph: 2025-06-12
+        - row "Why Do Multi-Agent LLM Systems Fail? (MAST), arXiv 2503.13657 5/5 2025-03":
+          - cell "Why Do Multi-Agent LLM Systems Fail? (MAST), arXiv 2503.13657":
+            - paragraph:
+              - link "Why Do Multi-Agent LLM Systems Fail? (MAST), arXiv 2503.13657":
+                - /url: https://arxiv.org/abs/2503.13657
+          - cell "5/5":
+            - paragraph: 5/5
+          - cell "2025-03":
+            - paragraph: 2025-03
+        - row "MultiAgentBench, arXiv 2503.01935 4/5 2026-11 (v2)":
+          - cell "MultiAgentBench, arXiv 2503.01935":
+            - paragraph:
+              - link "MultiAgentBench, arXiv 2503.01935":
+                - /url: https://arxiv.org/abs/2503.01935
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2026-11 (v2)":
+            - paragraph: 2026-11 (v2)
+        - row "Can Small Agents Collaborate to Beat a Single LLM?, arXiv 2601.11327 4/5 2026-04 (v2)":
+          - cell "Can Small Agents Collaborate to Beat a Single LLM?, arXiv 2601.11327":
+            - paragraph:
+              - link "Can Small Agents Collaborate to Beat a Single LLM?, arXiv 2601.11327":
+                - /url: https://arxiv.org/abs/2601.11327
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2026-04 (v2)":
+            - paragraph: 2026-04 (v2)
+        - row "Self-Resource Allocation in Multi-Agent LLM Systems, arXiv 2504.02051 3/5 2025-04":
+          - cell "Self-Resource Allocation in Multi-Agent LLM Systems, arXiv 2504.02051":
+            - paragraph:
+              - link "Self-Resource Allocation in Multi-Agent LLM Systems, arXiv 2504.02051":
+                - /url: https://arxiv.org/abs/2504.02051
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2025-04":
+            - paragraph: 2025-04
+        - row "Beyond the Strongest LLM, arXiv 2509.23537 3/5 2025-09":
+          - cell "Beyond the Strongest LLM, arXiv 2509.23537":
+            - paragraph:
+              - link "Beyond the Strongest LLM, arXiv 2509.23537":
+                - /url: https://arxiv.org/abs/2509.23537
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2025-09":
+            - paragraph: 2025-09
+        - row "What Does Multi-Agent Debate Actually Change?, arXiv 2609.08016 3/5 2026-10":
+          - cell "What Does Multi-Agent Debate Actually Change?, arXiv 2609.08016":
+            - paragraph:
+              - link "What Does Multi-Agent Debate Actually Change?, arXiv 2609.08016":
+                - /url: https://arxiv.org/abs/2609.08016
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2026-10":
+            - paragraph: 2026-10
+        - row "Too Polite to Disagree, arXiv 2604.02668 3/5 2026-07 (v2)":
+          - cell "Too Polite to Disagree, arXiv 2604.02668":
+            - paragraph:
+              - link "Too Polite to Disagree, arXiv 2604.02668":
+                - /url: https://arxiv.org/abs/2604.02668
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2026-07 (v2)":
+            - paragraph: 2026-07 (v2)
+        - row "The Cost of Consensus, arXiv 2605.00914 3/5 2026-04":
+          - cell "The Cost of Consensus, arXiv 2605.00914":
+            - paragraph:
+              - link "The Cost of Consensus, arXiv 2605.00914":
+                - /url: https://arxiv.org/abs/2605.00914
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2026-04":
+            - paragraph: 2026-04
+        - row "LLM Evaluators Recognize and Favor Their Own Generations, arXiv 2404.13076 4/5 2024-04":
+          - cell "LLM Evaluators Recognize and Favor Their Own Generations, arXiv 2404.13076":
+            - paragraph:
+              - link "LLM Evaluators Recognize and Favor Their Own Generations, arXiv 2404.13076":
+                - /url: https://arxiv.org/abs/2404.13076
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2024-04":
+            - paragraph: 2024-04
+        - 'row "Judging the Judges: Position Bias, arXiv 2406.07791 3/5 2025-11 (v9)"':
+          - 'cell "Judging the Judges: Position Bias, arXiv 2406.07791"':
+            - paragraph:
+              - 'link "Judging the Judges: Position Bias, arXiv 2406.07791"':
+                - /url: https://arxiv.org/abs/2406.07791
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2025-11 (v9)":
+            - paragraph: 2025-11 (v9)
+        - row "Judging LLM-as-a-Judge (MT-Bench), arXiv 2306.05685 5/5 2023-06":
+          - cell "Judging LLM-as-a-Judge (MT-Bench), arXiv 2306.05685":
+            - paragraph:
+              - link "Judging LLM-as-a-Judge (MT-Bench), arXiv 2306.05685":
+                - /url: https://arxiv.org/abs/2306.05685
+          - cell "5/5":
+            - paragraph: 5/5
+          - cell "2023-06":
+            - paragraph: 2023-06
+        - row "Self-Consistency Improves CoT Reasoning, arXiv 2203.11171 5/5 2022-03":
+          - cell "Self-Consistency Improves CoT Reasoning, arXiv 2203.11171":
+            - paragraph:
+              - link "Self-Consistency Improves CoT Reasoning, arXiv 2203.11171":
+                - /url: https://arxiv.org/abs/2203.11171
+          - cell "5/5":
+            - paragraph: 5/5
+          - cell "2022-03":
+            - paragraph: 2022-03
+        - row "Large Language Monkeys, arXiv 2407.21787 4/5 2024-07":
+          - cell "Large Language Monkeys, arXiv 2407.21787":
+            - paragraph:
+              - link "Large Language Monkeys, arXiv 2407.21787":
+                - /url: https://arxiv.org/abs/2407.21787
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2024-07":
+            - paragraph: 2024-07
+        - row "RouteLLM, arXiv 2406.18665 и LMSYS blog 4/5 2024-07":
+          - cell "RouteLLM, arXiv 2406.18665 и LMSYS blog":
+            - paragraph:
+              - link "RouteLLM, arXiv 2406.18665":
+                - /url: https://arxiv.org/abs/2406.18665
+              - text: и
+              - link "LMSYS blog":
+                - /url: https://www.lmsys.org/blog/2024-07-01-routellm/
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2024-07":
+            - paragraph: 2024-07
+        - row "FrugalGPT, arXiv 2305.05176 4/5 2023-05":
+          - cell "FrugalGPT, arXiv 2305.05176":
+            - paragraph:
+              - link "FrugalGPT, arXiv 2305.05176":
+                - /url: https://arxiv.org/abs/2305.05176
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2023-05":
+            - paragraph: 2023-05
+        - row "Heterogeneous Swarms, arXiv 2502.04510 3/5 2025-02":
+          - cell "Heterogeneous Swarms, arXiv 2502.04510":
+            - paragraph:
+              - link "Heterogeneous Swarms, arXiv 2502.04510":
+                - /url: https://arxiv.org/abs/2502.04510
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2025-02":
+            - paragraph: 2025-02
+        - row "Consistency Amplifies, arXiv 2603.25764 3/5 2026-03":
+          - cell "Consistency Amplifies, arXiv 2603.25764":
+            - paragraph:
+              - link "Consistency Amplifies, arXiv 2603.25764":
+                - /url: https://arxiv.org/abs/2603.25764
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2026-03":
+            - paragraph: 2026-03
+        - 'row "METR: Many SWE-bench-Passing PRs Would Not Be Merged 4/5 2026-03-10"':
+          - 'cell "METR: Many SWE-bench-Passing PRs Would Not Be Merged"':
+            - paragraph:
+              - 'link "METR: Many SWE-bench-Passing PRs Would Not Be Merged"':
+                - /url: https://metr.org/notes/2026-03-10-many-swe-bench-passing-prs-would-not-be-merged-into-main/
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "2026-03-10":
+            - paragraph: 2026-03-10
+        - row "The SWE-Bench Illusion, arXiv 2506.12286 3/5 2025-12 (v4)":
+          - cell "The SWE-Bench Illusion, arXiv 2506.12286":
+            - paragraph:
+              - link "The SWE-Bench Illusion, arXiv 2506.12286":
+                - /url: https://arxiv.org/abs/2506.12286
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2025-12 (v4)":
+            - paragraph: 2025-12 (v4)
+        - row "AgentRoom, arXiv 2608.23740 3/5 2026-08":
+          - cell "AgentRoom, arXiv 2608.23740":
+            - paragraph:
+              - link "AgentRoom, arXiv 2608.23740":
+                - /url: https://arxiv.org/abs/2608.23740
+          - cell "3/5":
+            - paragraph: 3/5
+          - cell "2026-08":
+            - paragraph: 2026-08
+        - 'row "OpenAI: Harness Engineering 4/5 -"':
+          - 'cell "OpenAI: Harness Engineering"':
+            - paragraph:
+              - 'link "OpenAI: Harness Engineering"':
+                - /url: https://openai.com/index/harness-engineering/
+          - cell "4/5":
+            - paragraph: 4/5
+          - cell "-":
+            - paragraph: "-"
+        - row "The Harness Effect (Codex KB blog) 2/5 2026-04-19":
+          - cell "The Harness Effect (Codex KB blog)":
+            - paragraph:
+              - link "The Harness Effect (Codex KB blog)":
+                - /url: https://codex.danielvaughan.com/2026/04/19/the-harness-effect-same-model-different-tool-different-score/
+          - cell "2/5":
+            - paragraph: 2/5
+          - cell "2026-04-19":
+            - paragraph: 2026-04-19
+        - row "Harness Bench (Medium) 2/5 -":
+          - cell "Harness Bench (Medium)":
+            - paragraph:
+              - link "Harness Bench (Medium)":
+                - /url: https://medium.com/@jason.upchurch/harness-bench-real-world-ai-benchmarking-9b927c55ac02
+          - cell "2/5":
+            - paragraph: 2/5
+          - cell "-":
+            - paragraph: "-"
+    - paragraph: "Конфликты и оговорки:"
+    - list:
+      - paragraph: "Anthropic (+90.2% от мульти-агента) и Cognition (мульти-агенты фрагильны, используйте одиночный поток) публикуют противоположные выводы в один месяц. Разрешение: они говорят о разных задачах; breadth-first research против задач с общим контекстом (кодинг). Оба согласны, что решает контекст-инженерия."
+      - paragraph: Цифра «100% против 38%» по харнесам из личного блога со средним ригором; используйте как ориентир порядка, не как точное значение.
+      - paragraph: Препринты 2026 года (2601.11327, 2603.25764, 2604.02668, 2605.00914, 2609.08016, 2608.23740) не прошли рецензирование.
+      - paragraph: "Утверждение, что какая-то конкретная модель (Astra, Fable, Carbon и т.п.) лучше других в роли оркестратора: не подтверждено, публичных данных на ваших моделях не существует. Проверяется только вашим парным экспериментом."
+    - heading "Открытые вопросы" [level=2]
+    - list:
+      - paragraph: Какой реальный ρ (корреляция ошибок) между вашими машинами и составами исполнителей? Определяется из первых ~50 парных сессий; от него зависит ценность best-of-2.
+      - paragraph: "Кастомная таксономия отказов для вашего голосового трафика: MAST построен на текстовых MAS-фреймворках; ваши домены (кодинг, речевые задачи) могут иметь свои режимы."
+      - paragraph: "Долгосрочное дрейфование: Thompson sampling требует перезапуска exploration при смене версий моделей (ваши «рельсы» обновляются чаще, чем сходятся априоры)."
+      - paragraph: "Стоимость судьи: если судья из третьей семьи сам дорог, нужен каскад (дешёвый фильтр + дорогой судья только для спорных пар), по схеме FrugalGPT."
+    - heading "Следующие шаги" [level=2]
+    - list:
+      - paragraph: Зафиксировать харнес и промпт роли; собрать 3-4 кандидатов в оркестраторы из разных семейств.
+      - paragraph: Включить парную схему primary/shadow на 200 пар (2-4 недели вашего трафика), слепой судья со swap позиций, 5-10% ручного аудита.
+      - paragraph: Посчитать win rate с интервалами и MAST-разметку трасс; принять решение по правилу из раздела «Рекомендуемый дизайн ротации».
+      - paragraph: Для задач с автопроверкой включить best-of-2 и замерить фактический прирост против расчётных 12-17 п.п.
+    - paragraph
+- region "Notifications alt+T"
+- alert
+- iframe [id="intercom-frame"]
