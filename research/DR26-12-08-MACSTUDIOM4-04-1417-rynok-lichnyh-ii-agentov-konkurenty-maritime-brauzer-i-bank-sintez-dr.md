@@ -42,3 +42,6 @@ Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) S92852 · Operator: Anto
 Ноги: grok, claudeai, mistral, glm прошли strict-гейт (`dr_leg_gate.py --strict`), очередь `dr_queue status` = 4/6. Нога chatgpt: «Deep Research started successfully» в 15:18 PST, виджет пуст 65+ мин, отчёта нет (не засчитана). Нога gemini: в меню a@ нет Deep research, виден «Upgrade» (missing).
 
 Панель чужих моделей (tt_gate, 6 кругов по синтезу 08.12): ответили 2 чужие семьи (codex, glm) вместо 3, остальные рельсы недоступны (grok, mistral, gemini, agy, muse). Последний круг: Claude OK, GLM OK, Codex NOT_OK по цене Modal; правка про зависимость от нагрузки внесена ПОСЛЕ круга и заново не прогнана. Метка: ⚠️ панель неполная.
+
+## Связано
+- prelim-maritime-agents-market-DR26-12-08-MACSTUDIOM4-04-1417 — same_cluster: Предварительные результаты относятся к тому же исследованию рынка Maritime. (codex; ✓grok+glm+mistral)

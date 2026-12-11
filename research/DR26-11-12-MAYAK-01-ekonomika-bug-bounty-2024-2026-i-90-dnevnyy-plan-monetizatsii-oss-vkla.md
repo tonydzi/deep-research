@@ -59,6 +59,7 @@ source: Palo Alto AI Research Lab — deep research programme
 - OSS-Fuzz
 - гранты на устойчивость OSS
 - триаж уязвимостей как услуга
+- bug-bounty-ai-labs-plan-2026-12-08 — extends: Новый план продолжает исследование экономики bug bounty и 90-дневного пилота. (codex; ✓glm+mistral)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
