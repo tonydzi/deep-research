@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11",
- "count": 375,
+ "generated": "2026-12-12",
+ "count": 377,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -461,6 +461,24 @@
    "date": "",
    "slug": "DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MACANTON-01-1135",
+   "title": "Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026)",
+   "summary": "**Оговорка к порядку (второе мнение Codex, 11.12).** Порядок приёмов ниже: ГИПОТЕЗА, а не замер. Совпадение по времени (статья, пост куратора, 378 звёзд) не доказывает, откуда пришли люди: GitHub не показывает, какой пост привёл посетителя. 25 ответов под подборками и 13-15 звёзд в день тоже только соседство. 904 клона sgm не равны 904 людям: там автоматика и повторы. Codex предлагает поднять приём 5 (встать в его поток) выше: там уже есть отношения и целевая аудитория. Принимаю: приёмы 1 и 5 считать равными по приоритету, а каждый приём мерить числом посетителей и звёзд до и после.",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-11-MACANTON-01-1135-pochemu-u-obsidian-second-brain-5-640-zvezd-krivaya-kanaly-kod-i-7-pri",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MACANTON-01-1135-pochemu-u-obsidian-second-brain-5-640-zvezd-krivaya-kanaly-kod-i-7-pri.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MACSTUDIOM4-04-0751",
+   "title": "Синтез DR26-12-11-MACSTUDIOM4-04-0751: частные данные, люди против компаний, локальные LLM, читают ли Apple/Google облако",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-11 · сессия S65525 Ноги (все прошли dr_leg_gate --strict): ChatGPT DR Pro (65 источников), claude.ai Research Fable 5.2 (99), Grok Expert+deep-research (133), GLM-5.3 Max (120), Mistral Large 4 High + deep-research (417 ссылок, добран 11.12 16:53Z). Файлы: _machine-bus/_dr/queue/DR26-12-11-MACSTUDIOM4-04-0751/results/. Леджер: _drafts/DR-FANOUT-DR26-12-11-MACSTUDIOM4-04-0751-private-data.md. Черновик Codex с проверенными фактами: AI-Workspace/.shared/acceptance/privacy-ai-voice001-1797001495-codex/facts.md.",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",

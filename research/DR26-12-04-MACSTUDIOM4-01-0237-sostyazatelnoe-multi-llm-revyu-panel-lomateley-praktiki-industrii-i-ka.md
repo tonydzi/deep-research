@@ -66,3 +66,13 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-05 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/prompt.md](DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/prompt.md)
+- All sources (163 links): [DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/sources.md](DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/sources.md)
+
+## Raw model reports
+
+5 reports delivered, synthesis used 4 of 6. Note: 1 report(s) arrived after the synthesis was written; they are attached raw and were not reconciled. [DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/](DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka/README.md)

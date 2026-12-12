@@ -454,6 +454,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-11-22-MACPRO192-01-2003](research/DR26-11-22-MACPRO192-01-2003-claude-code-bez-slepogo-doveriya.md) | Claude Code без слепого доверия |  |
 | [DR26-12-08-MACSTUDIOM4-04-1417](research/DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr.md) | Рынок личных ИИ-агентов, конкуренты Maritime, браузер и банк (синтез ДР, 4 из 6 ног) |  |
 | [DR26-12-08-MACSTUDIOM4-05-1518](research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518) |  |
+| [DR26-12-11-MACANTON-01-1135](research/DR26-12-11-MACANTON-01-1135-pochemu-u-obsidian-second-brain-5-640-zvezd-krivaya-kanaly-kod-i-7-pri.md) | Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026) |  |
+| [DR26-12-11-MACSTUDIOM4-04-0751](research/DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom.md) | Синтез DR26-12-11-MACSTUDIOM4-04-0751: частные данные, люди против компаний, локальные LLM, читают ли Apple/Go |  |
 
 ---
 

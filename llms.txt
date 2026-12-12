@@ -1,6 +1,6 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-375 distilled deep-research reports. Machine-readable index: index.json
+377 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
@@ -380,3 +380,5 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-11-22-MACPRO192-01-2003 (, ru): Claude Code без слепого доверия
 - DR26-12-08-MACSTUDIOM4-04-1417 (, ru): Рынок личных ИИ-агентов, конкуренты Maritime, браузер и банк (синтез ДР, 4 из 6 ног)
 - DR26-12-08-MACSTUDIOM4-05-1518 (, ru): CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518)
+- DR26-12-11-MACANTON-01-1135 (, ru): Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026)
+- DR26-12-11-MACSTUDIOM4-04-0751 (, ru): Синтез DR26-12-11-MACSTUDIOM4-04-0751: частные данные, люди против компаний, локальные LLM, читают ли Apple/Google облако

@@ -1,0 +1,71 @@
+# DR26-12-04-MACSTUDIOM4-01-0237 — raw report from grok
+
+> Unedited output of one model. Our reconciled synthesis is the page one level up.
+
+# DR leg: grok (grok.com Expert) · DR26-12-04-MACSTUDIOM4-01-0237
+Source: https://приватный чат · collected 2026-12-04 by Claude@12 (Chrome) · "Thought for 49s", 90 sources
+
+Breaker panels (adversarial multi-LLM review of AI-written code/tests/claims) — Deep Research Report
+
+Research questions: Who runs multi-model/adversarial code review in production/OSS and how are verdicts aggregated? What does evidence say on LLM-as-judge panels (PoLL, biases, vendor diversity)? How do people measure reviewer recall/FPR via mutation/seeded bugs and calibrate panels? Which prompt patterns raise precision? What cost/latency optimizations work? Is there a public niche for an open breaker-panel kit?
+
+Scope / Date: 2024–2026 peer-reviewed papers, engineering blogs, production tool comparisons, and public OSS repos (as of Dec 2026). Focus on measurable practices for code/test/claim review rather than general evals. Overall confidence: Medium-High on literature (PoLL and biases well-replicated); Medium on production multi-vendor diversity (most commercial tools use single models or specialized agents, not full vendor panels); Medium on real-world calibration numbers (few public panel-level planted-bug results).
+
+## Executive Summary
+- Vendor diversity in a panel of judges measurably reduces intra-model bias and can outperform a single strong model at lower cost (PoLL / Verga et al. 2024; later robust variants). Your multi-vendor setup is directionally supported.
+- Commercial AI code-review tools (CodeRabbit, Greptile, Qodo/PR-Agent, Graphite, Sourcery, Copilot) rarely publish multi-vendor panel results. They emphasize codebase context, specialized agents, or rules + single/few models. Independent seeded-bug tests show large variance in recall (e.g., Greptile ~2× CodeRabbit on some sets; other bake-offs reverse or vary by defect type).
+- The biggest gap in your 30-day data (and most public systems) is the absence of planted-bug / mutation calibration. Activity metrics and quorum rates do not measure whether the panel catches real defects or how often it false-positives. Mutation-guided and planted-defect methods (Meta ACH, Mutahunter, InfoWorld guidance) are the standard way to obtain recall and noise numbers.
+- Adversarial framing ("assume a bug exists, produce a failing test/repro + file:line"), role-specialized lenses, structured VERDICT + evidence, and requiring concrete repros raise precision over neutral "review this." Self-preference, position, and verbosity biases are well-documented; diversity and robust aggregation mitigate them.
+- Cost/latency levers that work in the literature and practice: drop dead/redundant judges, early-stop on strong consensus, weight or route by measured accuracy, and robust aggregators (geometric median / RoPoLL) that tolerate outliers (your 53 % NOT_OK vendor is exactly the failure mode robust methods target).
+- Open multi-LLM review / council kits exist (Karpathy llm-council ~15–27k stars, several Claude/Codex plugins with 0–20 stars, k-review, adversarial-review-skill, llm-panel, etc.). A focused "breaker panel" kit with seeded-bug harness + quorum gate fills a clear niche but has low current traction beyond the general council idea.
+
+## Findings Table
+| Practice | Who | Evidence | Applicable to us? |
+|---|---|---|---|
+| Multi-vendor / diverse-family panel of judges (PoLL) | Verga et al. (Cohere, 2024) | PoLL of smaller models from disjoint families outperformed GPT-4 on human correlation across QA and Chatbot Arena settings, lower intra-model bias, 7–8× cheaper. Max or average aggregation. Later RoPoLL (geometric median) further improves robustness to biased judges. | High — directly validates your foreign-family quorum and multi-vendor design. |
+| Specialized multi-agent or swarm review (not multi-vendor) | Qodo (multi-agent), Greptile (repo-graph + swarm), Graphite Agent, CodeRabbit (rules + models + linters) | Feature matrices and bake-offs; Greptile claims ~82 % vs CodeRabbit ~44 % on 50 real bug-fix PRs and leads some Martian-style benches; other head-to-heads vary. Mostly single-vendor or internal specialized agents. | Medium — adopt specialized lenses / roles; do not assume commercial tools already do full vendor diversity. |
+| Planted-defect / mutation calibration of the reviewer | Meta ACH / JiTTesting; Mutahunter; InfoWorld 2026 guidance; academic LLM-mutation papers | Meta generates targeted mutants then tests that kill them (engineers accept ~73 % of tests); Mutahunter (OSS, LLM-context-aware mutants); explicit advice to plant realistic defects (null-check removal, inverted condition, deleted auth, swallowed error, weakened test) on real merged PRs and score catch rate + noise. | Critical — your system has never measured catch rate. Highest-leverage addition. |
+| Adversarial / "assume-a-bug" + evidence prompts | Practitioner blogs, role-specialized templates, devil's-advocate patterns | "Assume this code has at least one correctness bug… construct concrete input that violates the contract… file:line" and role lenses (security attacker, senior reviewer ignoring style) outperform neutral review. Require failing test or repro. Structured output. | High — maps directly onto your VERDICT + file:line requirement. |
+| Robust aggregation and outlier handling | RoPoLL / geometric median papers; bias literature | Geometric median tolerates up to ~50 % biased judges and dominates mean/majority under contamination. Position, verbosity, and self-preference biases are large and systematic; diversity reduces self-preference. | High — your 53 % NOT_OK vendor is a classic outlier; robust aggregation or measured weighting would help. |
+| Adaptive / early-stop panels | "Stopping and Routing LLM Judge Panels" (2026); cost-effective judge papers | Role-conditioned allocation: drop copies, route specialists, stop when validation gain falls below threshold. Ensemble + criteria injection reaches high accuracy at lower cost. | Medium-High — addresses your 36 % below-quorum and dead-rail waste. |
+| Open multi-LLM review / council kits | Karpathy llm-council; XinyuQu/llm-review; j-wang/adversarial-review-skill; josescasanova/k-review; musharna/llm-panel; others | llm-council high traction; the code-review-specific ones are low-star (single digits to ~20) Claude/Codex plugins or CLIs that dispatch parallel independent reviews + synthesis/majority. Almost none ship a public seeded-bug harness. | Medium — niche exists; a calibration-first "breaker panel" kit would be differentiated. |
+
+## Detailed Findings by Research Question
+
+1. Who does multi-model or adversarial code review in production or OSS?
+Most production tools are not multi-vendor panels. CodeRabbit, Greptile, Qodo Merge (from PR-Agent), Graphite, Sourcery, and Copilot review typically combine one or a few models with codebase context (full-repo graph for Greptile), learned rules, linters/SAST, or specialized internal agents. Qodo explicitly markets multi-agent analysis. Aggregation is usually a single synthesized review or confidence-ranked comments, not a formal VERDICT + quorum of foreign families. OSS examples are closer to your design: parallel independent reviews from Claude/Codex/Gemini/DeepSeek/Kimi/etc., followed by synthesis or majority (llm-review plugin, adversarial-review-skill, k-review, llm-panel). Karpathy-style councils and multi-agent debate papers (DMAD, agent-as-judge) are popular for general decisions; code-review instantiations remain early. Quorum-style blocking (your "proven NOT_OK blocks") is rare in public tools; most are advisory.
+
+2. Evidence on LLM-as-judge and panels
+PoLL (Verga et al. 2024) is the clearest positive result: a panel drawn from disjoint families beat a single large judge on correlation with humans, reduced intra-model bias, and was >7× cheaper. Aggregation via max (binary) or average (scores) worked. Subsequent work (RoPoLL) shows that replacing the mean with a geometric median further improves robustness when some judges are biased or adversarial. Self-preference (favoring own-family outputs), position bias, and verbosity bias are repeatedly documented (MT-Bench lineage and follow-ups); they do not average out by simply calling the same judge more often. Vendor/family diversity is the practical mitigation for self-preference. A single strong model can still win on some narrow tasks; panels win more consistently across settings and are far more cost-effective. Your observed 53 % NOT_OK rate from one vendor versus ~4 % from others is a textbook self-preference or calibration outlier.
+
+3. Mutation testing / seeded-bug benchmarks for recall and FPR
+Standard approach (Meta ACH, academic LLM-mutation studies, Mutahunter, InfoWorld 2026): take real merged PRs, plant a single realistic defect (removed check, inverted condition, deleted auth, swallowed error, weakened assertion), run the reviewer exactly as in production, and score strict catch rate plus noise. LLM-generated mutants are often closer to real bugs than classic syntactic mutants. Meta reports engineers accepting a high fraction of the resulting tests. Almost no public multi-LLM panel has published its own planted-bug recall/FPR. Your 428-run measurement (median 3 families, 36 % below quorum) is valuable operational data but does not answer "does the panel catch planted bugs?" Calibration consists of building a small answer-key set (20–50 realistic plants), measuring per-judge and panel recall/precision, then using those numbers to drop, weight, or route judges.
+
+4. Prompt patterns that raise precision
+Effective patterns repeatedly described: role specialization (security attacker, senior reviewer who ignores style/naming, devil's advocate); explicit adversarial framing ("Assume there is at least one correctness bug. Construct a concrete input/interleaving that violates the contract and show the exact file:line failure."); require a failing test, minimal repro, or step-by-step execution trace before accepting a NOT_OK; structured output (VERDICT + evidence + severity) with a hard skip list (no style, no nits); "You did not write this code" / fresh-eyes framing. Neutral "review this diff" produces more polite, lower-precision output. Debate rounds can help but add latency and risk of conformity; many practical systems stay single-round independent + synthesis.
+
+5. Cost and latency
+Dead rails (your 2 % and 0 % success) should be dropped immediately—they consume slots and lower effective quorum. Adaptive designs (2026 routing papers) estimate which judges add information, route specialists only on relevant slices, and early-stop when marginal gain falls below a threshold. Weighting or robust aggregation by measured accuracy (or simply ignoring the chronic 53 % NOT_OK vendor unless corroborated) reduces both cost and false blocks. PoLL-style parallel smaller models already deliver large cost savings versus one frontier judge. Your quorum = 3 foreign families is a reasonable starting gate; it can be tightened or made adaptive once you have calibration data.
+
+6. Public niche for an open breaker-panel kit
+Yes. General LLM councils have high visibility (Karpathy). Code-specific multi-model adversarial review plugins/CLIs exist but are low-traction and almost never ship a public seeded-bug harness or measured quorum gate. A small, opinionated kit (prompt templates + parallel dispatch + VERDICT schema + planted-bug calibration harness + simple quorum/robust aggregator) would be differentiated. Traction is likely modest unless paired with clear before/after catch-rate numbers.
+
+## Top 5 Concrete Improvements (ranked by expected gain)
+1. Build and run a planted-bug calibration harness (highest gain). Take 20–40 recent real changes, plant one realistic defect each, run the exact production panel, and record strict catch rate + noise per judge and for the quorum. Re-run on every prompt/vendor/config change.
+2. Drop or quarantine dead and extreme-outlier judges. Remove the 0 %/2 % rails. Treat the 53 % NOT_OK vendor as a specialist or require independent corroboration; do not let it alone block.
+3. Switch the core prompt to adversarial + evidence-required. "Assume ≥1 correctness bug exists. Produce a concrete failing input or weakened assertion, the exact file:line, and a minimal repro. Otherwise VERDICT OK." Add role lenses (correctness, security, test integrity) and a hard ignore list for style.
+4. Adopt robust aggregation or measured weighting (geometric median / RoPoLL when scores exist, or weights from the calibration set). Keep the foreign-family quorum.
+5. Make the panel adaptive: early-stop once a strong corroborated NOT_OK appears or once enough reliable families have returned OK; route extra judges only on high-risk slices (auth, concurrency, data migration).
+
+## Limitations and Open Questions
+Public production numbers on multi-vendor panels catching planted bugs are scarce; most published bake-offs are single-tool. Bias magnitudes vary by task and model. Whether a well-calibrated 3-family quorum systematically beats one strong frontier model on code remains an empirical question. New evidence that would change conclusions: a public multi-vendor panel leaderboard with planted-bug recall/FPR, or a large-scale ablation showing that additional families beyond 3–4 add little once the best judges are weighted.
+
+## Source Catalog (selected)
+- Verga et al. 2024, "Replacing Judges with Juries" (PoLL) — arXiv:2404.18796.
+- RoPoLL / geometric-median robust aggregation papers (2026).
+- Meta Engineering: ACH mutation-guided test generation; Catching JiTTests.
+- Mutahunter (codeintegrity-ai); LLM-mutation empirical studies (e.g., arXiv:2406.09843).
+- InfoWorld, "Plant a bug before you trust an AI code reviewer" (Dec 2026).
+- Commercial comparisons: Greptile vs CodeRabbit seeded-bug claims; Qodo multi-agent descriptions; feature matrices.
+- OSS: karpathy/llm-council, XinyuQu/llm-review, j-wang/adversarial-review-skill, josescasanova/k-review, musharna/llm-panel.
+- Bias surveys and practical prompt patterns (position/verbosity/self-preference; adversarial "assume-a-bug" templates).
