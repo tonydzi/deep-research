@@ -1,10 +1,16 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-377 distilled deep-research reports. Machine-readable index: index.json
+385 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-11-MAYAK-01 (2026-12-11, ru): Причины 5 640 звёзд у obsidian-second-brain и план роста репозиториев tonydzi
+- DR26-12-11-MAYAK-02 (2026-12-11, en): Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook
+- DR26-12-11-MAYAK-03 (2026-12-11, ru): Рост obsidian-second-brain до 5 640 звёзд и что можно скопировать за две недели
+- DR26-12-11-MAYAK-04 (2026-12-11, en): Why obsidian-second-brain grew to ~5,640 GitHub stars (Mar–Dec 2026)
+- DR26-12-11-MAYAK-05 (2026-12-11, mixed): Откуда у obsidian-second-brain ~5 600 звёзд за 8,5 месяцев и что можно скопировать
+- DR26-12-11-MAYAK-06 (2026-12-11, ru): Память как следующий большой слой ИИ: карта проектов, слоёв и тезис
 - DR26-12-09-HUB-01 (2026-12-09, ru): Графовая БД (Neo4j) вместо RAG: что правда, что маркетинг
 - DR26-12-08-HUB-01-1638 (2026-12-08, mixed): Реестр builder-first ИИ-сообществ и стратегия комьюнити для Palo Alto AI Research Lab
 - DR26-12-08-HUB-04-1910 (2026-12-08, ru): Графовая БД Neo4j против RAG: GraphRAG, text2cypher, заменяет ли граф RAG
@@ -382,3 +388,5 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-12-08-MACSTUDIOM4-05-1518 (, ru): CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518)
 - DR26-12-11-MACANTON-01-1135 (, ru): Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026)
 - DR26-12-11-MACSTUDIOM4-04-0751 (, ru): Синтез DR26-12-11-MACSTUDIOM4-04-0751: частные данные, люди против компаний, локальные LLM, читают ли Apple/Google облако
+- DR26-12-12-MACSTUDIOM4-03-1430 (, ru): ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ
+- DR26-12-12-MACSTUDIOM4-05-1453 (, ru): Кто платит за поиск следов чужого разума и допотопных технологий: журналистское расследование

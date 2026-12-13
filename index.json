@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12",
- "count": 377,
+ "generated": "2026-12-13",
+ "count": 385,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -479,6 +479,24 @@
    "date": "",
    "slug": "DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom.md"
+  },
+  {
+   "dr_id": "DR26-12-12-MACSTUDIOM4-03-1430",
+   "title": "ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) · Operator: Anton",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md"
+  },
+  {
+   "dr_id": "DR26-12-12-MACSTUDIOM4-05-1453",
+   "title": "Кто платит за поиск следов чужого разума и допотопных технологий: журналистское расследование",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5), сессия S19062 · Operator: Anton · 2026-12-12 Жанр: журналистское расследование для подкаста. Мы не судим, существуют ли пришельцы. Мы выясняем, кто и на чьи деньги их ищет и что из этого доказуемо.",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-12-MACSTUDIOM4-05-1453-kto-platit-za-poisk-sledov-chuzhogo-razuma-i-dopotopnyh-tehnologiy-zhu",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-05-1453-kto-platit-za-poisk-sledov-chuzhogo-razuma-i-dopotopnyh-tehnologiy-zhu.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3395,6 +3413,60 @@
    "date": "2026-12-09",
    "slug": "DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-01",
+   "title": "Причины 5 640 звёзд у obsidian-second-brain и план роста репозиториев tonydzi",
+   "summary": "Почему репозиторий obsidian-second-brain набрал 5 640 звёзд за 8,5 месяцев и что из этого можно применить к нашим репозиториям за 2 недели.",
+   "lang": "ru",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-01-prichiny-5-640-zvezd-u-obsidian-second-brain-i-plan-rosta-repozitoriev",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-01-prichiny-5-640-zvezd-u-obsidian-second-brain-i-plan-rosta-repozitoriev.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-02",
+   "title": "Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook",
+   "summary": "What drove the GitHub star growth of eugeniughelbur/obsidian-second-brain to ~5,600, and which tactics a lab with three sub-50-star repos can copy in two weeks.",
+   "lang": "en",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-03",
+   "title": "Рост obsidian-second-brain до 5 640 звёзд и что можно скопировать за две недели",
+   "summary": "Почему репозиторий eugeniughelbur/obsidian-second-brain набрал ~5 640 звёзд и 684 форка с 24 марта по 11 декабря 2026 и какие тактики наша лаборатория может повторить за две недели.",
+   "lang": "ru",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-03-rost-obsidian-second-brain-do-5-640-zvezd-i-chto-mozhno-skopirovat-za",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-03-rost-obsidian-second-brain-do-5-640-zvezd-i-chto-mozhno-skopirovat-za.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-04",
+   "title": "Why obsidian-second-brain grew to ~5,640 GitHub stars (Mar–Dec 2026)",
+   "summary": "What drove the growth of eugeniughelbur/obsidian-second-brain from creation on 2026-03-24 to ~5,640 stars and 684 forks by 2026-12-11, and what a small lab can copy in two weeks.",
+   "lang": "en",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-04-why-obsidian-second-brain-grew-to-5-640-github-stars-mar-dec-2026",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-04-why-obsidian-second-brain-grew-to-5-640-github-stars-mar-dec-2026.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-05",
+   "title": "Откуда у obsidian-second-brain ~5 600 звёзд за 8,5 месяцев и что можно скопировать",
+   "summary": "Реконструкция источников роста репозитория eugeniughelbur/obsidian-second-brain (с 2026-03-24 до ~5 640 звёзд на 2026-12-11), что в его маркетинге и коде действительно отличается и что лаборатория с тремя репо и менее чем 50 звёздами может перенять за две недели.",
+   "lang": "mixed",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-05-otkuda-u-obsidian-second-brain-5-600-zvezd-za-8-5-mesyatsev-i-chto-moz",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-05-otkuda-u-obsidian-second-brain-5-600-zvezd-za-8-5-mesyatsev-i-chto-moz.md"
+  },
+  {
+   "dr_id": "DR26-12-11-MAYAK-06",
+   "title": "Память как следующий большой слой ИИ: карта проектов, слоёв и тезис",
+   "summary": "Подтверждается ли тезис, что при коммодитизации моделей самым ценным слоем ИИ становится память (человека и организации), и какова карта решений по 7 слоям.",
+   "lang": "ru",
+   "date": "2026-12-11",
+   "slug": "DR26-12-11-MAYAK-06-pamyat-kak-sleduyuschiy-bolshoy-sloy-ii-karta-proektov-sloev-i-tezis",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-06-pamyat-kak-sleduyuschiy-bolshoy-sloy-ii-karta-proektov-sloev-i-tezis.md"
   }
  ]
 }

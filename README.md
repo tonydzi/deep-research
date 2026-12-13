@@ -74,6 +74,9 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Topic | Date |
 |---|---|---|
+| [DR26-12-11-MAYAK-02](research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md) | Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook | 2026-12-11 |
+| [DR26-12-11-MAYAK-04](research/DR26-12-11-MAYAK-04-why-obsidian-second-brain-grew-to-5-640-github-stars-mar-dec-2026.md) | Why obsidian-second-brain grew to ~5,640 GitHub stars (Mar–Dec 2026) | 2026-12-11 |
+| [DR26-12-11-MAYAK-05](research/DR26-12-11-MAYAK-05-otkuda-u-obsidian-second-brain-5-600-zvezd-za-8-5-mesyatsev-i-chto-moz.md) | Откуда у obsidian-second-brain ~5 600 звёзд за 8,5 месяцев и что можно скопировать | 2026-12-11 |
 | [DR26-12-08-HUB-01-1638](research/DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a.md) | Реестр builder-first ИИ-сообществ и стратегия комьюнити для Palo Alto AI Research Lab | 2026-12-08 |
 | [DR26-12-03-HUB-01](research/DR26-12-03-HUB-01-joss-resubmission-of-sqlite-graph-memory-in-jan-2027-requirements-ai-p.md) | JOSS resubmission of sqlite-graph-memory in Jan 2027: requirements, AI policy, venues | 2026-12-03 |
 | [DR26-11-28-HUB-01-0158](research/DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov.md) | Автоматизация вертикальных шортсов TikTok/Reels: конвейер от трендов до автопубликации | 2026-11-28 |
@@ -242,6 +245,9 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Тема | Дата |
 |---|---|---|
+| [DR26-12-11-MAYAK-01](research/DR26-12-11-MAYAK-01-prichiny-5-640-zvezd-u-obsidian-second-brain-i-plan-rosta-repozitoriev.md) | Причины 5 640 звёзд у obsidian-second-brain и план роста репозиториев tonydzi | 2026-12-11 |
+| [DR26-12-11-MAYAK-03](research/DR26-12-11-MAYAK-03-rost-obsidian-second-brain-do-5-640-zvezd-i-chto-mozhno-skopirovat-za.md) | Рост obsidian-second-brain до 5 640 звёзд и что можно скопировать за две недели | 2026-12-11 |
+| [DR26-12-11-MAYAK-06](research/DR26-12-11-MAYAK-06-pamyat-kak-sleduyuschiy-bolshoy-sloy-ii-karta-proektov-sloev-i-tezis.md) | Память как следующий большой слой ИИ: карта проектов, слоёв и тезис | 2026-12-11 |
 | [DR26-12-09-HUB-01](research/DR26-12-09-HUB-01-grafovaya-bd-neo4j-vmesto-rag-chto-pravda-chto-marketing.md) | Графовая БД (Neo4j) вместо RAG: что правда, что маркетинг | 2026-12-09 |
 | [DR26-12-08-HUB-04-1910](research/DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r.md) | Графовая БД Neo4j против RAG: GraphRAG, text2cypher, заменяет ли граф RAG | 2026-12-08 |
 | [DR26-12-04-MACSTUDIOM4-01-0237](research/DR26-12-04-MACSTUDIOM4-01-0237-sostyazatelnoe-multi-llm-revyu-panel-lomateley-praktiki-industrii-i-ka.md) | Состязательное мульти-LLM ревью (панель ломателей): практики индустрии и калибровка | 2026-12-04 |
@@ -456,6 +462,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-12-08-MACSTUDIOM4-05-1518](research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518) |  |
 | [DR26-12-11-MACANTON-01-1135](research/DR26-12-11-MACANTON-01-1135-pochemu-u-obsidian-second-brain-5-640-zvezd-krivaya-kanaly-kod-i-7-pri.md) | Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026) |  |
 | [DR26-12-11-MACSTUDIOM4-04-0751](research/DR26-12-11-MACSTUDIOM4-04-0751-sintez-dr26-12-11-macstudiom4-04-0751-chastnye-dannye-lyudi-protiv-kom.md) | Синтез DR26-12-11-MACSTUDIOM4-04-0751: частные данные, люди против компаний, локальные LLM, читают ли Apple/Go |  |
+| [DR26-12-12-MACSTUDIOM4-03-1430](research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ |  |
+| [DR26-12-12-MACSTUDIOM4-05-1453](research/DR26-12-12-MACSTUDIOM4-05-1453-kto-platit-za-poisk-sledov-chuzhogo-razuma-i-dopotopnyh-tehnologiy-zhu.md) | Кто платит за поиск следов чужого разума и допотопных технологий: журналистское расследование |  |
 
 ---
 
