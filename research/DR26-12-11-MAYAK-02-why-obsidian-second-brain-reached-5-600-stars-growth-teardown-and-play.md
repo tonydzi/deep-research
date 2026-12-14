@@ -62,3 +62,5 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-12 через gh: 4 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 4 · 🤷 0.
+
+> ⚠️ Поправка судьи 13.12: «2 407 звёзд к 31.05» опровергнуто в insight-DR-DR26-12-11-MAYAK-01-причины-5-640-звёзд-у-obsidian-second-brain-и-план (архив: 1 672 на 01.06). См. hub-DR-judge-20261213-osb-stars-and-private-data.

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13",
+ "generated": "2026-12-14",
  "count": 383,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
@@ -3399,7 +3399,7 @@
   {
    "dr_id": "DR26-12-11-MAYAK-02",
    "title": "Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook",
-   "summary": "What drove the GitHub star growth of eugeniughelbur/obsidian-second-brain to ~5,600, and which tactics a lab with three sub-50-star repos can copy in two weeks.",
+   "summary": "What drove the GitHub star growth of eugeniughelbur/obsidian-second-brain to ~5,600, and which tactics a lab with three sub-50-star repos can copy in two weeks. ⚠️ Поправка судьи 13.12: «2 407 звёзд к 31.05» опровергнуто в [[insight-DR-DR26-12-11-MAYAK-01-причины-5-640-звёзд-у-obsidian-second-brain-и-план]] (архив: 1 672 на 01.06). См. [[hub-DR-judge-20261213-osb-stars-and-private-data]].",
    "lang": "en",
    "date": "2026-12-11",
    "slug": "DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play",
@@ -3435,7 +3435,7 @@
   {
    "dr_id": "DR26-12-11-MAYAK-06",
    "title": "Память как следующий большой слой ИИ: карта проектов, слоёв и тезис",
-   "summary": "Подтверждается ли тезис, что при коммодитизации моделей самым ценным слоем ИИ становится память (человека и организации), и какова карта решений по 7 слоям.",
+   "summary": "Подтверждается ли тезис, что при коммодитизации моделей самым ценным слоем ИИ становится память (человека и организации), и какова карта решений по 7 слоям. ⚠️ УСТАРЕЛО (судья 13.12): gemini.md ДР MACSTUDIOM4-01-0408 теперь с 165 ссылками, claude.md и grok.md не учтены. Пересобрать по полному набору. См. [[hub-DR-judge-20261213-osb-stars-and-private-data]].",
    "lang": "ru",
    "date": "2026-12-11",
    "slug": "DR26-12-11-MAYAK-06-pamyat-kak-sleduyuschiy-bolshoy-sloy-ii-karta-proektov-sloev-i-tezis",

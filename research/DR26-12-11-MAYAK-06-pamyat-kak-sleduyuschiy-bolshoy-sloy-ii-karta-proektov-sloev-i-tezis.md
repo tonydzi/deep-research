@@ -55,8 +55,9 @@ source: Palo Alto AI Research Lab — deep research programme
 - Память агентов и MCP
 - Память решений и действий
 - Memory poisoning и безопасность памяти
-- insight-DR26-12-11-MACSTUDIOM4-01-0408-memory-layer — same_cluster: Исследования посвящены одному тезису о памяти как слое ИИ. (codex; ✓grok+mistral)
 
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-12 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
+
+> ⚠️ УСТАРЕЛО (судья 13.12): gemini.md ДР MACSTUDIOM4-01-0408 теперь с 165 ссылками, claude.md и grok.md не учтены. Пересобрать по полному набору. См. hub-DR-judge-20261213-osb-stars-and-private-data.
