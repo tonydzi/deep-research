@@ -45,3 +45,13 @@ Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) S92852 · Operator: Anto
 
 ## Связано
 - prelim-maritime-agents-market-DR26-12-08-MACSTUDIOM4-04-1417 — same_cluster: Предварительные результаты относятся к тому же исследованию рынка Maritime. (codex; ✓grok+glm+mistral)
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/prompt.md](DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/prompt.md)
+- All sources (122 links): [DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/sources.md](DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/sources.md)
+
+## Raw model reports
+
+4 reports delivered, synthesis used 4 of 6. [DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/](DR26-12-08-MACSTUDIOM4-04-1417-rynok-lichnyh-ii-agentov-konkurenty-maritime-brauzer-i-bank-sintez-dr/README.md)

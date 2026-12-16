@@ -65,3 +65,13 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-09 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/prompt.md](DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/prompt.md)
+- All sources (201 links): [DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/sources.md](DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/sources.md)
+
+## Raw model reports
+
+5 reports delivered, synthesis used 5 of 6. [DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/](DR26-12-08-HUB-04-1910-grafovaya-bd-neo4j-protiv-rag-graphrag-text2cypher-zamenyaet-li-graf-r/README.md)

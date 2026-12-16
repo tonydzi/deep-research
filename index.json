@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-15",
- "count": 383,
+ "generated": "2026-12-16",
+ "count": 384,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -479,6 +479,15 @@
    "date": "",
    "slug": "DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md"
+  },
+  {
+   "dr_id": "DR26-12-15-MACSTUDIOM4-06-1421",
+   "title": "DR26-12-15-MACSTUDIOM4-06-1421",
+   "summary": "До ответа Lexus Portugal по VIN и замера крыши рулеткой НИЧЕГО не покупать. Пункт 2 (CRUZ 158x260) снят как фаворит: 2 рельсы из 3 считают 250 см на LM нереальными (длина крыши ChatGPT 290-310 против Grok 180-220: разные величины, мерить). Рабочий коридор: корзина 160-190 см. Caprock L 150x190 весит 28,2 кг САМА (борта отдельно), так что не лёгкая. Лимит 50 кг (швейцарский VTS, не Португалия) и 75 кг (вторичный источник) не подтверждены. Кит 145385 перечисляет только Alphard/Vellfire: на LM нужно письменное подтверждение связки опор и корзины.",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-15-MACSTUDIOM4-06-1421-dr26-12-15-macstudiom4-06-1421",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-15-MACSTUDIOM4-06-1421-dr26-12-15-macstudiom4-06-1421.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",

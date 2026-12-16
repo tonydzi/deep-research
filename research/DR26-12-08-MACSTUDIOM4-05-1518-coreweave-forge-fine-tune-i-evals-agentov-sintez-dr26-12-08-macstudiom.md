@@ -94,3 +94,13 @@ Forge продаёт не дешёвое обучение, а замкнутую
 Оператор: Codex пробован первым (приказ 03.11), headless Codex ответил NO_BROWSER, ноги вёл Claude.
 
 Заказали: Tony Dzi (Anton Dziatkovskii) и Майкрофт, Palo Alto AI Research Lab.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/prompt.md](DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/prompt.md)
+- All sources (402 links): [DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/sources.md](DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/sources.md)
+
+## Raw model reports
+
+5 reports delivered, synthesis used 5 of 5. [DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/](DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom/README.md)
