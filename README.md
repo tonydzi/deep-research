@@ -462,7 +462,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-12-08-MACSTUDIOM4-05-1518](research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518) |  |
 | [DR26-12-11-MACANTON-01-1135](research/DR26-12-11-MACANTON-01-1135-pochemu-u-obsidian-second-brain-5-640-zvezd-krivaya-kanaly-kod-i-7-pri.md) | Почему у obsidian-second-brain 5 640 звёзд: кривая, каналы, код и 7 приёмов для наших репо (ДР, 11.12.2026) |  |
 | [DR26-12-12-MACSTUDIOM4-03-1430](research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ |  |
-| [DR26-12-15-MACSTUDIOM4-06-1421](research/DR26-12-15-MACSTUDIOM4-06-1421-dr26-12-15-macstudiom4-06-1421.md) | DR26-12-15-MACSTUDIOM4-06-1421 |  |
+| [DR26-12-16-HUB-02-0909](research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты |  |
 
 ---
 

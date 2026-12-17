@@ -4,7 +4,7 @@
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
-| [DR26-12-15-MACSTUDIOM4-06-1421](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-15-MACSTUDIOM4-06-1421-dr26-12-15-macstudiom4-06-1421.md) | 2026-12-15 | Корзина-сетка на крышу Lexus LM, Thule, 150x250 см | ? | 3/8 |  |
+| [DR26-12-16-HUB-02-0909](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | 2026-12-16 | intent-aligner (Zhe Zhang): конкуренты, observability агентов, memory-layer, intent graphs | 4 | 4/6 |  |
 | [DR26-12-12-MACSTUDIOM4-01-1407](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne.md) | 2026-12-12 | Ландшафт графовых RAG, графовых БД и продуктов памяти ИИ + бизнес Neo4j (расширение DR26-12-08-HUB-04-1910) | 5 | 5/6 |  |
 | [DR26-12-12-MACSTUDIOM4-03-1430](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | 2026-12-12 | Моаты ИИ-стартапов 2026 и рынок памяти агентов | 5 | 5/6 |  |
 | [DR26-12-11-MAYAK-02](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md) | 2026-12-11 | Why obsidian-second-brain reached ~5,600 stars: growth teardown and a (судья 13.12: нога ДР MACANTON-01-1135,  | ? | ? |  |

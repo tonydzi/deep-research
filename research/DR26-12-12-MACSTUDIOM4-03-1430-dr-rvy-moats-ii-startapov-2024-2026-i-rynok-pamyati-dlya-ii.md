@@ -49,3 +49,6 @@ Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) · Operator: Anton
 
 ## Непроверенное (не выдаём за факт)
 Сумма HF–Nvidia; «Cursor ~$4B»; оценки рва 0–100 (субъективны); ARR малых стартапов из агрегаторов.
+
+## Связано
+- moat-ranking-10-models-20261212 — same_cluster: Обе заметки исследуют конкурентные преимущества ИИ и памяти. (codex; ✓grok+glm+mistral)
