@@ -73,13 +73,3 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-09 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
-
-
-## Check it yourself: prompt, sources, raw reports
-
-- Prompt: [DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/prompt.md](DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/prompt.md)
-- All sources (717 links): [DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/sources.md](DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/sources.md)
-
-## Raw model reports
-
-6 reports delivered, synthesis used 6 of 6. [DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/](DR26-12-08-HUB-01-1638-reestr-builder-first-ii-soobschestv-i-strategiya-komyuniti-dlya-palo-a/README.md)
