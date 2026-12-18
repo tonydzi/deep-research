@@ -67,3 +67,13 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-03 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/prompt.md](DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/prompt.md)
+- All sources (228 links): [DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/sources.md](DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/sources.md)
+
+## Raw model reports
+
+4 reports delivered, synthesis used 4 of 6. [DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/](DR26-12-02-MACSTUDIOM4-05-0525-luchshiy-orkestrator-multi-llm-komandy-model-harnes-i-pochemu-komanda/README.md)

@@ -66,3 +66,13 @@ source: Palo Alto AI Research Lab — deep research programme
 ## 🤔 Факт-линт (dr_fact_lint)
 <!-- авто-секция dr_fact_lint.py: перезаписывается при каждом прогоне, при разборе вырезается -->
 Проверено 2026-12-06 через gh: 0 ссылок · ✅ 0 · ⚠️ 0 · ❓ 0 · ⚪ 0 · 🤷 0.
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/prompt.md](DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/prompt.md)
+- All sources (108 links): [DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/sources.md](DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/sources.md)
+
+## Raw model reports
+
+2 reports delivered, synthesis used 2 of 6. [DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/](DR26-11-28-HUB-01-0158-avtomatizatsiya-vertikalnyh-shortsov-tiktok-reels-konveyer-ot-trendov/README.md)

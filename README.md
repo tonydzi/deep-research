@@ -456,6 +456,11 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-12-08-MACSTUDIOM4-05-1518](research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518) |  |
 | [DR26-12-12-MACSTUDIOM4-03-1430](research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ |  |
 | [DR26-12-16-HUB-02-0909](research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты |  |
+| [DR26-12-17-MACSTUDIOM4-03-0713](research/DR26-12-17-MACSTUDIOM4-03-0713-stepan-gershuni-posle-cyber-fund-chto-zapuskaet-sam-i-vo-chto-verit-pr.md) | Степан Гершуни после cyber•Fund: что запускает сам и во что верит (предварительный консенсус) |  |
+| [DR26-12-17-MACSTUDIOM4-08-0812](research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md) | Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум) |  |
+| [DR26-12-17-ZB-01-0924](research/DR26-12-17-ZB-01-0924-industriya-otmyvaniya-reputatsii-igroki-metody-tseny-klienty-zakon-ii.md) | Индустрия отмывания репутации: игроки, методы, цены, клиенты, закон, ИИ (синтез 4 ног DR) |  |
+| [DR26-12-17-ZB-02-2331](research/DR26-12-17-ZB-02-2331-ii-somele-za-100-mes-kak-prodavat-restoranam-ssha-v-odinochku-sintez-4.md) | ИИ-сомелье за $100/мес: как продавать ресторанам США в одиночку (синтез 4 ног ДР) |  |
+| [DR26-12-17-ZB-03-2333](research/DR26-12-17-ZB-03-2333-dr-pishi-sokraschay-ilyahov-sarycheva-skill-local-write-and-cut.md) | DR: «Пиши, сокращай» (Ильяхов, Сарычева) → скилл local-write-and-cut |  |
 
 ---
 
