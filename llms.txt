@@ -1,10 +1,11 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-382 distilled deep-research reports. Machine-readable index: index.json
+379 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-16-ZB-03-2156 (2026-12-16, ru): Конкуренты intent-aligner: наблюдаемость, верификация намерений агентов и деньги в нише
 - DR26-12-12-MACSTUDIOM4-01-1407 (2026-12-12, ru): Графовые RAG, графовые БД и память ИИ: ландшафт на дек. 2026 и бизнес Neo4j
 - DR26-12-11-MAYAK-02 (2026-12-11, en): Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook
 - DR26-12-11-MAYAK-03 (2026-12-11, ru): Рост obsidian-second-brain до 5 640 звёзд и что можно скопировать за две недели
@@ -382,8 +383,4 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-12-08-MACSTUDIOM4-05-1518 (, ru): CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518)
 - DR26-12-12-MACSTUDIOM4-03-1430 (, ru): ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ
 - DR26-12-16-HUB-02-0909 (, ru): intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты
-- DR26-12-17-MACSTUDIOM4-03-0713 (, ru): Степан Гершуни после cyber•Fund: что запускает сам и во что верит (предварительный консенсус)
 - DR26-12-17-MACSTUDIOM4-08-0812 (, ru): Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум)
-- DR26-12-17-ZB-01-0924 (, ru): Индустрия отмывания репутации: игроки, методы, цены, клиенты, закон, ИИ (синтез 4 ног DR)
-- DR26-12-17-ZB-02-2331 (, ru): ИИ-сомелье за $100/мес: как продавать ресторанам США в одиночку (синтез 4 ног ДР)
-- DR26-12-17-ZB-03-2333 (, ru): DR: «Пиши, сокращай» (Ильяхов, Сарычева) → скилл local-write-and-cut

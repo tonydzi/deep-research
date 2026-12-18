@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-18",
- "count": 382,
+ "count": 379,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -454,15 +454,6 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md"
   },
   {
-   "dr_id": "DR26-12-17-MACSTUDIOM4-03-0713",
-   "title": "Степан Гершуни после cyber•Fund: что запускает сам и во что верит (предварительный консенсус)",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5), сессия S96264 · 2026-12-17 16:50 UTC",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-17-MACSTUDIOM4-03-0713-stepan-gershuni-posle-cyber-fund-chto-zapuskaet-sam-i-vo-chto-verit-pr",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-03-0713-stepan-gershuni-posle-cyber-fund-chto-zapuskaet-sam-i-vo-chto-verit-pr.md"
-  },
-  {
    "dr_id": "DR26-12-17-MACSTUDIOM4-08-0812",
    "title": "Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум)",
    "summary": "Machine: MacStudioM4 · Agent: Claude Code (claude-opus-5-5) · S52199 · Operator: Anton · 2026-12-17",
@@ -470,33 +461,6 @@
    "date": "",
    "slug": "DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md"
-  },
-  {
-   "dr_id": "DR26-12-17-ZB-01-0924",
-   "title": "Индустрия отмывания репутации: игроки, методы, цены, клиенты, закон, ИИ (синтез 4 ног DR)",
-   "summary": "Machine: ZBOOKG8-2023PAL · Agent: Claude Opus 5.5 · Operator: Anton · 2026-12-17",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-17-ZB-01-0924-industriya-otmyvaniya-reputatsii-igroki-metody-tseny-klienty-zakon-ii",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-ZB-01-0924-industriya-otmyvaniya-reputatsii-igroki-metody-tseny-klienty-zakon-ii.md"
-  },
-  {
-   "dr_id": "DR26-12-17-ZB-02-2331",
-   "title": "ИИ-сомелье за $100/мес: как продавать ресторанам США в одиночку (синтез 4 ног ДР)",
-   "summary": "Machine: ZBOOKG8-2023PAL · Agent: Claude Opus 5.5 · Operator: Anton · 2026-12-17",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-17-ZB-02-2331-ii-somele-za-100-mes-kak-prodavat-restoranam-ssha-v-odinochku-sintez-4",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-ZB-02-2331-ii-somele-za-100-mes-kak-prodavat-restoranam-ssha-v-odinochku-sintez-4.md"
-  },
-  {
-   "dr_id": "DR26-12-17-ZB-03-2333",
-   "title": "DR: «Пиши, сокращай» (Ильяхов, Сарычева) → скилл local-write-and-cut",
-   "summary": "Machine: ZBOOKG8-2023PAL (HP17-ZBook) · Agent: claude-opus-5-5 · Operator: Anton · 2026-12-18",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-17-ZB-03-2333-dr-pishi-sokraschay-ilyahov-sarycheva-skill-local-write-and-cut",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-ZB-03-2333-dr-pishi-sokraschay-ilyahov-sarycheva-skill-local-write-and-cut.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3440,6 +3404,15 @@
    "date": "2026-12-12",
    "slug": "DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne.md"
+  },
+  {
+   "dr_id": "DR26-12-16-ZB-03-2156",
+   "title": "Конкуренты intent-aligner: наблюдаемость, верификация намерений агентов и деньги в нише",
+   "summary": "Кто конкурирует с intent-aligner (граф намерений по транскриптам Claude Code/Codex), сколько денег вложено в соседние классы агентной наблюдаемости, безопасности и верификации и насколько проект готов к питчу инвесторам.",
+   "lang": "ru",
+   "date": "2026-12-16",
+   "slug": "DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento.md"
   }
  ]
 }
