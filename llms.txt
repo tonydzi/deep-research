@@ -1,6 +1,6 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-380 distilled deep-research reports. Machine-readable index: index.json
+379 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
@@ -384,4 +384,3 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-12-12-MACSTUDIOM4-03-1430 (, ru): ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ
 - DR26-12-16-HUB-02-0909 (, ru): intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты
 - DR26-12-17-MACSTUDIOM4-08-0812 (, ru): Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум)
-- DR26-12-18-MACSTUDIOM4-01-0154 (, ru): Mercedes VLE: полный привод + самый длинный кузов + 17 дюймов + обычная подвеска. Что реально заказать (18.12.2026)

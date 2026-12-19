@@ -1,10 +1,6 @@
 {
  "generated": "2026-12-19",
-<<<<<<< Updated upstream
- "count": 380,
-=======
  "count": 379,
->>>>>>> Stashed changes
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -465,15 +461,6 @@
    "date": "",
    "slug": "DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md"
-  },
-  {
-   "dr_id": "DR26-12-18-MACSTUDIOM4-01-0154",
-   "title": "Mercedes VLE: полный привод + самый длинный кузов + 17 дюймов + обычная подвеска. Что реально заказать (18.12.2026)",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Sonnet 5.5 · Operator: Anton · 2026-12-18",
-   "lang": "ru",
-   "date": "",
-   "slug": "DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po",
-   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
