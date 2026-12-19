@@ -458,6 +458,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-12-12-MACSTUDIOM4-03-1430](research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ |  |
 | [DR26-12-16-HUB-02-0909](research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты |  |
 | [DR26-12-17-MACSTUDIOM4-08-0812](research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md) | Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум) |  |
+| [DR26-12-18-MACSTUDIOM4-01-0154](research/DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po.md) | Mercedes VLE: полный привод + самый длинный кузов + 17 дюймов + обычная подвеска. Что реально заказать (18.12. |  |
 
 ---
 

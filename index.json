@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18",
- "count": 379,
+ "generated": "2026-12-19",
+ "count": 380,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -461,6 +461,15 @@
    "date": "",
    "slug": "DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md"
+  },
+  {
+   "dr_id": "DR26-12-18-MACSTUDIOM4-01-0154",
+   "title": "Mercedes VLE: полный привод + самый длинный кузов + 17 дюймов + обычная подвеска. Что реально заказать (18.12.2026)",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Sonnet 5.5 · Operator: Anton · 2026-12-18",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3390,7 +3399,7 @@
   {
    "dr_id": "DR26-12-11-MAYAK-06",
    "title": "Память как следующий большой слой ИИ: карта проектов, слоёв и тезис",
-   "summary": "Подтверждается ли тезис, что при коммодитизации моделей самым ценным слоем ИИ становится память (человека и организации), и какова карта решений по 7 слоям. ⚠️ УСТАРЕЛО (судья 13.12): gemini.md ДР MACSTUDIOM4-01-0408 теперь с 165 ссылками, claude.md и grok.md не учтены. Пересобрать по полному набору. См. [[hub-DR-judge-20261213-osb-stars-and-private-data]].",
+   "summary": "⚠️ **Устарела 19.12.2026.** Актуальный пересинтез по трём ногам (claude.ai, Grok, Gemini) со сверкой цитат по первоисточникам: [[2378221-memory-next-big-thing]] (Machine: HP17 · Agent: claude-opus-5-5). Подтверждается ли тезис, что при коммодитизации моделей самым ценным слоем ИИ становится память (человека и организации), и какова карта решений по 7 слоям. ⚠️ УСТАРЕЛО (судья 13.12): gemini.md ДР MACSTUDIOM4-01-0408 теперь с 165 ссылками, claude.md и grok.md не учтены. Пересобрать по полному набору. См. [[hub-DR-judge-20261213-osb-stars-and-private-data]].",
    "lang": "ru",
    "date": "2026-12-11",
    "slug": "DR26-12-11-MAYAK-06-pamyat-kak-sleduyuschiy-bolshoy-sloy-ii-karta-proektov-sloev-i-tezis",
