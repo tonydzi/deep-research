@@ -4,7 +4,6 @@
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
-| [DR26-12-18-MACSTUDIOM4-01-0154](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-18-MACSTUDIOM4-01-0154-mercedes-vle-polnyy-privod-samyy-dlinnyy-kuzov-17-dyuymov-obychnaya-po.md) | 2026-12-18 | VLE 4MATIC + extra-long + 17 дюймов + обычная подвеска: какая конфигурация возможна, DE против PT | 3 | 2/6 |  |
 | [DR26-12-17-MACSTUDIOM4-08-0812](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md) | 2026-12-17 | Монетизация и рейз open-source стартапов (память, оркестрация, браузерные агенты, retrieval): open core vs clo | 4 | 4/6 |  |
 | [DR26-12-16-HUB-02-0909](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | 2026-12-16 | intent-aligner (Zhe Zhang): конкуренты, observability агентов, memory-layer, intent graphs | 4 | 4/6 |  |
 | [DR26-12-16-ZB-03-2156](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento.md) | 2026-12-16 | Конкуренты intent-aligner: анализ намерений и поведения кодовых агентов, деньги в нише | 4 | 4/6 |  |
