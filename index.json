@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-20",
- "count": 379,
+ "count": 380,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -3404,6 +3404,15 @@
    "date": "2026-12-12",
    "slug": "DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne.md"
+  },
+  {
+   "dr_id": "DR26-12-16-MACSTUDIOM4-06-2011",
+   "title": "Единая переносимая память для всех ИИ-ассистентов (состояние на декабрь 2026)",
+   "summary": "Исследование ответило, существует ли на 19 декабря 2026 рабочая общая память между ИИ-вендорами, как её собрать продвинутому и обычному пользователю, что говорят бенчмарки и рынок и какие имена репо свободны.",
+   "lang": "mixed",
+   "date": "2026-12-16",
+   "slug": "DR26-12-16-MACSTUDIOM4-06-2011-edinaya-perenosimaya-pamyat-dlya-vseh-ii-assistentov-sostoyanie-na-dek",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-MACSTUDIOM4-06-2011-edinaya-perenosimaya-pamyat-dlya-vseh-ii-assistentov-sostoyanie-na-dek.md"
   },
   {
    "dr_id": "DR26-12-16-ZB-03-2156",

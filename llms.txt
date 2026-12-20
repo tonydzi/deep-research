@@ -1,10 +1,11 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-379 distilled deep-research reports. Machine-readable index: index.json
+380 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-16-MACSTUDIOM4-06-2011 (2026-12-16, mixed): Единая переносимая память для всех ИИ-ассистентов (состояние на декабрь 2026)
 - DR26-12-16-ZB-03-2156 (2026-12-16, ru): Конкуренты intent-aligner: наблюдаемость, верификация намерений агентов и деньги в нише
 - DR26-12-12-MACSTUDIOM4-01-1407 (2026-12-12, ru): Графовые RAG, графовые БД и память ИИ: ландшафт на дек. 2026 и бизнес Neo4j
 - DR26-12-11-MAYAK-02 (2026-12-11, en): Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook

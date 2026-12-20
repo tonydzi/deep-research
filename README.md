@@ -74,6 +74,7 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Topic | Date |
 |---|---|---|
+| [DR26-12-16-MACSTUDIOM4-06-2011](research/DR26-12-16-MACSTUDIOM4-06-2011-edinaya-perenosimaya-pamyat-dlya-vseh-ii-assistentov-sostoyanie-na-dek.md) | Единая переносимая память для всех ИИ-ассистентов (состояние на декабрь 2026) | 2026-12-16 |
 | [DR26-12-11-MAYAK-02](research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md) | Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook | 2026-12-11 |
 | [DR26-12-11-MAYAK-04](research/DR26-12-11-MAYAK-04-why-obsidian-second-brain-grew-to-5-640-github-stars-mar-dec-2026.md) | Why obsidian-second-brain grew to ~5,640 GitHub stars (Mar–Dec 2026) | 2026-12-11 |
 | [DR26-12-11-MAYAK-05](research/DR26-12-11-MAYAK-05-otkuda-u-obsidian-second-brain-5-600-zvezd-za-8-5-mesyatsev-i-chto-moz.md) | Откуда у obsidian-second-brain ~5 600 звёзд за 8,5 месяцев и что можно скопировать | 2026-12-11 |
