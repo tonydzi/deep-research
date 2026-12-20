@@ -52,3 +52,13 @@ Machine: MacStudioM4 · Agent: Claude Code (Sonnet 5.5) · Operator: Anton
 
 ## Связано
 - moat-ranking-10-models-20261212 — same_cluster: Обе заметки исследуют конкурентные преимущества ИИ и памяти. (codex; ✓grok+glm+mistral)
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- Prompt: [DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/prompt.md](DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/prompt.md)
+- All sources (758 links): [DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/sources.md](DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/sources.md)
+
+## Raw model reports
+
+5 reports delivered, synthesis used 5 of 6. [DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/](DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii/README.md)
