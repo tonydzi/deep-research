@@ -1,12 +1,13 @@
 # Research history
 
-377 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
+378 deep-research runs, newest first. Each run is sent to several frontier models in parallel ("rails"); models finish at different times, so a synthesis may be built from fewer reports than were finally delivered. The two columns show both numbers honestly; `?` means we do not know.
 
 | ID | date | topic | reports delivered | used in synthesis | dev.to |
 |---|---|---|---|---|---|
 | [DR26-12-17-MACSTUDIOM4-08-0812](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md) | 2026-12-17 | Монетизация и рейз open-source стартапов (память, оркестрация, браузерные агенты, retrieval): open core vs clo | 4 | 4/6 |  |
 | [DR26-12-16-HUB-02-0909](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | 2026-12-16 | intent-aligner (Zhe Zhang): конкуренты, observability агентов, memory-layer, intent graphs | 4 | 4/6 |  |
 | [DR26-12-16-ZB-03-2156](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento.md) | 2026-12-16 | Конкуренты intent-aligner: анализ намерений и поведения кодовых агентов, деньги в нише | 4 | 4/6 |  |
+| [DR26-12-16-MACSTUDIOM4-06-2011](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-MACSTUDIOM4-06-2011-edinaya-perenosimaya-pamyat-dlya-vseh-ii-assistentov-sostoyanie-na-dek.md) | 2026-12-16 | Общая память для всех ИИ: вендоры, кросс-вендор слой, рецепты для продвинутого и обычного юзера, гипотезы, имя | 4 | 4/6 |  |
 | [DR26-12-12-MACSTUDIOM4-01-1407](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-01-1407-grafovye-rag-grafovye-bd-i-pamyat-ii-landshaft-na-dek-2026-i-biznes-ne.md) | 2026-12-12 | Ландшафт графовых RAG, графовых БД и продуктов памяти ИИ + бизнес Neo4j (расширение DR26-12-08-HUB-04-1910) | 5 | 5/6 |  |
 | [DR26-12-12-MACSTUDIOM4-03-1430](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | 2026-12-12 | Моаты ИИ-стартапов 2026 и рынок памяти агентов | 5 | 5/6 |  |
 | [DR26-12-11-MAYAK-02](https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md) | 2026-12-11 | Why obsidian-second-brain reached ~5,600 stars: growth teardown and a (судья 13.12: нога ДР MACANTON-01-1135,  | ? | ? |  |
