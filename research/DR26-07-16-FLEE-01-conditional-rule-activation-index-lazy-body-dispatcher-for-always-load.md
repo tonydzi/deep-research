@@ -55,3 +55,12 @@ source: Palo Alto AI Research Lab — deep research programme
 - always-on-memory-pilot
 - insight-DR-DR26-07-17-HUB-04-conditional-rule-activation-in-llm-agents-lazy-loa — twin DR report on the same conditional rule activation / lazy-loading topic
 - insight-DR-DR26-11-21-HUB-01-0653-маршрутизация-500-скиллов-и-120кб-канона-в-antigra — method_for: оптимизация загрузки правил (mistral; ✓grok+glm+gemini)
+
+
+## Check it yourself: prompt, sources, raw reports
+
+- All sources (4 links): [DR26-07-16-FLEE-01-conditional-rule-activation-index-lazy-body-dispatcher-for-always-load/sources.md](DR26-07-16-FLEE-01-conditional-rule-activation-index-lazy-body-dispatcher-for-always-load/sources.md)
+
+## Raw model reports
+
+2 reports delivered, synthesis used not recorded. [DR26-07-16-FLEE-01-conditional-rule-activation-index-lazy-body-dispatcher-for-always-load/](DR26-07-16-FLEE-01-conditional-rule-activation-index-lazy-body-dispatcher-for-always-load/README.md)
