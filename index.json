@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21",
- "count": 380,
+ "generated": "2026-12-22",
+ "count": 387,
  "repo": "https://github.com/tonydzi/deep-research",
  "research": [
   {
@@ -454,13 +454,58 @@
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md"
   },
   {
+   "dr_id": "DR26-12-16-HUB-03-1216",
+   "title": "Быстрорастущие OSS в агентах, памяти, оркестрации и безопасности ИИ: куда зайти бизнес-кофаундером (синтез 4 ног из 6)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus) · Operator: Anton · 2026-12-22",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-16-HUB-03-1216-bystrorastuschie-oss-v-agentah-pamyati-orkestratsii-i-bezopasnosti-ii",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-03-1216-bystrorastuschie-oss-v-agentah-pamyati-orkestratsii-i-bezopasnosti-ii.md"
+  },
+  {
+   "dr_id": "DR26-12-16-HUB-04-1216",
+   "title": "Что органически растёт в мире вне GitHub и куда зайти партнёром (синтез 4 ног из 6)",
+   "summary": "Machine: A-2022BAYAREA (Хаб) · Agent: Claude Code (Opus) · Operator: Anton · 2026-12-22",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-16-HUB-04-1216-chto-organicheski-rastet-v-mire-vne-github-i-kuda-zayti-partnerom-sint",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-HUB-04-1216-chto-organicheski-rastet-v-mire-vne-github-i-kuda-zayti-partnerom-sint.md"
+  },
+  {
    "dr_id": "DR26-12-17-MACSTUDIOM4-08-0812",
    "title": "Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум)",
-   "summary": "Machine: MacStudioM4 · Agent: Claude Code (claude-opus-5-5) · S52199 · Operator: Anton · 2026-12-17",
+   "summary": "⚠️ Сверка 20.12.2026, Codex: используйте вместе с [проверкой кейсов](/Volumes/Vault/Work/AI-Workspace/.shared/acceptance/001-13073-codex/README.md). Ниже исторический синтез: оценки доли закрытого кода и фраза о SLA переноса между закрытыми сервисами не доказаны и не являются обещанием продукта. Оценки Browserbase и суммы инвестиции SAP не подтверждены указанными в сверке первоисточниками. Инвесторы могут финансировать и до подтверждённой платной конверсии; звёзды и выручку нельзя считать взаимозаменяемыми. Подкаст не входит в исходный заказ. Четыре ноги исследования указаны ниже; свежая независимая финальная панель не подтверждена.",
    "lang": "ru",
    "date": "",
    "slug": "DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md"
+  },
+  {
+   "dr_id": "DR26-12-21-MACSTUDIOM4-03-1115",
+   "title": "ДР: конвейеры кода и оркестрация агентов (7 ролей, тестировщик-тройка, замок)",
+   "summary": "DR26-12-21-MACSTUDIOM4-03-1115 · S95620 · Machine: MacStudioM4 · Agent: Claude Code (Opus 5.5) · Operator: Anton · 2026-12-21",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-21-MACSTUDIOM4-03-1115-dr-konveyery-koda-i-orkestratsiya-agentov-7-roley-testirovschik-troyka",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-21-MACSTUDIOM4-03-1115-dr-konveyery-koda-i-orkestratsiya-agentov-7-roley-testirovschik-troyka.md"
+  },
+  {
+   "dr_id": "DR26-12-21-MACSTUDIOM4-04-1723",
+   "title": "ДР: как кодовому агенту понять замысел человека (DR26-12-21-MACSTUDIOM4-04-1723)",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Fable 5.2) · Operator: Anton · 2026-12-22 · сессия S14846",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-21-MACSTUDIOM4-04-1723-dr-kak-kodovomu-agentu-ponyat-zamysel-cheloveka-dr26-12-21-macstudiom4",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-21-MACSTUDIOM4-04-1723-dr-kak-kodovomu-agentu-ponyat-zamysel-cheloveka-dr26-12-21-macstudiom4.md"
+  },
+  {
+   "dr_id": "DR26-12-21-MACSTUDIOM4-05-1817",
+   "title": "Рой агентов без присмотра: как держать качество",
+   "summary": "Machine: MacStudioM4 · Agent: Claude Code (Fable 5.2) · Operator: Anton · 2026-12-22 · S14846",
+   "lang": "ru",
+   "date": "",
+   "slug": "DR26-12-21-MACSTUDIOM4-05-1817-roy-agentov-bez-prismotra-kak-derzhat-kachestvo",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-21-MACSTUDIOM4-05-1817-roy-agentov-bez-prismotra-kak-derzhat-kachestvo.md"
   },
   {
    "dr_id": "DR26-05-01-HUB-01",
@@ -3422,6 +3467,24 @@
    "date": "2026-12-16",
    "slug": "DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento",
    "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-16-ZB-03-2156-konkurenty-intent-aligner-nablyudaemost-verifikatsiya-namereniy-agento.md"
+  },
+  {
+   "dr_id": "DR26-12-18-MACSTUDIOM4-02-0732",
+   "title": "Decision trees vs prose in CLAUDE.md/AGENTS.md/skills: do they cut LLM-agent errors?",
+   "summary": "Does writing agent rules as decision trees or flowcharts in CLAUDE.md, AGENTS.md or skills reduce LLM-agent errors compared with prose, and what should be done instead?",
+   "lang": "en",
+   "date": "2026-12-18",
+   "slug": "DR26-12-18-MACSTUDIOM4-02-0732-decision-trees-vs-prose-in-claude-md-agents-md-skills-do-they-cut-llm",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-18-MACSTUDIOM4-02-0732-decision-trees-vs-prose-in-claude-md-agents-md-skills-do-they-cut-llm.md"
+  },
+  {
+   "dr_id": "DR26-12-20-MACSTUDIOM4-01-0105",
+   "title": "Влияет ли имя/персона QA-ревьюера на качество проверки при фиксированных правилах",
+   "summary": "Улучшает ли именованная персона (например, «Your name is Mira») LLM-ревьюера тестов при тех же рубрике, доказательствах и критериях приёмки, и как это проверить честно.",
+   "lang": "mixed",
+   "date": "2026-12-20",
+   "slug": "DR26-12-20-MACSTUDIOM4-01-0105-vliyaet-li-imya-persona-qa-revyuera-na-kachestvo-proverki-pri-fiksirov",
+   "url": "https://github.com/tonydzi/deep-research/blob/main/research/DR26-12-20-MACSTUDIOM4-01-0105-vliyaet-li-imya-persona-qa-revyuera-na-kachestvo-proverki-pri-fiksirov.md"
   }
  ]
 }

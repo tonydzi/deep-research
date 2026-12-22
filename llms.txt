@@ -1,10 +1,12 @@
 # Palo Alto AI Research Lab — deep research corpus
 
-380 distilled deep-research reports. Machine-readable index: index.json
+387 distilled deep-research reports. Machine-readable index: index.json
 Each file: frontmatter (dr_id, title, date, lang) + summary + key findings + recommendations.
 Multi-model methodology: every question fanned out to several frontier models, then reconciled.
 License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 
+- DR26-12-20-MACSTUDIOM4-01-0105 (2026-12-20, mixed): Влияет ли имя/персона QA-ревьюера на качество проверки при фиксированных правилах
+- DR26-12-18-MACSTUDIOM4-02-0732 (2026-12-18, en): Decision trees vs prose in CLAUDE.md/AGENTS.md/skills: do they cut LLM-agent errors?
 - DR26-12-16-MACSTUDIOM4-06-2011 (2026-12-16, mixed): Единая переносимая память для всех ИИ-ассистентов (состояние на декабрь 2026)
 - DR26-12-16-ZB-03-2156 (2026-12-16, ru): Конкуренты intent-aligner: наблюдаемость, верификация намерений агентов и деньги в нише
 - DR26-12-12-MACSTUDIOM4-01-1407 (2026-12-12, ru): Графовые RAG, графовые БД и память ИИ: ландшафт на дек. 2026 и бизнес Neo4j
@@ -384,4 +386,9 @@ License: CC BY 4.0. Cite as: Palo Alto AI Research Lab, deep research <dr_id>.
 - DR26-12-08-MACSTUDIOM4-05-1518 (, ru): CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518)
 - DR26-12-12-MACSTUDIOM4-03-1430 (, ru): ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ
 - DR26-12-16-HUB-02-0909 (, ru): intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты
+- DR26-12-16-HUB-03-1216 (, ru): Быстрорастущие OSS в агентах, памяти, оркестрации и безопасности ИИ: куда зайти бизнес-кофаундером (синтез 4 ног из 6)
+- DR26-12-16-HUB-04-1216 (, ru): Что органически растёт в мире вне GitHub и куда зайти партнёром (синтез 4 ног из 6)
 - DR26-12-17-MACSTUDIOM4-08-0812 (, ru): Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум)
+- DR26-12-21-MACSTUDIOM4-03-1115 (, ru): ДР: конвейеры кода и оркестрация агентов (7 ролей, тестировщик-тройка, замок)
+- DR26-12-21-MACSTUDIOM4-04-1723 (, ru): ДР: как кодовому агенту понять замысел человека (DR26-12-21-MACSTUDIOM4-04-1723)
+- DR26-12-21-MACSTUDIOM4-05-1817 (, ru): Рой агентов без присмотра: как держать качество

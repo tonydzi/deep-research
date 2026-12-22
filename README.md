@@ -74,6 +74,8 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 
 | ID | Topic | Date |
 |---|---|---|
+| [DR26-12-20-MACSTUDIOM4-01-0105](research/DR26-12-20-MACSTUDIOM4-01-0105-vliyaet-li-imya-persona-qa-revyuera-na-kachestvo-proverki-pri-fiksirov.md) | Влияет ли имя/персона QA-ревьюера на качество проверки при фиксированных правилах | 2026-12-20 |
+| [DR26-12-18-MACSTUDIOM4-02-0732](research/DR26-12-18-MACSTUDIOM4-02-0732-decision-trees-vs-prose-in-claude-md-agents-md-skills-do-they-cut-llm.md) | Decision trees vs prose in CLAUDE.md/AGENTS.md/skills: do they cut LLM-agent errors? | 2026-12-18 |
 | [DR26-12-16-MACSTUDIOM4-06-2011](research/DR26-12-16-MACSTUDIOM4-06-2011-edinaya-perenosimaya-pamyat-dlya-vseh-ii-assistentov-sostoyanie-na-dek.md) | Единая переносимая память для всех ИИ-ассистентов (состояние на декабрь 2026) | 2026-12-16 |
 | [DR26-12-11-MAYAK-02](research/DR26-12-11-MAYAK-02-why-obsidian-second-brain-reached-5-600-stars-growth-teardown-and-play.md) | Why obsidian-second-brain reached ~5,600 stars: growth teardown and playbook | 2026-12-11 |
 | [DR26-12-11-MAYAK-04](research/DR26-12-11-MAYAK-04-why-obsidian-second-brain-grew-to-5-640-github-stars-mar-dec-2026.md) | Why obsidian-second-brain grew to ~5,640 GitHub stars (Mar–Dec 2026) | 2026-12-11 |
@@ -458,7 +460,12 @@ Raw model transcripts stay in our vault. What is published here is the distilled
 | [DR26-12-08-MACSTUDIOM4-05-1518](research/DR26-12-08-MACSTUDIOM4-05-1518-coreweave-forge-fine-tune-i-evals-agentov-sintez-dr26-12-08-macstudiom.md) | CoreWeave Forge: fine-tune и evals агентов (синтез DR26-12-08-MACSTUDIOM4-05-1518) |  |
 | [DR26-12-12-MACSTUDIOM4-03-1430](research/DR26-12-12-MACSTUDIOM4-03-1430-dr-rvy-moats-ii-startapov-2024-2026-i-rynok-pamyati-dlya-ii.md) | ДР: рвы (moats) ИИ-стартапов 2024–2026 и рынок памяти для ИИ |  |
 | [DR26-12-16-HUB-02-0909](research/DR26-12-16-HUB-02-0909-intent-aligner-zhe-zhang-kod-kanareyka-pr-i-konkurenty.md) | intent-aligner (Zhe Zhang): код, канарейка, PR и конкуренты |  |
+| [DR26-12-16-HUB-03-1216](research/DR26-12-16-HUB-03-1216-bystrorastuschie-oss-v-agentah-pamyati-orkestratsii-i-bezopasnosti-ii.md) | Быстрорастущие OSS в агентах, памяти, оркестрации и безопасности ИИ: куда зайти бизнес-кофаундером (синтез 4 н |  |
+| [DR26-12-16-HUB-04-1216](research/DR26-12-16-HUB-04-1216-chto-organicheski-rastet-v-mire-vne-github-i-kuda-zayti-partnerom-sint.md) | Что органически растёт в мире вне GitHub и куда зайти партнёром (синтез 4 ног из 6) |  |
 | [DR26-12-17-MACSTUDIOM4-08-0812](research/DR26-12-17-MACSTUDIOM4-08-0812-kak-open-source-startapy-v-nishah-agentov-monetiziruyutsya-i-reyzyat-s.md) | Как open-source стартапы в нишах агентов монетизируются и рейзят (синтез 4 ног из 6, кворум) |  |
+| [DR26-12-21-MACSTUDIOM4-03-1115](research/DR26-12-21-MACSTUDIOM4-03-1115-dr-konveyery-koda-i-orkestratsiya-agentov-7-roley-testirovschik-troyka.md) | ДР: конвейеры кода и оркестрация агентов (7 ролей, тестировщик-тройка, замок) |  |
+| [DR26-12-21-MACSTUDIOM4-04-1723](research/DR26-12-21-MACSTUDIOM4-04-1723-dr-kak-kodovomu-agentu-ponyat-zamysel-cheloveka-dr26-12-21-macstudiom4.md) | ДР: как кодовому агенту понять замысел человека (DR26-12-21-MACSTUDIOM4-04-1723) |  |
+| [DR26-12-21-MACSTUDIOM4-05-1817](research/DR26-12-21-MACSTUDIOM4-05-1817-roy-agentov-bez-prismotra-kak-derzhat-kachestvo.md) | Рой агентов без присмотра: как держать качество |  |
 
 ---
 
